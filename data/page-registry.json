@@ -1443,6 +1443,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "image-ai-another-world-poster",
+      "title": "사진 속 또 하나의 세계 포스터",
+      "description": "사진 한 장을 애니메이션풍 장면과 손그림 두들이 자연스럽게 이어지는 9:16 세로형 아트 포스터로 바꿔 보세요.",
+      "route": "/image-ai/another-world-poster/",
+      "source": "pages/sections/image-ai/another-world-poster.md",
+      "type": "static-prompt",
+      "section": "image-ai",
+      "order": 96,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

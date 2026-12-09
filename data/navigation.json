@@ -766,6 +766,13 @@
           "label": "내 손금에는 어떤 이야기가 있을까?",
           "description": "손바닥 사진 한 장으로 내 손금을 깔끔한 에디토리얼 인포그래픽으로 정리해 보세요.",
           "route": "/image-ai/palmistry-infographic/"
+        },
+        {
+          "id": "image-ai-another-world-poster",
+          "label": "사진 속 또 하나의 세계 포스터",
+          "description": "사진 한 장을 애니메이션풍 장면과 손그림 두들이 자연스럽게 이어지는 9:16 세로형 아트 포스터로 바꿔 보세요.",
+          "route": "/image-ai/another-world-poster/",
+          "featured": true
         }
       ]
     }
