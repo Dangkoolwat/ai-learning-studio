@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 from core.errors import BuildError
+from core.lesson_references import SOURCE, render_reference
 
 
 INLINE_LINK_OR_IMAGE_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
@@ -40,19 +41,53 @@ def render_markdown_fragment(markdown_text: str, *, source_path: Path) -> str:
     """Render the limited Markdown subset used by the project."""
 
     step_cards: list[list[str]] = []
+    reference_heading = "<h2>참고 자료 및 출처</h2>"
+    is_reference_page = source_path.match(SOURCE)
     current_card_blocks: list[str] = []
     paragraph_lines: list[str] = []
     list_items: list[_ListItem] = []
     current_list_type: str | None = None
     code_lines: list[str] = []
     in_code_block = False
+    is_worksheet = False
     in_list_code = False
     code_indent = 0
 
     def flush_paragraph() -> None:
         if not paragraph_lines:
             return
+        # Only recognize standalone pipe tables with an explicit separator row.
+        if (len(paragraph_lines) >= 3
+                and all(line.strip().startswith("|") and line.strip().endswith("|") for line in paragraph_lines)
+                and re.fullmatch(r"\|(?:\s*-{3,}\s*\|)+", paragraph_lines[1].strip())):
+            rows = [[cell.strip() for cell in line.strip()[1:-1].split("|")] for line in paragraph_lines]
+            if any(len(row) != len(rows[0]) for row in rows):
+                raise BuildError("Render Markdown", "inconsistent table columns", path=source_path)
+            headers = "".join(
+                f'<th scope="col">{_render_inline_markup(cell, source_path=source_path)}</th>'
+                for cell in rows[0]
+            )
+            body = "".join(
+                "<tr>" + "".join(
+                    f"<td>{_render_inline_markup(cell, source_path=source_path)}</td>" for cell in row
+                ) + "</tr>" for row in rows[2:]
+            )
+            current_card_blocks.append(
+                f'<table class="lesson-table"><thead><tr>{headers}</tr></thead><tbody>{body}</tbody></table>'
+            )
+            paragraph_lines.clear()
+            return
         text = " ".join(line.strip() for line in paragraph_lines if line.strip())
+        if (
+            text.startswith("[")
+            and is_reference_page
+            and current_card_blocks[:1] == [reference_heading]
+        ):
+            reference = render_reference(text)
+            if reference:
+                current_card_blocks.append(reference)
+                paragraph_lines.clear()
+                return
         if text:
             current_card_blocks.append(f"<p>{_render_inline_markup(text, source_path=source_path)}</p>")
         paragraph_lines.clear()
@@ -84,9 +119,11 @@ def render_markdown_fragment(markdown_text: str, *, source_path: Path) -> str:
                     list_items[-1].flush_sub_list()
                     list_items[-1].child_blocks.append(f"<pre><code>{code_html}</code></pre>")
                 else:
-                    current_card_blocks.append(f"<pre><code>{code_html}</code></pre>")
+                    marker = ' data-worksheet' if is_worksheet else ''
+                    current_card_blocks.append(f"<pre{marker}><code>{code_html}</code></pre>")
                 code_lines.clear()
                 in_code_block = False
+                is_worksheet = False
                 in_list_code = False
                 code_indent = 0
             else:
@@ -97,6 +134,7 @@ def render_markdown_fragment(markdown_text: str, *, source_path: Path) -> str:
             continue
 
         if stripped.startswith("```"):
+            is_worksheet = stripped == "```worksheet"
             flush_paragraph()
             if indent_len >= 2 and list_items:
                 list_items[-1].flush_sub_list()
@@ -192,7 +230,8 @@ def render_markdown_fragment(markdown_text: str, *, source_path: Path) -> str:
 
         is_tips_card = any("활용 꿀팁" in b or "Quick Tips" in b for b in card_blocks)
         card_cls = "practice-step-card practice-step-card--tips" if is_tips_card else "practice-step-card"
-        result_blocks.append(f'<div class="{card_cls}">')
+        anchor = ' id="references"' if is_reference_page and card_blocks[0] == reference_heading else ""
+        result_blocks.append(f'<div class="{card_cls}"{anchor}>')
         result_blocks.extend(card_blocks)
         result_blocks.append('</div>')
 

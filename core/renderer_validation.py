@@ -9,6 +9,7 @@ from pathlib import Path
 
 from core.component_registry import APPROVED_COMPONENT_IDS
 from core.errors import BuildError
+from core.lesson_references import PAGE_ID as REFERENCE_PAGE_ID, without_reference_tags
 from core.renderer_models import (
     APPROVED_CONTROL_BLOCK_LABELS,
     APPROVED_RENDERER_IDS,
@@ -760,7 +761,8 @@ def _validate_main_html(context: PageRendererContext, result: PageRendererResult
         raise BuildError("Render page", "renderer output must not contain inline styles", path=context.source_path, page_id=context.page_id, renderer_id=result.renderer_name)
     if re.search(r"\son[a-z0-9_-]+\s*=", main_html, flags=re.IGNORECASE):
         raise BuildError("Render page", "renderer output must not contain inline event handlers", path=context.source_path, page_id=context.page_id, renderer_id=result.renderer_name)
-    if "http://" in main_html.lower() or "https://" in main_html.lower() or "://" in main_html:
+    scan = without_reference_tags(main_html) if context.page_id == REFERENCE_PAGE_ID else main_html
+    if "://" in scan:
         raise BuildError("Render page", "renderer output must not contain external URLs", path=context.source_path, page_id=context.page_id, renderer_id=result.renderer_name)
     if contains_absolute_filesystem_path(main_html):
         raise BuildError("Render page", "renderer output must not contain absolute filesystem paths", path=context.source_path, page_id=context.page_id, renderer_id=result.renderer_name)

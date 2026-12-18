@@ -187,7 +187,8 @@ def build_navigation_items_html(
                         sub_badge_html=sub_badge_html,
                     )
                 )
-            sub_html = "\n    <ul class=\"sub-navigation-list\">\n" + "\n".join(sub_items_list) + "\n    </ul>"
+            groups_attr = " data-lesson-groups" if section.id == "thinking-with-ai" else ""
+            sub_html = f'\n    <ul class="sub-navigation-list"{groups_attr}>\n' + "\n".join(sub_items_list) + "\n    </ul>"
 
         items.append(
             "  <li class=\"{list_item_class}\">\n"

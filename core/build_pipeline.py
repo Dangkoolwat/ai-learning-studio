@@ -17,6 +17,7 @@ from typing import Any, Callable
 from uuid import uuid4
 
 from core.errors import BuildError
+from core.lesson_references import PAGE_ID as REFERENCE_PAGE_ID, without_reference_tags
 from core.component_engine import load_approved_component_templates
 from core.component_models import COMPONENT_ENGINE_VERSION, COMPONENT_VALIDATION_STATUS, LoadedComponentTemplates, OPTIONAL_COMPONENT_IDS
 from core.component_registry import APPROVED_COMPONENT_IDS, APPROVED_COMPONENT_SPECS
@@ -840,7 +841,9 @@ def validate_generated_page_html(
 
     html_text_for_url_scan = re.sub(r'https?://fonts\.(googleapis|gstatic)\.com[^\s\'"<>]*', '', html_text_for_url_scan, flags=re.IGNORECASE)
 
-    if "http://" in html_text_for_url_scan.lower() or "https://" in html_text_for_url_scan.lower() or "://" in html_text_for_url_scan:
+    if page.id == REFERENCE_PAGE_ID:
+        html_text_for_url_scan = without_reference_tags(html_text_for_url_scan)
+    if "://" in html_text_for_url_scan:
         raise BuildError("Validate output", "external URLs are not allowed in generated HTML", path=output_path, page_id=page.id)
     if contains_absolute_filesystem_path(html_text):
         raise BuildError("Validate output", "generated HTML contains an absolute filesystem path", path=output_path, page_id=page.id)

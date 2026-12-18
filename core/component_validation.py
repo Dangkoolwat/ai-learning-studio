@@ -10,6 +10,7 @@ from pathlib import Path
 from core.component_models import ComponentSpec
 from core.component_registry import APPROVED_COMPONENT_IDS, APPROVED_COMPONENT_SPECS
 from core.errors import BuildError
+from core.lesson_references import without_reference_tags
 from core.template_validation import extract_placeholders
 
 
@@ -163,7 +164,8 @@ def validate_component_template_output(
         raise BuildError("Render component", "inline style attributes are not allowed in component output", path=template_path, field=component_id)
     if INLINE_HANDLER_RE.search(html_text):
         raise BuildError("Render component", "inline event handlers are not allowed in component output", path=template_path, field=component_id)
-    if "http://" in html_text.lower() or "https://" in html_text.lower() or "://" in html_text:
+    scan = without_reference_tags(html_text) if component_id == "page-body" else html_text
+    if "://" in scan:
         raise BuildError("Render component", "external URLs are not allowed in component output", path=template_path, field=component_id)
     if ABSOLUTE_PATH_RE.search(html_text):
         raise BuildError("Render component", "component output contains an absolute filesystem path", path=template_path, field=component_id)

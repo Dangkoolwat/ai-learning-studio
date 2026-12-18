@@ -60,6 +60,41 @@ function highlightText(element, query) {
   if (after) element.appendChild(document.createTextNode(after));
 }
 
+// Keep all lesson links in the static HTML. Only multi-lesson groups need a toggle.
+function initLessonGroups(navigation) {
+  const groups = [];
+  navigation.querySelectorAll("[data-lesson-groups] .sub-nav-group-header").forEach((header, index) => {
+    const lessons = [];
+    for (let el = header.nextElementSibling; el?.matches(".sub-navigation-item"); el = el.nextElementSibling) {
+      lessons.push(el);
+    }
+    if (lessons.length < 2) return;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "lesson-group-toggle";
+    lessons.forEach((lesson, i) => { lesson.id = `lesson-group-${index}-item-${i}`; });
+    button.setAttribute("aria-controls", lessons.map((lesson) => lesson.id).join(" "));
+    button.append(header.querySelector(".sub-nav-group-title"));
+    header.removeAttribute("role");
+    header.append(button);
+
+    let expanded = lessons.some((lesson) => lesson.classList.contains("is-current"));
+    const update = (searching) => {
+      const open = searching || expanded;
+      button.disabled = searching;
+      button.setAttribute("aria-expanded", String(open));
+      lessons.forEach((lesson) => { lesson.hidden = !open; });
+    };
+    button.addEventListener("click", () => {
+      expanded = !expanded;
+      update(false);
+    });
+    update(false);
+    groups.push(update);
+  });
+  return (searching) => groups.forEach((update) => update(searching));
+}
+
 /**
  * Initializes navigation bar, drawer events, search filtering, and accordion state.
  */
@@ -89,6 +124,8 @@ export function initNavigation() {
   if (!(toggle instanceof HTMLButtonElement) || !(navigation instanceof HTMLElement)) {
     return;
   }
+
+  const updateGroups = initLessonGroups(navigation);
 
   // 데스크톱 환경에서 사이드바 스크롤 위치 복원
   if (!COMPACT_MEDIA_QUERY.matches) {
@@ -143,69 +180,36 @@ export function initNavigation() {
         searchClear.hidden = !isSearching;
       }
 
-      if (isSearching) {
-        navigation.classList.add("is-searching");
-      } else {
-        navigation.classList.remove("is-searching");
-      }
+      navigation.classList.toggle("is-searching", isSearching);
+      updateGroups(isSearching);
 
       navItems.forEach((item) => {
-        const groupHeaders = item.querySelectorAll(".sub-nav-group-header");
-        const subItems = item.querySelectorAll(".sub-navigation-item");
-
-        if (!isSearching) {
-          item.classList.remove("nav-item--hidden");
-          highlightText(item.querySelector(".navigation-link"), "");
-          groupHeaders.forEach((gh) => gh.classList.remove("nav-item--hidden"));
-          subItems.forEach((sub) => {
-            sub.classList.remove("nav-item--hidden");
-            highlightText(sub.querySelector("a") || sub, "");
-          });
-          return;
-        }
-
         const mainLink = item.querySelector(".navigation-link");
-        const mainText = mainLink?.getAttribute("data-nav-original-text") || mainLink?.textContent?.toLowerCase() || "";
-        let hasMatchingSub = false;
+        const mainMatches = mainLink.textContent.toLowerCase().includes(query);
+        mainLink.querySelectorAll(".nav-label, .nav-description").forEach((label) => highlightText(label, query));
 
-        subItems.forEach((sub) => {
-          const subLink = sub.querySelector("a") || sub;
-          const subText = subLink.getAttribute("data-nav-original-text") || subLink.textContent || "";
-          if (subText.toLowerCase().includes(query)) {
-            sub.classList.remove("nav-item--hidden");
-            highlightText(subLink, query);
-            hasMatchingSub = true;
-          } else {
-            sub.classList.add("nav-item--hidden");
-            highlightText(subLink, "");
+        let anyMatch = false;
+        let group = null;
+        let groupMatches = false;
+        const list = item.querySelector(".sub-navigation-list");
+        for (const row of list?.children ?? []) {
+          if (row.classList.contains("sub-nav-group-header")) {
+            group = row;
+            groupMatches = group.textContent.toLowerCase().includes(query);
+            highlightText(group.querySelector(".sub-nav-group-title"), groupMatches ? query : "");
+            group.classList.toggle("nav-item--hidden", isSearching);
+            continue;
           }
-        });
-
-        // 그룹 헤더별로 다음 그룹 헤더 전까지 매칭되는 아이템이 하나라도 있으면 그룹 헤더 표시
-        groupHeaders.forEach((gh) => {
-          let nextEl = gh.nextElementSibling;
-          let groupHasMatch = false;
-          while (nextEl && !nextEl.classList.contains("sub-nav-group-header")) {
-            if (nextEl.classList.contains("sub-navigation-item") && !nextEl.classList.contains("nav-item--hidden")) {
-              groupHasMatch = true;
-              break;
-            }
-            nextEl = nextEl.nextElementSibling;
+          const label = row.querySelector(".sub-nav-label");
+          const matches = groupMatches || row.textContent.toLowerCase().includes(query);
+          row.classList.toggle("nav-item--hidden", !matches);
+          highlightText(label, matches ? query : "");
+          if (matches) {
+            group?.classList.remove("nav-item--hidden");
+            anyMatch = true;
           }
-          if (groupHasMatch || gh.textContent?.toLowerCase().includes(query)) {
-            gh.classList.remove("nav-item--hidden");
-          } else {
-            gh.classList.add("nav-item--hidden");
-          }
-        });
-
-        if (mainText.includes(query) || hasMatchingSub) {
-          item.classList.remove("nav-item--hidden");
-          highlightText(mainLink, query);
-        } else {
-          item.classList.add("nav-item--hidden");
-          highlightText(mainLink, "");
         }
+        item.classList.toggle("nav-item--hidden", !mainMatches && !anyMatch);
       });
 
       // 검색 결과 0건 안내 (Empty State)
@@ -314,7 +318,7 @@ export function initNavigation() {
     }
 
     const target = event.target;
-    if (target instanceof HTMLAnchorElement) {
+    if (target instanceof Element && target.closest("a")) {
       closeNavigation({ focusToggle: true });
     }
   });

@@ -382,6 +382,21 @@ function flashFeedback(button, status, msg, defaultLabel, isSuccess = true) {
  * Initializes interactive chips, live previews, and prompt copy handlers.
  */
 export function initPromptCopy() {
+  document.querySelectorAll("pre[data-worksheet]").forEach((sheet) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "prompt-item__copy-button";
+    button.textContent = "워크시트 복사";
+    const status = document.createElement("span");
+    status.className = "sr-only";
+    status.setAttribute("aria-live", "polite");
+    button.addEventListener("click", async () => {
+      const ok = await copyToClipboard(sheet.textContent.trim());
+      flashFeedback(button, status, ok ? "복사되었습니다!" : "복사 실패", "워크시트 복사", ok);
+    });
+    sheet.after(button, status);
+  });
+
   document.addEventListener("click", (e) => {
     const chip = e.target.closest(".itc");
     if (chip) {

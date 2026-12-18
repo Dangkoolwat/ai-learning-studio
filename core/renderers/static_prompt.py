@@ -278,27 +278,25 @@ def render_static_prompt_page(context: PageRendererContext) -> PageRendererResul
             _replace_placeholder,
             body_html_content,
         )
-        if source_html:
-            # [CRITICAL / 절대 규칙]: source_html은 본문(body_html_content)의 모든 카드
-            # (프롬프트, 함께 사용하면 좋은 프롬프트, AI 활용 TIP 등)가 완전히 끝난
-            # 맨 마지막 하단에 독립 배치한다. 중간 삽입 절대 금지.
-            body_html_content = f"{body_html_content.rstrip()}\n{source_html}"
-
-        body_html_content = re.sub(r'<div class="step-flow-arrow"[^>]*>↓</div>\s*', '', body_html_content)
-        body_html_content = re.sub(r'<div class="practice-step-card">\s*</div>', '', body_html_content)
+    # Card decoration and attribution belong to the page, even for reading-only lessons.
+    body_html_content = re.sub(r'<div class="step-flow-arrow"[^>]*>↓</div>\s*', '', body_html_content)
+    body_html_content = re.sub(r'<div class="practice-step-card">\s*</div>', '', body_html_content)
+    separate_collection = bool(prompt_blocks) and not has_placeholders
+    if source_html and not separate_collection:
+        body_html_content = f"{body_html_content.rstrip()}\n{source_html}"
 
     body_result = render_page_body_component(
         PageBodyComponent(body_html=body_html_content),
         context.component_templates,
     )
 
-    if prompt_blocks and not has_placeholders:
+    if separate_collection:
         prompt_items_html = "\n".join(result.rendered_html for result in prompt_item_results)
         section_result = render_prompt_collection_component(
             PromptCollectionComponent(prompt_items_html=prompt_items_html),
             context.component_templates,
         )
-        section_html = section_result.rendered_html
+        section_html = f"{section_result.rendered_html.rstrip()}\n{source_html}"
         component_results = (intro_result, body_result, *slider_results, *prompt_item_results, section_result)
     else:
         section_html = ""

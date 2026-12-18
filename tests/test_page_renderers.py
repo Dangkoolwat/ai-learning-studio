@@ -1,10 +1,13 @@
 """Unit tests for page renderers and dispatcher."""
 
+from dataclasses import replace
 from pathlib import Path
 import unittest
 
 from core.build_pipeline import parse_page_source
 from core.component_engine import load_approved_component_templates
+from core.errors import BuildError
+from core.lesson_references import SOURCE, URLS, without_reference_tags
 from core.page_registry import load_page_registry
 from core.page_renderers import APPROVED_RENDERER_IDS, RENDERER_REGISTRY, render_page
 from core.renderer_models import PageRendererContext
@@ -20,11 +23,46 @@ class PageRenderersTests(unittest.TestCase):
         self.component_templates = load_approved_component_templates(self.repo_root)
         self.registry = load_page_registry(self.repo_root / "data")
 
+    def test_reference_links_are_scoped_to_the_bibliography(self) -> None:
+        heading = "# 참고 자료 및 출처\n\n"
+        citation = f"[3] Farnam Street. [First Principles Thinking]({URLS[2]})."
+        source = Path(SOURCE)
+        html = render_markdown_fragment(heading + citation, source_path=source)
+        self.assertIn('id="references"', html)
+        self.assertIn('target="_blank" rel="noopener noreferrer"', html)
+        self.assertNotIn("://", without_reference_tags(html))
+        self.assertIn("://", without_reference_tags(html.replace('target="_blank"', 'target="_self"')))
+        for path, text in (
+            (Path("other.md"), heading + citation),
+            (Path("pages/sections/thinking-with-ai/first-principles.md"), heading + citation),
+            (source, citation),
+            (source, heading + citation.replace("https:", "http:")),
+            (source, heading + citation.replace(URLS[2], URLS[2] + "other/")),
+            (source, heading + citation.replace("[First", "![First")),
+            (source, heading + citation.replace("[3]", "[4]")),
+        ):
+            with self.subTest(text=text, path=path), self.assertRaises(BuildError):
+                render_markdown_fragment(text, source_path=path)
+
+    def test_lesson_table(self) -> None:
+        table = "| A | B |\n| --- | --- |\n| <script> | [홈](/) |"
+        html = render_markdown_fragment(table, source_path=Path("lesson.md"))
+        self.assertIn('<th scope="col">A</th>', html)
+        self.assertIn('<td>&lt;script&gt;</td><td><a href="/">홈</a></td>', html)
+        fenced = render_markdown_fragment(f"```\n{table}\n```", source_path=Path("lesson.md"))
+        self.assertNotIn("<table", fenced)
+        with self.assertRaisesRegex(BuildError, "inconsistent table columns"):
+            render_markdown_fragment(table + "\n| invalid |", source_path=Path("lesson.md"))
+
     def test_renderer_registry_completeness(self) -> None:
         """Verify all approved renderer IDs are registered."""
         for renderer_id in APPROVED_RENDERER_IDS:
             self.assertIn(renderer_id, RENDERER_REGISTRY)
             self.assertTrue(callable(RENDERER_REGISTRY[renderer_id]))
+
+    def test_lesson_worksheet_keeps_literal_text(self) -> None:
+        html = render_markdown_fragment("```worksheet\n1. 목표\n답: <메모>\n```", source_path=Path("lesson.md"))
+        self.assertIn("<pre data-worksheet><code>1. 목표\n답: &lt;메모&gt;</code></pre>", html)
 
     def test_render_static_prompt_page(self) -> None:
         """Verify static-prompt page renderer execution."""
@@ -108,6 +146,24 @@ class PageRenderersTests(unittest.TestCase):
             self.assertNotIn('practice-step-card', after_source.split('</div>', 2)[-1],
                 "No practice-step-card should appear after the Source box"
             )
+
+            # Adding a control block must not change card separators or attribution.
+            reading = "시작 ↓ 끝\n\n---\n\n다음 학습"
+            fragment = render_markdown_fragment(reading, source_path=source_path)
+            self.assertIn("step-flow-arrow", fragment)
+            for source in ("", "수업 자료"):
+                with self.subTest(source=source):
+                    lesson = replace(
+                        ctx, raw_markdown_source=reading, markdown_body=reading,
+                        parsed_front_matter={"source": source}, rendered_markdown_html=fragment,
+                        control_blocks=(), heading_structure=(), source_heading_count=0,
+                    )
+                    body = render_page(lesson).main_html
+                    self.assertNotIn("step-flow-arrow", body)
+                    self.assertIn("시작 ↓ 끝", body)
+                    self.assertEqual(body.count('class="prompt-item__source"'), int(bool(source)))
+                    if source:
+                        self.assertGreater(body.index(source), body.index("다음 학습"))
 
     def test_render_prompt_builder_page(self) -> None:
         """Verify prompt-builder page renderer execution."""
