@@ -1768,6 +1768,58 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-hanlons-razor",
+      "title": "악의 대신 오해·상황부터 확인하기 · 한론의 면도날",
+      "description": "상대가 일부러 그랬다고 단정하기 전에 실수, 오해, 상황 요인부터 점검하고 정중한 확인 질문을 만듭니다. (한론의 면도날 / Hanlon's Razor)",
+      "route": "/prompt-snippets/hanlons-razor/",
+      "source": "pages/sections/prompt-snippets/hanlons-razor.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 121,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-steelman",
+      "title": "상대 주장을 가장 강하게 만들어 보기 · 강철인간 논증",
+      "description": "내가 동의하지 않는 의견을 허수아비처럼 깎아내리지 않고, 가장 설득력 있는 형태로 재구성한 뒤 내 생각과 비교합니다. (강철인간 논증 / Steelmanning)",
+      "route": "/prompt-snippets/steelman/",
+      "source": "pages/sections/prompt-snippets/steelman.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 122,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-thought-experiment",
+      "title": "극단 조건·무지의 베일로 규칙 시험하기 · 사고 실험",
+      "description": "실행하기 전에 머릿속 모의실험으로 규칙의 공정성과 숨은 취약점을 점검합니다. (사고 실험 · 무지의 베일 / Thought Experiment)",
+      "route": "/prompt-snippets/thought-experiment/",
+      "source": "pages/sections/prompt-snippets/thought-experiment.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 123,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-decision-journal",
+      "title": "의사결정 일지: 판단 근거와 예상 결과 남기기",
+      "description": "결정을 내리는 순간의 근거, 예상 결과, 확신도, 감정 상태를 기록해 사후 합리화를 막고 판단력을 키웁니다. (의사결정 일지 / Decision Journal)",
+      "route": "/prompt-snippets/decision-journal/",
+      "source": "pages/sections/prompt-snippets/decision-journal.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 124,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

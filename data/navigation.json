@@ -336,6 +336,13 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-hanlons-razor",
+          "label": "악의 대신 오해·상황부터 확인하기 · 한론의 면도날",
+          "description": "상대가 일부러 그랬다고 단정하기 전에 실수, 오해, 상황 요인부터 점검하고 정중한 확인 질문을 만듭니다. (한론의 면도날 / Hanlon's Razor)",
+          "route": "/prompt-snippets/hanlons-razor/",
+          "group": "🔍 검토 & 문제 찾기"
+        },
+        {
           "id": "prompt-snippets-get-ideas",
           "label": "다양한 아이디어 얻기",
           "description": "막막할 때 창의적인 영감과 브레인스토밍",
@@ -378,6 +385,13 @@
           "label": "반대 의견 들어보기",
           "description": "내 결정이 확실한지 점검하기 위해 가장 논리적인 반론을 미리 들어봅니다. (악마의 변호인 / Devil's Advocate)",
           "route": "/prompt-snippets/listen-opposing/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-steelman",
+          "label": "상대 주장을 가장 강하게 만들어 보기 · 강철인간 논증",
+          "description": "내가 동의하지 않는 의견을 허수아비처럼 깎아내리지 않고, 가장 설득력 있는 형태로 재구성한 뒤 내 생각과 비교합니다. (강철인간 논증 / Steelmanning)",
+          "route": "/prompt-snippets/steelman/",
           "group": "🧭 아이디어 & 판단"
         },
         {
@@ -438,6 +452,13 @@
           "group": "🧭 아이디어 & 판단"
         },
         {
+          "id": "prompt-snippets-thought-experiment",
+          "label": "극단 조건·무지의 베일로 규칙 시험하기 · 사고 실험",
+          "description": "실행하기 전에 머릿속 모의실험으로 규칙의 공정성과 숨은 취약점을 점검합니다. (사고 실험 · 무지의 베일 / Thought Experiment)",
+          "route": "/prompt-snippets/thought-experiment/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
           "id": "prompt-snippets-reflect-myself",
           "label": "AI에게 비친 내 생각과 결정 패턴",
           "description": "대화 내용을 바탕으로 내가 자주 보이는 생각과 결정 패턴을 한 걸음 떨어져 돌아보기",
@@ -459,6 +480,14 @@
           "description": "유지할 점(Keep)-아쉬운 점(Problem)-다음 시도(Try) 3단계로 실행력 있는 회고 작성 (KPT 회고)",
           "route": "/prompt-snippets/kpt-retrospective/",
           "group": "🪞 회고 & 자산화"
+        },
+        {
+          "id": "prompt-snippets-decision-journal",
+          "label": "의사결정 일지: 판단 근거와 예상 결과 남기기",
+          "description": "결정을 내리는 순간의 근거, 예상 결과, 확신도, 감정 상태를 기록해 사후 합리화를 막고 판단력을 키웁니다. (의사결정 일지 / Decision Journal)",
+          "route": "/prompt-snippets/decision-journal/",
+          "group": "🪞 회고 & 자산화",
+          "featured": true
         }
       ]
     },
