@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-worksheet
 title: 19. 종이 한 장에 내 생각 펼치기
 description: 아홉 가지 질문에 먼저 답하고 AI의 분석과 비교해 보세요.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 직접 작성해 보기

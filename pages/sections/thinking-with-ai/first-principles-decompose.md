@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-decompose
 title: 06. 큰 문제를 어떻게 나눌까요?
 description: 로켓 재료비와 자기소개서 사례로 큰 문제를 나누는 법을 익힙니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 실제 사례 — 일론 머스크는 로켓을 어떻게 바라봤을까요?

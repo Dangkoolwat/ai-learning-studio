@@ -1252,11 +1252,12 @@ html[data-theme-mode="dark"] .badge-ai--universal {
   color: var(--site-text-muted);
   font-size: 0.86rem;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.4rem;
 }
 
 .prompt-item__source-label {
+  flex-shrink: 0;
   white-space: nowrap;
   font-weight: 650;
   color: var(--site-text);
@@ -1948,7 +1949,7 @@ html.js .site-nav-toggle {
 
 .page-body .lesson-reference {
   display: grid;
-  grid-template-columns: 2em minmax(0, 1fr);
+  grid-template-columns: 2.75em minmax(0, 1fr);
   margin-block: 0.6rem;
   color: var(--site-text-secondary);
   font-size: 0.9375rem;

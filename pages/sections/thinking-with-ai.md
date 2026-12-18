@@ -164,7 +164,7 @@ AI Learning Studio는 자료를 조사하고 출처를 확인하는 과정부터
 
 교육용으로 만든 인물과 채용공고, 실습 수치, AI 대화는 가상 예시입니다. 실제 조사 결과나 대화 기록과 구분해 주세요.
 
-[첫 수업에 참고한 게시물과 문헌 8건 보기](#references)
+[첫 수업에 참고한 게시물과 문헌 12건 보기](#references)
 
 ---
 
@@ -213,12 +213,22 @@ AI Learning Studio는 자료를 조사하고 출처를 확인하는 과정부터
 
 [4] James Clear. [First Principles: Elon Musk on the Power of Thinking for Yourself](https://jamesclear.com/first-principles).
 
+[5] Farnam Street. [Second-Order Thinking: What Smart People Use to Outperform](https://fs.blog/second-order-thinking/). 2차적 사고 해설.
+
 ## 사례 및 문제 해결 기법
 
-[5] Chris Anderson (2012). [Elon Musk’s Mission to Mars](https://www.wired.com/2012/10/ff-elon-musk-qa/). WIRED. 로켓 원자재 가격에 관한 인터뷰.
+[6] Chris Anderson (2012). [Elon Musk’s Mission to Mars](https://www.wired.com/2012/10/ff-elon-musk-qa/). WIRED. 로켓 원자재 가격에 관한 인터뷰.
 
-[6] Institute for Healthcare Improvement. [5 Whys: Finding the Root Cause](https://www.ihi.org/library/tools/5-whys-finding-root-cause).
+[7] Institute for Healthcare Improvement. [5 Whys: Finding the Root Cause](https://www.ihi.org/library/tools/5-whys-finding-root-cause).
 
-[7] Quote Investigator (2019). [No One Wants a Drill. What They Want Is the Hole](https://quoteinvestigator.com/2019/03/23/drill/). 드릴 비유의 유래.
+[8] Quote Investigator (2019). [No One Wants a Drill. What They Want Is the Hole](https://quoteinvestigator.com/2019/03/23/drill/). 드릴 비유의 유래.
 
-[8] Caltech Magazine (2018). [Feynman at 100](https://magazine.caltech.edu/post/feynman-at-100). 데이비드 굿스타인의 회고.
+[9] Snopes. [Grandma’s Cooking Secret](https://www.snopes.com/fact-check/grandmas-cooking-secret/). 할머니의 작은 팬(햄 양끝 자르기) 구전 일화의 유래.
+
+[10] Caltech Magazine (2018). [Feynman at 100](https://magazine.caltech.edu/post/feynman-at-100). 데이비드 굿스타인의 회고.
+
+## AI 특성 및 건강·생활 참고
+
+[11] Mrinank Sharma et al. (2023). [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548). arXiv:2310.13548 (ICLR 2024). AI의 과도한 동조(Sycophancy) 현상 연구.
+
+[12] Centers for Disease Control and Prevention (CDC). [What Counts as Physical Activity for Adults](https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html). 성인 유산소·근력 운동의 기본 조건 안내.

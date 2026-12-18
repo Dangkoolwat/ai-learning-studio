@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-automate
 title: 16. 주간 보고서 작성을 자동화하고 싶어요
 description: 주간 보고서를 만드는 데 어디서 시간이 가장 많이 드는지 확인합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 자동화하기 전에 시간을 재 보세요

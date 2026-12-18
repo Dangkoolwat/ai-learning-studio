@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-dialogue
 title: 21. 대화 중에 판단이 달라진다면
 description: 엑셀 보고서와 취업 상담에서 질문 하나가 계획을 어떻게 바꾸는지 살펴봅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # AI와의 대화는 어떻게 진행될까요?

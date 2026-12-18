@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-assumptions
 title: 18. 가정을 발견하는 다섯 가지 질문
 description: 중요한 결정을 앞두고 내 판단을 바꿀 만한 증거를 찾아봅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 가정을 발견하는 다섯 가지 질문

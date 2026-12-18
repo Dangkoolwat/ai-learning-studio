@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-job-search
 title: 15. 자격증이 없어서 취업할 수 없어요
 description: 수진 씨가 6개월과 30만 원을 어떻게 쓸지 여섯 단계로 검토합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 내 문제에 적용해 보기

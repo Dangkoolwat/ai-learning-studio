@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-coach
 title: 20. AI에게 한 번에 한 가지씩 질문받기
 description: 빠른 가정 점검, 여섯 단계 실습, 반론과 검증 중 지금 필요한 대화를 골라 보세요.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # AI와 함께 생각해 보기

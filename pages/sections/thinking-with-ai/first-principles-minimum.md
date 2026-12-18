@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-minimum
 title: 09. 어디까지 줄여도 제 역할을 할까요?
 description: 보고서에서 한 항목을 빼면 어떤 결정을 내리기 어려울까요?
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 하나를 빼면 어떤 결정이 어려워질까요?

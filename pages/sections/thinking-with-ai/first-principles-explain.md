@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-explain
 title: 11. 처음 듣는 사람에게 설명해 보기
 description: 축제에 처음 오는 친구에게 홍보 계획을 설명해 보세요.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 친구가 듣고 바로 따라 할 수 있을까요?

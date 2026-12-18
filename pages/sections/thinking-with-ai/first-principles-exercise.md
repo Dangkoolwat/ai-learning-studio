@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-exercise
 title: 14. 운동할 시간이 없어요
 description: 퇴근 후 20분이 비는 날에 할 수 있는 일을 찾아봅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 운동 시간과 이동 시간을 나눠 보세요

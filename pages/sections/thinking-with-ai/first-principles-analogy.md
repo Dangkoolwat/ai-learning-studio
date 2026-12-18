@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-analogy
 title: 01. 우리는 왜 남의 방법을 따라 할까요?
 description: 선배의 취업 준비 방법이 내게도 맞을지 따져 보세요.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 잠깐, 꼭 그렇게 해야 할까요?

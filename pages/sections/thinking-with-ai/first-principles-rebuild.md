@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-rebuild
 title: 10. 사실에서 출발해 다시 조립하기
 description: 홍보 글 한 편이 필요하다면 어떤 경험으로 쓸 수 있을까요?
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 예시를 보기 전에 내 답부터 적기

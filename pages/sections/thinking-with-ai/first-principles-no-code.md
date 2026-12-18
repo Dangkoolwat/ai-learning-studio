@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-no-code
 title: 17. 코딩을 몰라서 AI를 활용할 수 없어요
 description: 가상 업무 메모로 AI를 시험하고 계산과 표현을 직접 확인합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 코딩 없이 어디까지 할 수 있을까요?

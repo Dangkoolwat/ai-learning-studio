@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-experiment
 title: 12. 계획을 믿기 전에 작게 시험하기
 description: 친구 두 명에게 길 안내문을 보여 주기 전에 판단 기준부터 정합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 시험하기 전에 정할 세 가지

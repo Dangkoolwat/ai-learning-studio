@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-constraints
 title: 08. 실제 한계일까요, 예전부터 해 오던 방식일까요?
 description: 지현 씨의 보고서와 동아리 신청서에서 지금도 필요한 절차를 찾아봅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 원래 그렇게 하는 거야?

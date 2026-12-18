@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-when-to-use
 title: 13. 언제 기존 방법을 쓰는 편이 좋을까요?
 description: 다시 따져 볼 때와 익숙한 방법을 그대로 써도 좋을 때를 비교합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 언제 사용하면 좋을까요?

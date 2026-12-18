@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-five-whys
 title: 07. ‘왜?’를 몇 번 물어야 할까요?
 description: 과제를 늦게 내는 학생과 지원 마감을 놓친 수진 씨의 사정을 따라가 봅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성했습니다.
+source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
 ---
 
 # 문제가 반복된다면 ‘왜?’를 물어보세요
