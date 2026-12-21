@@ -3,10 +3,19 @@ registry_id: thinking-with-ai-first-principles-decompose
 title: 06. 큰 문제를 어떻게 나눌까요?
 description: 로켓 재료비와 자기소개서 사례로 큰 문제를 나누는 법을 익힙니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
-# 실제 사례 — 일론 머스크는 로켓을 어떻게 바라봤을까요?
+# 큰 문제는 가장 작은 요소로 쪼개 보세요
+
+막막한 문제를 통째로 바라보면 선택지가 보이지 않습니다. 문제를 구성 요소로 나누면 비용과 노력이 가장 많이 드는 지점이 예상과 다르다는 사실을 발견할 수 있습니다.
+
+| 접근 방식 | 질문 | 보이는 선택지 |
+| --- | --- | --- |
+| 통째로 보기 | 어떻게 하면 로켓을 더 싸게 살까? | 기존 완제품 가격 비교에 머무름 |
+| 요소로 분해하기 | 로켓은 어떤 재료와 공정으로 이루어져 있을까? | 원재료·설계·제작 방식까지 새로운 대안 탐색 |
+
+## 실제 사례 · 일론 머스크는 로켓을 어떻게 바라봤을까요?
 
 2000년대 초 일론 머스크는 화성에 로켓을 보내는 계획을 추진했습니다.
 
@@ -21,23 +30,15 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 2012년 WIRED 인터뷰에서 머스크는 이러한 원자재의 시장 가격을 계산해 보니 일반적인 로켓 가격의 약 2%에 해당했다고 설명했습니다.
 
+![완성 로켓 구매가 100%를 알루미늄 합금, 티타늄, 구리, 탄소섬유 등 원자재로 분해하면 시장가가 약 2%임을 보여 주는 개념도](/assets/images/thinking-with-ai/first-principles-decompose/concept.webp)
+
 이 과정에서 로켓을 직접 설계하고 제작하는 방법을 검토하게 됩니다.
-
-**기존 질문**
-
-어떻게 하면 로켓을 더 저렴하게 구매할 수 있을까?
-
-↓
-
-**근본적인 질문**
-
-로켓은 무엇으로 구성되어 있고, 직접 제작하려면 무엇이 필요할까?
 
 물론 원자재만 있다고 로켓을 만들 수 있는 것은 아닙니다. 연구개발, 인건비, 제조설비, 품질 관리, 안전성 검증 등 수많은 비용과 기술이 필요합니다.
 
-이 사례에서 배울 점은 기존 가격이나 관행의 구성 요소를 분석하면 새로운 가능성을 발견할 수 있다는 것입니다.
+이 사례가 보여 주듯, 기존 가격이나 관행을 구성 요소로 나눠 보면 새로운 길이 열립니다.
 
-참고 자료 — Elon Musk's Mission to Mars, WIRED, 2012
+참고 자료 · Elon Musk's Mission to Mars, WIRED, 2012
 
 ---
 
@@ -57,7 +58,7 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 05. 내가 정말 원하는 것은 무엇일까요?](/thinking-with-ai/first-principles-goals/)
 

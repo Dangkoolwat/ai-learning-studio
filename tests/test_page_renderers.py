@@ -25,17 +25,17 @@ class PageRenderersTests(unittest.TestCase):
 
     def test_reference_links_are_scoped_to_the_bibliography(self) -> None:
         heading = "# 참고 자료 및 출처\n\n"
-        citation = f"[3] Farnam Street. [First Principles Thinking]({URLS[2]})."
-        two_digit_citation = f"[12] Centers for Disease Control and Prevention (CDC). [What Counts as Physical Activity for Adults]({URLS[11]})."
+        citation = f"[2] Farnam Street. [First Principles Thinking]({URLS[1]})."
+        two_digit_citation = f"[11] Centers for Disease Control and Prevention (CDC). [What Counts as Physical Activity for Adults]({URLS[10]})."
         source = Path(SOURCE)
-        self.assertEqual(len(URLS), 12)
+        self.assertEqual(len(URLS), 11)
         html = render_markdown_fragment(heading + citation, source_path=source)
         self.assertIn('id="references"', html)
         self.assertIn('target="_blank" rel="noopener noreferrer"', html)
         self.assertNotIn("://", without_reference_tags(html))
         self.assertIn("://", without_reference_tags(html.replace('target="_blank"', 'target="_self"')))
         two_digit_html = render_markdown_fragment(heading + two_digit_citation, source_path=source)
-        self.assertIn('class="reference-number">[12]</span>', two_digit_html)
+        self.assertIn('class="reference-number">[11]</span>', two_digit_html)
         self.assertIn('target="_blank" rel="noopener noreferrer"', two_digit_html)
         self.assertNotIn("://", without_reference_tags(two_digit_html))
         for path, text in (
@@ -43,11 +43,11 @@ class PageRenderersTests(unittest.TestCase):
             (Path("pages/sections/thinking-with-ai/first-principles.md"), heading + citation),
             (source, citation),
             (source, heading + citation.replace("https:", "http:")),
-            (source, heading + citation.replace(URLS[2], URLS[2] + "other/")),
+            (source, heading + citation.replace(URLS[1], URLS[1] + "other/")),
             (source, heading + citation.replace("[First", "![First")),
-            (source, heading + citation.replace("[3]", "[4]")),
-            (source, heading + two_digit_citation.replace("[12]", "[13]")),
-            (source, heading + two_digit_citation.replace("[12]", "[99]")),
+            (source, heading + citation.replace("[2]", "[3]")),
+            (source, heading + two_digit_citation.replace("[11]", "[12]")),
+            (source, heading + two_digit_citation.replace("[11]", "[99]")),
         ):
             with self.subTest(text=text, path=path), self.assertRaises(BuildError):
                 render_markdown_fragment(text, source_path=path)

@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-experiment
 title: 12. 계획을 믿기 전에 작게 시험하기
 description: 친구 두 명에게 길 안내문을 보여 주기 전에 판단 기준부터 정합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 시험하기 전에 정할 세 가지
@@ -45,9 +45,12 @@ description: 결과가 예상과 다를 때 무엇을 멈출지 먼저 정하세
 
 **생각의 원칙** · 어떤 결과가 나오면 내 계획을 바꿀지 미리 정하세요.
 
+- [사전 부검(Pre-mortem)](/prompt-snippets/pre-mortem/)으로 작은 시험을 시작하기 전에 실패 요인을 미리 짚어 보세요.
+- [사고 실험](/prompt-snippets/thought-experiment/)으로 비용을 쓰기 전에 머릿속에서 먼저 조건을 바꿔 시험해 볼 수 있습니다.
+
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 11. 처음 듣는 사람에게 설명해 보기](/thinking-with-ai/first-principles-explain/)
 

@@ -200,6 +200,10 @@ export function initNavigation() {
             group.classList.toggle("nav-item--hidden", isSearching);
             continue;
           }
+          if (row.classList.contains("sub-nav-standalone-item")) {
+            group = null;
+            groupMatches = false;
+          }
           const label = row.querySelector(".sub-nav-label");
           const matches = groupMatches || row.textContent.toLowerCase().includes(query);
           row.classList.toggle("nav-item--hidden", !matches);

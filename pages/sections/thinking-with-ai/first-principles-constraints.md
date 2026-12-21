@@ -1,9 +1,9 @@
 ---
 registry_id: thinking-with-ai-first-principles-constraints
 title: 08. 실제 한계일까요, 예전부터 해 오던 방식일까요?
-description: 지현 씨의 보고서와 동아리 신청서에서 지금도 필요한 절차를 찾아봅니다.
+description: 할머니의 햄 일화와 주간 보고서로 과거의 관습과 지금도 필요한 조건을 구분합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 원래 그렇게 하는 거야?
@@ -12,11 +12,18 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 ## 할머니는 왜 햄 양끝을 잘랐을까요?
 
-원자료에 실린 일화를 수업용으로 각색했습니다. 한 가족은 오븐에 햄을 넣기 전에 늘 양끝을 잘랐습니다. 맛을 내는 비결일까요? 처음 그렇게 요리한 할머니에게 물어보니 당시 쓰던 팬이 작아서 햄이 통째로 들어가지 않았다고 합니다.
+오래전부터 전해 내려오는 ‘할머니의 햄’ 일화를 살펴봅시다. 한 가족은 3대째 오븐에 햄을 넣기 전에 늘 양끝을 잘랐습니다. 맛을 내는 비결일까요? 처음 그렇게 요리한 할머니에게 물어보니 당시 쓰던 팬이 작아서 햄이 통째로 들어가지 않았다고 합니다.
+
+| 구분 | 과거의 조건 | 지금의 조건 |
+| --- | --- | --- |
+| 상황 | 작은 오븐 팬을 사용함 | 큰 오븐 팬을 사용함 |
+| 규칙의 유효성 | 팬 크기에 맞추기 위해 필수였음 | 이유가 사라졌으므로 규칙도 바꿀 수 있음 |
+
+![할머니의 햄 일화와 주간 보고서 사례로 과거의 제약이 사라지면 규칙도 바꿀 수 있음을 비교한 개념도](/assets/images/thinking-with-ai/first-principles-constraints/concept.webp)
 
 지금 쓰는 팬에 햄이 들어간다면 어떻게 하시겠어요? 같은 질문을 회사에서 매주 쓰는 보고서에도 던져 봅시다.
 
-## 사례 — 아무도 읽지 않는 주간 보고서
+## 사례 · 아무도 읽지 않는 주간 보고서
 
 신입사원 지현 씨는 매주 금요일마다 주간 업무 보고서를 작성합니다.
 
@@ -76,9 +83,11 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 **생각의 원칙** · 예전에 필요했던 이유와 지금도 지켜야 하는 조건을 구분하세요.
 
+[내가 당연하다고 생각한 가정 찾기 프롬프트로 바로 점검하기](/prompt-snippets/audit-assumptions/)
+
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 07. ‘왜?’를 몇 번 물어야 할까요?](/thinking-with-ai/first-principles-five-whys/)
 

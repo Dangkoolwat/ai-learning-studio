@@ -1,12 +1,19 @@
 ---
 registry_id: thinking-with-ai-first-principles-minimum
 title: 09. 어디까지 줄여도 제 역할을 할까요?
-description: 보고서에서 한 항목을 빼면 어떤 결정을 내리기 어려울까요?
+description: 기존 방식과 최소치(핵심 수치 3개)를 비교해 꼭 필요한 요소만 남기는 법을 익힙니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 하나를 빼면 어떤 결정이 어려워질까요?
+
+관습적으로 해 오던 방식과 **‘이것만 있어도 목적을 달성할 수 있는 최소치’**를 나란히 비교해 보면, 불필요한 단계가 한눈에 드러납니다.
+
+| 구분 | 기존 방식 | 최소치와 비교 |
+| --- | --- | --- |
+| 주간 보고서 | 상세 보고서 10쪽 (약 3시간) | 핵심 수치 3개 (약 20분) |
+| 발표 준비 | 유료 도구부터 구독 | 기존 도구로 핵심 슬라이드 1장 제작 |
 
 금요일마다 열 쪽짜리 보고서를 만듭니다. 팀장이 월요일 회의에서 결정할 일은 다음 주 인력 배치입니다. 무엇만 있어도 그 결정을 내릴 수 있을까요?
 
@@ -25,7 +32,7 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 08. 실제 한계일까요, 예전부터 해 오던 방식일까요?](/thinking-with-ai/first-principles-constraints/)
 

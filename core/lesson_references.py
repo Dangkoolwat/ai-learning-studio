@@ -3,10 +3,9 @@
 from html import escape
 import re
 
-PAGE_ID = "thinking-with-ai"
-SOURCE = "pages/sections/thinking-with-ai.md"
+PAGE_ID = "thinking-with-ai-references"
+SOURCE = "pages/sections/thinking-with-ai/references.md"
 URLS = (
-    "https://www.threads.com/@qjc.ai/post/DhE7asPmcyF",
     "https://classics.mit.edu/Aristotle/metaphysics.5.v.html",
     "https://fs.blog/first-principles/",
     "https://jamesclear.com/first-principles",

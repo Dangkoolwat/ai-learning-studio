@@ -1,16 +1,26 @@
 ---
 registry_id: thinking-with-ai-first-principles-worksheet
 title: 19. 종이 한 장에 내 생각 펼치기
-description: 아홉 가지 질문에 먼저 답하고 AI의 분석과 비교해 보세요.
+description: 한 페이지 5단계 분해법과 9칸 워크시트로 내 생각을 정리하고 AI 분석과 비교합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
-# 직접 작성해 보기
+# 한 페이지로 문제 분해하기 5단계
 
-종이 한 장이나 스마트폰의 메모 앱을 준비해 주세요.
+종이 한 장이나 스마트폰의 메모 앱을 준비해 주세요. 지금 해결하고 싶은 문제 하나를 아래 5단계 순서대로 펼쳐 보면 머릿속에 뒤섞여 있던 사실과 가정이 분리됩니다.
 
-지금 여러분이 해결하고 싶은 문제 하나를 떠올려 봅시다.
+1. 맨 위에 문제를 한 문장으로 쓰기
+2. 문제에 대한 생각을 한 줄씩 적기
+3. 직접 확인하지 않은 가정에 줄 긋기
+4. 남은 사실에 동그라미 치기
+5. 표시한 사실만으로 해법 세 가지 찾기
+
+![문제 한 문장 적기부터 가정 줄 긋기, 사실 동그라미 치기, 해법 세 가지 찾기까지 한 페이지 분해 5단계 개념도](/assets/images/thinking-with-ai/first-principles-worksheet/concept.webp)
+
+## 직접 작성해 보기 (9칸 상세 워크시트)
+
+5단계에 익숙해졌다면 아래 아홉 칸을 채워 AI의 분석과 비교해 보세요.
 
 | 작성 항목 | 나의 답변 |
 | --- | --- |
@@ -94,9 +104,12 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 **생각의 원칙** · AI의 의견을 듣기 전에 내 판단을 먼저 기록하세요.
 
+- [문제 먼저 진단하기](/prompt-snippets/diagnose-first/)로 워크시트에 적은 고민의 핵심 원인을 짚어 보세요.
+- [더 나은 질문 만들기](/prompt-snippets/ask-better/)로 AI에게 건넬 질문을 구체적으로 다듬을 수 있습니다.
+
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 18. 가정을 발견하는 다섯 가지 질문](/thinking-with-ai/first-principles-assumptions/)
 

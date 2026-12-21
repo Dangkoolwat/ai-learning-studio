@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-goals
 title: 05. 내가 정말 원하는 것은 무엇일까요?
 description: 드릴을 사려는 이유부터 자기소개서에 쓸 AI를 고르는 기준까지 살펴봅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 내가 원하는 것은 정말 무엇일까요?
@@ -76,7 +76,7 @@ description: 내가 고른 방법을 쓰지 않고도 목표를 말할 수 있�
 
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 04. 당연한 일에 질문하기가 왜 불편할까요?](/thinking-with-ai/first-principles-questions/)
 

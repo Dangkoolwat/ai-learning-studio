@@ -1,14 +1,25 @@
 ---
 registry_id: thinking-with-ai-first-principles-explain
 title: 11. 처음 듣는 사람에게 설명해 보기
-description: 축제에 처음 오는 친구에게 홍보 계획을 설명해 보세요.
+description: 파인만 기법으로 어려운 개념을 쉬운 말로 설명하며 이해의 빈틈을 찾아냅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
-# 친구가 듣고 바로 따라 할 수 있을까요?
+# 쉽게 설명할 수 있어야 진짜 아는 것입니다 (파인만 기법)
 
-물리학자 리처드 파인만이 한 물리 현상을 대학 신입생에게 설명할 강의로 준비하다가, 쉽게 풀어내지 못한 대목에서 자신의 이해를 돌아봤다는 동료의 회고가 있습니다.
+물리학자 리처드 파인만은 복잡한 개념을 초보자에게 쉽게 설명하는 과정에서, 말이 막히는 지점이 바로 자신이 아직 제대로 이해하지 못한 부분임을 확인했습니다. 이를 **파인만 기법(Feynman Technique)**이라고 합니다.
+
+| 설명 방식 | 특징 | 결과 |
+| --- | --- | --- |
+| 어려운 말·전문 용어 | 뜻이 모호하고 허점이 가려짐 | 듣는 사람도, 말하는 나도 이해하기 어려움 |
+| 쉬운 말·구체적 행동 | 핵심과 빠진 단계가 분명히 드러남 | 막힌 부분을 찾아 바로 보완할 수 있음 |
+
+![어려운 말로 설명할 때와 쉬운 말로 설명할 때 이해도와 빈틈 발견 차이를 비교한 파인만 기법 개념도](/assets/images/thinking-with-ai/first-principles-explain/concept.webp)
+
+## 친구가 듣고 바로 따라 할 수 있을까요?
+
+실제로 파인만이 한 물리 현상을 대학 신입생에게 설명할 강의로 준비하다가, 쉽게 풀어내지 못한 대목에서 자신의 이해를 돌아봤다는 동료의 회고가 있습니다.
 
 우리도 한 번 해 보겠습니다. “타깃 맞춤형 홍보를 하겠습니다”라는 말을 친구에게 어떻게 설명할까요?
 
@@ -33,9 +44,11 @@ description: AI가 설명을 대신 쓰기 전에 내가 적은 두 문장부터
 
 **생각의 원칙** · 쉬운 말로 바꾸다가 막힌 부분을 다음에 확인할 질문으로 적으세요.
 
+[수준별 설명 바꾸기 (파인만 기법) 프롬프트로 내 설명 점검하기](/prompt-snippets/change-level/)
+
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 10. 사실에서 출발해 다시 조립하기](/thinking-with-ai/first-principles-rebuild/)
 

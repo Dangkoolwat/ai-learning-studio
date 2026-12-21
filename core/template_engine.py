@@ -171,7 +171,13 @@ def build_navigation_items_html(
                     )
                 sub_href = route_href_for_output(current_output_path, sub.route, dist_root)
                 sub_is_current = current_page.id == sub.id or current_route == _normalize_route(sub.route)
-                sub_item_class = "sub-navigation-item is-current" if sub_is_current else "sub-navigation-item"
+                if not sub.group and current_group is not None:
+                    sub_classes = ["sub-nav-standalone-item"]
+                else:
+                    sub_classes = ["sub-navigation-item"]
+                if sub_is_current:
+                    sub_classes.append("is-current")
+                sub_item_class = " ".join(sub_classes)
                 sub_aria = ' aria-current="page"' if sub_is_current else ""
                 sub_badge_html = ' <span class="sub-nav-badge--featured" aria-label="추천">추천</span>' if sub.featured else ""
                 sub_items_list.append(

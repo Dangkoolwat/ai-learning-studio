@@ -1460,7 +1460,7 @@
     {
       "id": "thinking-with-ai",
       "title": "AI와 함께 생각하기",
-      "description": "내가 당연하게 여긴 조건을 AI와 함께 살펴보고, 내 선택이 맞는지 직접 시험해 보세요.",
+      "description": "AI를 정답 자판기가 아닌 사고 파트너로 활용해, 문제의 본질을 찾고 논리적으로 해결하는 법을 배웁니다.",
       "route": "/thinking-with-ai/",
       "source": "pages/sections/thinking-with-ai.md",
       "type": "static-prompt",
@@ -1472,7 +1472,7 @@
     },
     {
       "id": "thinking-with-ai-first-principles",
-      "title": "제1원리 사고 · 당연한 것을 의심하기",
+      "title": "제1원리 사고법 · 당연한 것을 의심하기",
       "description": "취업 준비부터 업무 자동화까지, 사실과 가정을 나눠 해결책을 찾고 작은 실험으로 확인합니다.",
       "route": "/thinking-with-ai/first-principles/",
       "source": "pages/sections/thinking-with-ai/first-principles.md",
@@ -1498,8 +1498,8 @@
     },
     {
       "id": "thinking-with-ai-first-principles-foundations",
-      "title": "02. 제1원리 사고란 무엇일까요?",
-      "description": "레고 자동차로 다리를 만들면서 유추와 제1원리 사고의 차이를 알아봅니다.",
+      "title": "02. 제1원리 사고법이란 무엇일까요?",
+      "description": "레고 자동차로 다리를 만들며 유추와 제1원리 사고법의 차이를 익힙니다.",
       "route": "/thinking-with-ai/first-principles-foundations/",
       "source": "pages/sections/thinking-with-ai/first-principles-foundations.md",
       "type": "static-prompt",
@@ -1512,7 +1512,7 @@
     {
       "id": "thinking-with-ai-first-principles-facts",
       "title": "03. 어디까지가 사실일까요?",
-      "description": "민수 씨가 AI 수업에 신청하기 전, 사실과 가정, 추론과 미확인 정보를 구분해 봅니다.",
+      "description": "사실·가정·추론·미확인 정보를 네 칸으로 나눠 근거 있는 판단 기준을 세웁니다.",
       "route": "/thinking-with-ai/first-principles-facts/",
       "source": "pages/sections/thinking-with-ai/first-principles-facts.md",
       "type": "static-prompt",
@@ -1577,7 +1577,7 @@
     {
       "id": "thinking-with-ai-first-principles-constraints",
       "title": "08. 실제 한계일까요, 예전부터 해 오던 방식일까요?",
-      "description": "지현 씨의 보고서와 동아리 신청서에서 지금도 필요한 절차를 찾아봅니다.",
+      "description": "할머니의 햄 일화와 주간 보고서로 과거의 관습과 지금도 필요한 조건을 구분합니다.",
       "route": "/thinking-with-ai/first-principles-constraints/",
       "source": "pages/sections/thinking-with-ai/first-principles-constraints.md",
       "type": "static-prompt",
@@ -1590,7 +1590,7 @@
     {
       "id": "thinking-with-ai-first-principles-minimum",
       "title": "09. 어디까지 줄여도 제 역할을 할까요?",
-      "description": "보고서에서 한 항목을 빼면 어떤 결정을 내리기 어려울까요?",
+      "description": "기존 방식과 최소치(핵심 수치 3개)를 비교해 꼭 필요한 요소만 남기는 법을 익힙니다.",
       "route": "/thinking-with-ai/first-principles-minimum/",
       "source": "pages/sections/thinking-with-ai/first-principles-minimum.md",
       "type": "static-prompt",
@@ -1603,7 +1603,7 @@
     {
       "id": "thinking-with-ai-first-principles-rebuild",
       "title": "10. 사실에서 출발해 다시 조립하기",
-      "description": "홍보 글 한 편이 필요하다면 어떤 경험으로 쓸 수 있을까요?",
+      "description": "확인한 사실과 필수 조건만으로 관습을 빼고 새로운 해법을 조립합니다.",
       "route": "/thinking-with-ai/first-principles-rebuild/",
       "source": "pages/sections/thinking-with-ai/first-principles-rebuild.md",
       "type": "static-prompt",
@@ -1616,7 +1616,7 @@
     {
       "id": "thinking-with-ai-first-principles-explain",
       "title": "11. 처음 듣는 사람에게 설명해 보기",
-      "description": "축제에 처음 오는 친구에게 홍보 계획을 설명해 보세요.",
+      "description": "파인만 기법으로 어려운 개념을 쉬운 말로 설명하며 이해의 빈틈을 찾아냅니다.",
       "route": "/thinking-with-ai/first-principles-explain/",
       "source": "pages/sections/thinking-with-ai/first-principles-explain.md",
       "type": "static-prompt",
@@ -1668,7 +1668,7 @@
     {
       "id": "thinking-with-ai-first-principles-job-search",
       "title": "15. 자격증이 없어서 취업할 수 없어요",
-      "description": "수진 씨가 6개월과 30만 원을 어떻게 쓸지 여섯 단계로 검토합니다.",
+      "description": "자격증 취득에 시간과 비용을 쓰기 전, 채용공고의 실제 조건부터 6단계로 검토합니다.",
       "route": "/thinking-with-ai/first-principles-job-search/",
       "source": "pages/sections/thinking-with-ai/first-principles-job-search.md",
       "type": "static-prompt",
@@ -1720,7 +1720,7 @@
     {
       "id": "thinking-with-ai-first-principles-worksheet",
       "title": "19. 종이 한 장에 내 생각 펼치기",
-      "description": "아홉 가지 질문에 먼저 답하고 AI의 분석과 비교해 보세요.",
+      "description": "한 페이지 5단계 분해법과 9칸 워크시트로 내 생각을 정리하고 AI 분석과 비교합니다.",
       "route": "/thinking-with-ai/first-principles-worksheet/",
       "source": "pages/sections/thinking-with-ai/first-principles-worksheet.md",
       "type": "static-prompt",
@@ -1817,6 +1817,19 @@
       "type": "static-prompt",
       "section": "prompt-snippets",
       "order": 124,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "thinking-with-ai-references",
+      "title": "부록 · 제작 안내 및 출처",
+      "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 11건을 모았습니다.",
+      "route": "/thinking-with-ai/references/",
+      "source": "pages/sections/thinking-with-ai/references.md",
+      "type": "static-prompt",
+      "section": "thinking-with-ai",
+      "order": 125,
       "navigation": true,
       "status": "published",
       "lang": "ko"

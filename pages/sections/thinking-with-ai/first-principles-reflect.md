@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-reflect
 title: 22. 실행한 뒤 무엇을 바꿀까요?
 description: 내 예상과 실제 결과를 비교하고 다음에 해 볼 일을 정합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 예상과 실제 결과를 비교해 보세요
@@ -78,6 +78,6 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 21. 대화 중에 판단이 달라진다면](/thinking-with-ai/first-principles-dialogue/)

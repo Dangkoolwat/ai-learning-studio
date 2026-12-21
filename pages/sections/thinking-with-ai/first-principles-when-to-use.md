@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-when-to-use
 title: 13. 언제 기존 방법을 쓰는 편이 좋을까요?
 description: 다시 따져 볼 때와 익숙한 방법을 그대로 써도 좋을 때를 비교합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 언제 사용하면 좋을까요?
@@ -34,9 +34,12 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 **생각의 원칙** · 지금 따져 볼 가치가 큰 질문 하나에 시간을 쓰세요.
 
+- [트레이드오프 평가](/prompt-snippets/evaluate-tradeoff/)로 중대한 선택에서 얻는 것과 포기하는 것을 비교해 보세요.
+- [의사결정 일지](/prompt-snippets/decision-journal/)로 중요한 판단의 근거와 예상 결과를 미리 기록해 둘 수 있습니다.
+
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 12. 계획을 믿기 전에 작게 시험하기](/thinking-with-ai/first-principles-experiment/)
 

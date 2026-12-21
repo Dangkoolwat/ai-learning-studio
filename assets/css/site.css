@@ -596,6 +596,31 @@ html[data-theme-mode="dark"] .site-theme-toggle__icon--moon {
   padding-bottom: 0.15rem;
 }
 
+/* 단독 독립 서브 메뉴 (1부~5부와 동일한 레벨 · 예: 부록 · 참고 자료) */
+[data-lesson-groups] .sub-nav-standalone-item {
+  margin-top: 0.45rem;
+  padding: 0.15rem 0.55rem;
+  list-style: none;
+  border-top: 1px dashed var(--site-border);
+}
+
+[data-lesson-groups] .sub-nav-standalone-item .sub-navigation-link {
+  display: flex;
+  align-items: center;
+  min-height: 2.6rem;
+  padding: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--site-text);
+  opacity: 0.95;
+}
+
+[data-lesson-groups] .sub-nav-standalone-item.is-current .sub-navigation-link {
+  color: var(--site-accent);
+  opacity: 1;
+}
+
 /* 검색 필터링 숨김 클래스 */
 .nav-item--hidden {
   display: none !important;

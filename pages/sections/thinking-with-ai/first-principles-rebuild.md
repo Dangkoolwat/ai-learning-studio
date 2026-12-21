@@ -1,12 +1,22 @@
 ---
 registry_id: thinking-with-ai-first-principles-rebuild
 title: 10. 사실에서 출발해 다시 조립하기
-description: 홍보 글 한 편이 필요하다면 어떤 경험으로 쓸 수 있을까요?
+description: 확인한 사실과 필수 조건만으로 관습을 빼고 새로운 해법을 조립합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
-# 예시를 보기 전에 내 답부터 적기
+# 사실에서 출발해 바닥부터 다시 짓기
+
+문제를 분해해 확인한 **사실(Facts)**과 꼭 지켜야 할 조건만 남겼다면, 이제 남의 정답을 복사하지 않고 그 재료만으로 **새로운 답(New Answer)**을 조립할 차례입니다.
+
+```
+확인한 사실(Facts) + 꼭 필요한 조건 → 관습을 내려놓고 조합 → 새로운 해법(New Answer)
+```
+
+![확인한 사실과 필수 제약을 바탕으로 익숙한 틀을 빼고 새로운 해법 세 가지를 조립하는 개념도](/assets/images/thinking-with-ai/first-principles-rebuild/concept.webp)
+
+## 예시를 보기 전에 내 답부터 적기
 
 수진 씨가 지원하려는 홍보팀의 공고를 다시 읽어 봅시다.
 
@@ -26,9 +36,12 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 **생각의 원칙** · 꼭 필요한 조건은 그대로 두고 그 조건을 만족하는 서로 다른 방법을 찾아보세요.
 
+- [다른 관점에서 생각하기](/prompt-snippets/change-perspective/)로 익숙한 틀에서 벗어난 대안을 넓혀 보세요.
+- [SCAMPER 아이디어 발상](/prompt-snippets/scamper/)으로 조건을 조합해 새로운 선택지를 만들 수 있습니다.
+
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 09. 어디까지 줄여도 제 역할을 할까요?](/thinking-with-ai/first-principles-minimum/)
 

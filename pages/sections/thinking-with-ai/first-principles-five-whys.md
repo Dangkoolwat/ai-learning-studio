@@ -3,16 +3,24 @@ registry_id: thinking-with-ai-first-principles-five-whys
 title: 07. ‘왜?’를 몇 번 물어야 할까요?
 description: 과제를 늦게 내는 학생과 지원 마감을 놓친 수진 씨의 사정을 따라가 봅니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 문제가 반복된다면 ‘왜?’를 물어보세요
 
 제1원리 사고를 도와주는 대표적인 기법 중 하나가 **5 Whys**입니다.
 
-도요타 생산방식에서 발전한 문제 해결 기법으로, 문제가 발생한 이유를 반복해서 질문하며 근본 원인을 찾아가는 방법입니다.
+도요타 생산방식에서 발전한 문제 해결 기법으로, 겉으로 드러난 현상에서 멈추지 않고 “왜?”를 반복해 진짜 원인을 찾아가는 방법입니다.
 
-## 사례 — 매번 과제 제출 기한을 넘기는 대학생
+```
+지각 → 왜? 늦은 출발 → 왜? 열쇠 찾느라 지체 → 원인: 열쇠 두는 곳이 일정하지 않음
+```
+
+![자주 지각하는 현상에서 왜를 반복해 열쇠 보관 위치라는 근본 원인과 해결책을 찾는 5 Whys 흐름도](/assets/images/thinking-with-ai/first-principles-five-whys/concept.webp)
+
+겉으로는 ‘시간 관리 부족’처럼 보이지만, 한 단계씩 파고들면 현관에 열쇠 바구니를 두는 것만으로 해결되는 문제일 수 있습니다.
+
+## 사례 · 매번 과제 제출 기한을 넘기는 대학생
 
 | 단계 | 질문 | 답변 |
 | --- | --- | --- |
@@ -37,7 +45,7 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 **주의하세요**
 
-반드시 다섯 번 질문해야 하는 것은 아닙니다. 원인은 여러 개일 수도 있습니다. 질문을 통해 발견한 원인이 실제 원인인지 확인하는 과정이 필요합니다.
+꼭 다섯 번을 채울 필요는 없습니다. 원인이 여러 개일 때도 많으니, 질문해서 찾은 원인이 실제 원인인지 기록으로 확인하세요.
 
 ---
 
@@ -68,7 +76,7 @@ description: 최근 반복해서 겪은 일을 고르고, 원인이라고 생각
 
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 06. 큰 문제를 어떻게 나눌까요?](/thinking-with-ai/first-principles-decompose/)
 

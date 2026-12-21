@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-coach
 title: 20. AI에게 한 번에 한 가지씩 질문받기
 description: 빠른 가정 점검, 여섯 단계 실습, 반론과 검증 중 지금 필요한 대화를 골라 보세요.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # AI와 함께 생각해 보기
@@ -31,7 +31,7 @@ description: 이미 고민을 적었다면 이 요청을 덧붙이세요.
 title: 문제 정의부터 작은 실험까지
 description: 한 번에 질문 하나씩 받으며 여섯 단계를 따라갑니다.
 ---
-너는 내가 스스로 문제를 해결할 수 있도록 질문을 통해 도와주는 사고력 코치야.
+너는 내가 스스로 문제를 해결하도록 질문으로 도와주는 사고력 코치야.
 제1원리 사고(First Principles Thinking)를 활용해서 내 문제를 함께 분석해 줘.
 
 다음 순서로 대화를 진행해 줘.
@@ -97,9 +97,12 @@ description: 동의와 반론에 같은 기준을 적용해 내 판단을 점검
 
 **생각의 원칙** · AI가 내놓은 주장에도 똑같이 “근거가 어디에 있지?”라고 물어보세요.
 
+- [반대 의견 듣기](/prompt-snippets/listen-opposing/)로 내 계획의 빈틈을 다른 각도에서 점검해 보세요.
+- [강철 논증(Steelman)](/prompt-snippets/steelman/)으로 반대 입장을 가장 설득력 있는 형태로 세워 내 판단을 시험할 수 있습니다.
+
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 19. 종이 한 장에 내 생각 펼치기](/thinking-with-ai/first-principles-worksheet/)
 

@@ -1,16 +1,16 @@
 ---
 registry_id: thinking-with-ai-first-principles-job-search
 title: 15. 자격증이 없어서 취업할 수 없어요
-description: 수진 씨가 6개월과 30만 원을 어떻게 쓸지 여섯 단계로 검토합니다.
+description: 자격증 취득에 시간과 비용을 쓰기 전, 채용공고의 실제 조건부터 6단계로 검토합니다.
 type: static-prompt
-source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해결하는 제1원칙 사고 활용법」을 참고해 AI Learning Studio가 교육용으로 재구성
+source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
 ---
 
 # 내 문제에 적용해 보기
 
 이제 제1원리 사고를 활용할 수 있도록 여섯 단계로 정리해 보겠습니다.
 
-## 사례 — 취업하려면 자격증부터 따야 할까요?
+## 사례 · 취업하려면 자격증부터 따야 할까요?
 
 취업 준비생 수진 씨는 마케팅 업무에 관심이 있습니다.
 
@@ -24,7 +24,7 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 내가 원하는 것은 자격증 세 개를 취득하는 것인가, 마케팅 직무에 취업하는 것인가?
 
-수진 씨의 최종 목표는 마케팅 직무에 취업하는 것입니다.
+수진 씨의 최종 목표는 마케팅 직무 취업입니다.
 
 ## STEP 3. 사실과 가정 구분하기
 
@@ -63,7 +63,7 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 **핵심은 자격증이 필요 없다는 결론을 내리는 것이 아닙니다.**
 
-나에게 실제로 필요한 자격증이 무엇인지 근거를 가지고 판단하는 것입니다.
+내게 실제로 필요한 자격증이 무엇인지 근거로 판단하면 됩니다.
 
 ---
 
@@ -81,7 +81,7 @@ source: 퀀텀점프클럽(@qjc.ai)의 Threads 게시물 「어떤 문제든 해
 
 ---
 
-[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/#references)
+[전체 목차](/thinking-with-ai/first-principles/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
 [이전 · 14. 운동할 시간이 없어요](/thinking-with-ai/first-principles-exercise/)
 
