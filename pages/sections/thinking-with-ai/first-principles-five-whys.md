@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-five-whys
 title: 07. ‘왜?’를 몇 번 물어야 할까요?
 description: 과제를 늦게 내는 학생과 지원 마감을 놓친 수진 씨의 사정을 따라가 봅니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Institute for Healthcare Improvement (5 Whys), Farnam Street 참고 · AI Learning Studio 교육용 재구성.
 ---
 
 # 문제가 반복된다면 ‘왜?’를 물어보세요

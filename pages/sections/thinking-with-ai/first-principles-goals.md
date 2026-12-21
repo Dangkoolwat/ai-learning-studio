@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-goals
 title: 05. 내가 정말 원하는 것은 무엇일까요?
 description: 드릴을 사려는 이유부터 자기소개서에 쓸 AI를 고르는 기준까지 살펴봅니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Farnam Street, First Principles Thinking · 드릴 비유 유래(Quote Investigator) 참고 · AI Learning Studio 교육용 재구성.
 ---
 
 # 내가 원하는 것은 정말 무엇일까요?

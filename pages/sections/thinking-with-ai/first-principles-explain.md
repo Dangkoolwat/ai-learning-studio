@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-explain
 title: 11. 처음 듣는 사람에게 설명해 보기
 description: 파인만 기법으로 어려운 개념을 쉬운 말로 설명하며 이해의 빈틈을 찾아냅니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Caltech Magazine (2018, Feynman at 100), Farnam Street 참고 · AI Learning Studio 교육용 재구성.
 ---
 
 # 쉽게 설명할 수 있어야 진짜 아는 것입니다 (파인만 기법)

@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
 description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 11건을 모았습니다.
 type: static-prompt
-source: AI Learning Studio 교육용 재구성. 아래 참고 문헌 목록에서 원문을 확인할 수 있습니다.
+source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
 
 # 이 학습 공간은 어떻게 만들었나요?

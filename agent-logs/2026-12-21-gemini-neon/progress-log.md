@@ -121,3 +121,9 @@
 - `pages/sections/thinking-with-ai/references.md`: `## 콘텐츠 재구성 안내` 섹션 통합 및 `제1원리 사고법` 표기 통일.
 - `data/navigation.json`, `data/page-registry.json`, `references.md`: 제목/라벨을 `부록 · 제작 안내 및 출처`로 동기화.
 - 검증: `python3 scripts/build.py` (Pages: 141, Assets: 86, Routes: 141, exit code 0), `python3 scripts/audit_prompts.py` (exit code 0) 통과.
+
+## 추가 작업 · 16개 페이지 `source:` 본문 근거 1:1 정밀화
+- `references.md`: 하단 렌더링 위치에 맞춰 `"아래 참고 문헌"` → `"위 참고 문헌"`으로 수정.
+- 1차 문헌 직접 인용 8개 페이지(`02`, `05`, `06`, `07`, `08`, `11`, `14`, `18`): 본문 인용 원전(Aristotle, Quote Investigator, WIRED, IHI, Snopes, Caltech, CDC, Sharma et al.)을 `source:`에 1:1 명시.
+- 한국형 가상 사례·AI 실습 중심 7개 페이지(`15`, `16`, `17`, `19`, `20`, `21`, `22`): 원리 참고와 AI Learning Studio 자체 작성 범위를 구분 표기.
+- 검증: `python3 scripts/build.py` (Pages: 141, Assets: 86, Routes: 141, exit code 0), `python3 scripts/audit_prompts.py` (exit code 0) 통과.

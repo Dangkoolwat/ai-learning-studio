@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-reflect
 title: 22. 실행한 뒤 무엇을 바꿀까요?
 description: 내 예상과 실제 결과를 비교하고 다음에 해 볼 일을 정합니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Farnam Street, First Principles Thinking 원리 참고 · 한국형 가상 사례와 AI 실습은 AI Learning Studio 작성.
 ---
 
 # 예상과 실제 결과를 비교해 보세요

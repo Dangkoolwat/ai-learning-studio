@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-constraints
 title: 08. 실제 한계일까요, 예전부터 해 오던 방식일까요?
 description: 할머니의 햄 일화와 주간 보고서로 과거의 관습과 지금도 필요한 조건을 구분합니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Snopes (할머니의 작은 팬 일화), Farnam Street 참고 · AI Learning Studio 한국형 사례 재구성.
 ---
 
 # 원래 그렇게 하는 거야?

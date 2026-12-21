@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-foundations
 title: 02. 제1원리 사고법이란 무엇일까요?
 description: 레고 자동차로 다리를 만들며 유추와 제1원리 사고법의 차이를 익힙니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Farnam Street (First Principles / Second-Order Thinking), Aristotle 『형이상학』 제5권 1장 참고 · AI Learning Studio 교육용 재구성.
 ---
 
 # 제1원리 사고란 무엇인가요?

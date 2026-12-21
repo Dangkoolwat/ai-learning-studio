@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-assumptions
 title: 18. 가정을 발견하는 다섯 가지 질문
 description: 중요한 결정을 앞두고 내 판단을 바꿀 만한 증거를 찾아봅니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Mrinank Sharma et al. (2023, Sycophancy 연구), Farnam Street 참고 · AI Learning Studio 교육용 재구성.
 ---
 
 # 가정을 발견하는 다섯 가지 질문

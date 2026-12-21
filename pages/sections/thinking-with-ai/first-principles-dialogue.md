@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-dialogue
 title: 21. 대화 중에 판단이 달라진다면
 description: 엑셀 보고서와 취업 상담에서 질문 하나가 계획을 어떻게 바꾸는지 살펴봅니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Farnam Street, First Principles Thinking 원리 참고 · 한국형 가상 사례와 AI 실습은 AI Learning Studio 작성.
 ---
 
 # AI와의 대화는 어떻게 진행될까요?

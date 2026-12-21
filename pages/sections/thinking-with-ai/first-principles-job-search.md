@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-job-search
 title: 15. 자격증이 없어서 취업할 수 없어요
 description: 자격증 취득에 시간과 비용을 쓰기 전, 채용공고의 실제 조건부터 6단계로 검토합니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Farnam Street, First Principles Thinking 원리 참고 · 한국형 가상 사례와 AI 실습은 AI Learning Studio 작성.
 ---
 
 # 내 문제에 적용해 보기

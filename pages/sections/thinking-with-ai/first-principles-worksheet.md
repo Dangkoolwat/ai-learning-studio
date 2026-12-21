@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-worksheet
 title: 19. 종이 한 장에 내 생각 펼치기
 description: 한 페이지 5단계 분해법과 9칸 워크시트로 내 생각을 정리하고 AI 분석과 비교합니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Farnam Street, First Principles Thinking 원리 참고 · 한국형 가상 사례와 AI 실습은 AI Learning Studio 작성.
 ---
 
 # 한 페이지로 문제 분해하기 5단계

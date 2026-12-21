@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-automate
 title: 16. 주간 보고서 작성을 자동화하고 싶어요
 description: 주간 보고서를 만드는 데 어디서 시간이 가장 많이 드는지 확인합니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Farnam Street, First Principles Thinking 원리 참고 · 한국형 가상 사례와 AI 실습은 AI Learning Studio 작성.
 ---
 
 # 자동화하기 전에 시간을 재 보세요

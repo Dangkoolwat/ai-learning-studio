@@ -3,7 +3,7 @@ registry_id: thinking-with-ai-first-principles-decompose
 title: 06. 큰 문제를 어떻게 나눌까요?
 description: 로켓 재료비와 자기소개서 사례로 큰 문제를 나누는 법을 익힙니다.
 type: static-prompt
-source: Farnam Street, First Principles Thinking 및 관련 문헌을 참고해 AI Learning Studio가 교육용으로 재구성.
+source: Chris Anderson (2012, WIRED), Farnam Street · James Clear 참고 · AI Learning Studio 교육용 재구성.
 ---
 
 # 큰 문제는 가장 작은 요소로 쪼개 보세요
