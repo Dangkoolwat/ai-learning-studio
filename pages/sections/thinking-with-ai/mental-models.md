@@ -62,25 +62,25 @@ AI는 어떤 질문에도 빠르고 매끄럽게 답합니다. 그래서 자칫�
 
 # 1부 · 시야 넓히기
 
-- [01. 왜 전문가도 같은 실수를 반복할까요?](/thinking-with-ai/mental-models-hammer/)
-- [02. 한 가지 관점 대신 여섯 가지 렌즈로 보기](/thinking-with-ai/mental-models-latticework/)
-- [03. 내가 진짜 아는 것과 안다고 착각하는 것](/thinking-with-ai/mental-models-competence/)
+- [01. 왜 전문가도 같은 실수를 할까요?](/thinking-with-ai/mental-models-hammer/)
+- [02. 여섯 가지 렌즈로 문제 보기](/thinking-with-ai/mental-models-latticework/)
+- [03. 아는 것과 착각하는 것 가르기](/thinking-with-ai/mental-models-competence/)
 
 ---
 
 # 2부 · 구조와 대가 따지기
 
-- [04. 성공하는 법보다 망하는 법부터 찾기](/thinking-with-ai/mental-models-invert/)
-- [05. 사람 탓하기 전에 보상 구조부터 보기](/thinking-with-ai/mental-models-incentives/)
-- [06. ‘괜찮은 선택’이 아니라 ‘최선의 대안’과 비교하기](/thinking-with-ai/mental-models-opportunity-cost/)
+- [04. 성공보다 망하는 법부터 찾기](/thinking-with-ai/mental-models-invert/)
+- [05. 사람 대신 보상 구조부터 보기](/thinking-with-ai/mental-models-incentives/)
+- [06. 최선의 대안과 비교하기](/thinking-with-ai/mental-models-opportunity-cost/)
 
 ---
 
 # 3부 · 오판 막고 안전장치 두기
 
-- [07. 계획이 어긋나도 버티는 완충지대 만들기](/thinking-with-ai/mental-models-safety-margin/)
-- [08. 내 판단을 흔드는 25가지 오판 체크하기](/thinking-with-ai/mental-models-misjudgment/)
-- [09. 여러 유혹이 한꺼번에 밀려올 때 멈추는 법](/thinking-with-ai/mental-models-lollapalooza/)
+- [07. 완충지대 만들기](/thinking-with-ai/mental-models-safety-margin/)
+- [08. 25가지 오판 체크리스트](/thinking-with-ai/mental-models-misjudgment/)
+- [09. 유혹이 겹칠 때 멈추는 법](/thinking-with-ai/mental-models-lollapalooza/)
 
 ---
 

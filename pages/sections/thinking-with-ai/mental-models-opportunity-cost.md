@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-opportunity-cost
-title: 06. ‘괜찮은 선택’이 아니라 ‘최선의 대안’과 비교하기
+title: 06. 최선의 대안과 비교하기
 description: 모든 선택을 내 최선의 대안과 비교해 거절 기준을 세우는 ‘기회비용’ 사고법을 익힙니다.
 type: static-prompt
 source: Charlie Munger, 버크셔 해서웨이 주주총회 발언(기회비용 필터) 및 OpenStax Principles of Economics 2e 제2장 참고 · AI Learning Studio 교육용 재구성.
@@ -52,6 +52,6 @@ description: 새 제안에 드는 시간·비용으로 할 수 있는 최선의 
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 05. 사람 탓하기 전에 보상 구조부터 보기](/thinking-with-ai/mental-models-incentives/)
+[이전 · 05. 사람 대신 보상 구조부터 보기](/thinking-with-ai/mental-models-incentives/)
 
-[다음 · 07. 계획이 어긋나도 버티는 완충지대 만들기](/thinking-with-ai/mental-models-safety-margin/)
+[다음 · 07. 완충지대 만들기](/thinking-with-ai/mental-models-safety-margin/)

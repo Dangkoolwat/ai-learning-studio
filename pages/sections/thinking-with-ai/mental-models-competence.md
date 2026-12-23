@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-competence
-title: 03. 내가 진짜 아는 것과 안다고 착각하는 것
+title: 03. 아는 것과 착각하는 것 가르기
 description: 능력의 크기보다 경계선을 아는 ‘능력 범위’와 실행·포기·보류 3개 바구니 기준을 익힙니다.
 type: static-prompt
 source: Warren Buffett 버크셔 해서웨이 주주서한(1996) 및 Charlie Munger, USC 강연(1994)·주주총회 발언 참고 · AI Learning Studio 교육용 재구성.
@@ -66,6 +66,6 @@ description: 쉬운 질문에서 어려운 질문으로 8번 물어본 뒤 아�
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 02. 한 가지 관점 대신 여섯 가지 렌즈로 보기](/thinking-with-ai/mental-models-latticework/)
+[이전 · 02. 여섯 가지 렌즈로 문제 보기](/thinking-with-ai/mental-models-latticework/)
 
-[다음 · 04. 성공하는 법보다 망하는 법부터 찾기](/thinking-with-ai/mental-models-invert/)
+[다음 · 04. 성공보다 망하는 법부터 찾기](/thinking-with-ai/mental-models-invert/)

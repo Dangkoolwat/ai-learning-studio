@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-safety-margin
-title: 07. 계획이 어긋나도 버티는 완충지대 만들기
+title: 07. 완충지대 만들기
 description: 일정·예산·AI 답변이 한 번 어긋나도 계획이 무너지지 않도록 ‘안전마진’을 설계합니다.
 type: static-prompt
 source: Benjamin Graham 《현명한 투자자》(1949), Warren Buffett의 다리 하중 비유 및 Charlie Munger 강연 참고 · AI Learning Studio 교육용 재구성.
@@ -53,6 +53,6 @@ description: 핵심 수치·전제가 30% 어긋날 때 먼저 무너지는 지�
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 06. ‘괜찮은 선택’이 아니라 ‘최선의 대안’과 비교하기](/thinking-with-ai/mental-models-opportunity-cost/)
+[이전 · 06. 최선의 대안과 비교하기](/thinking-with-ai/mental-models-opportunity-cost/)
 
-[다음 · 08. 내 판단을 흔드는 25가지 오판 체크하기](/thinking-with-ai/mental-models-misjudgment/)
+[다음 · 08. 25가지 오판 체크리스트](/thinking-with-ai/mental-models-misjudgment/)

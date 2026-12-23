@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-hammer
-title: 01. 왜 전문가도 같은 실수를 반복할까요?
+title: 01. 왜 전문가도 같은 실수를 할까요?
 description: 익숙한 해법만 먼저 떠올리는 ‘망치를 든 사람’ 편향을 일상 사례로 이해하고 다른 분야의 시선을 빌립니다.
 type: static-prompt
 source: Abraham Maslow 《The Psychology of Science》(1966) 및 Charlie Munger, USC 강연 〈A Lesson on Elementary, Worldly Wisdom〉(1994) 참고 · AI Learning Studio 교육용 재구성.
@@ -55,4 +55,4 @@ description: 현재 해결안 속 직업적 습관을 점검하고 타 분야 3�
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[다음 · 02. 한 가지 관점 대신 여섯 가지 렌즈로 보기](/thinking-with-ai/mental-models-latticework/)
+[다음 · 02. 여섯 가지 렌즈로 문제 보기](/thinking-with-ai/mental-models-latticework/)

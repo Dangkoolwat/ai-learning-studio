@@ -541,6 +541,31 @@ html[data-theme-mode="dark"] .site-theme-toggle__icon--moon {
   padding-block: 0.15rem;
 }
 
+/* 다중 코스 구분 헤더 (코스 1, 코스 2 등 — JS 캐시 무관하게 순수 CSS로 하위 단원 점선과 시각적 위계 분리) */
+[data-lesson-groups] .sub-nav-group-header.is-course-header,
+[data-lesson-groups] .sub-nav-group-header:not(:has(.lesson-group-toggle)) {
+  margin-top: 1.5rem;
+  margin-bottom: 0.35rem;
+  padding: 0.95rem 0.55rem 0.2rem 0.55rem;
+  border-top: 1px solid var(--site-border-hover);
+}
+
+[data-lesson-groups] .sub-nav-group-header.is-course-header:first-child,
+[data-lesson-groups] .sub-nav-group-header:not(:has(.lesson-group-toggle)):first-child {
+  margin-top: 0.25rem;
+  padding-top: 0.15rem;
+  border-top: none;
+}
+
+[data-lesson-groups] .sub-nav-group-header.is-course-header .sub-nav-group-title,
+[data-lesson-groups] .sub-nav-group-header:not(:has(.lesson-group-toggle)) .sub-nav-group-title {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: var(--site-accent);
+  opacity: 1;
+}
+
 .lesson-group-toggle {
   display: flex;
   align-items: center;

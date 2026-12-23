@@ -68,7 +68,10 @@ function initLessonGroups(navigation) {
     for (let el = header.nextElementSibling; el?.matches(".sub-navigation-item"); el = el.nextElementSibling) {
       lessons.push(el);
     }
-    if (lessons.length < 2) return;
+    if (lessons.length < 2) {
+      header.classList.add("is-course-header");
+      return;
+    }
     const button = document.createElement("button");
     button.type = "button";
     button.className = "lesson-group-toggle";

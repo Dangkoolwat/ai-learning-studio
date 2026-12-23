@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-misjudgment
-title: 08. 내 판단을 흔드는 25가지 오판 체크하기
+title: 08. 25가지 오판 체크리스트
 description: 찰리 멍거가 정리한 25가지 인간 오판 경향을 쉬운 일상 말로 살펴보고 체크리스트로 점검합니다.
 type: static-prompt
 source: Charlie Munger, 하버드 로스쿨 강연 〈The Psychology of Human Misjudgment〉(1995, 2005 개정) 참고 · AI Learning Studio 교육용 재구성.
@@ -68,6 +68,6 @@ description: 내가 적은 결정 이유를 바탕으로 실제 표현에 근거
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 07. 계획이 어긋나도 버티는 완충지대 만들기](/thinking-with-ai/mental-models-safety-margin/)
+[이전 · 07. 완충지대 만들기](/thinking-with-ai/mental-models-safety-margin/)
 
-[다음 · 09. 여러 유혹이 한꺼번에 밀려올 때 멈추는 법](/thinking-with-ai/mental-models-lollapalooza/)
+[다음 · 09. 유혹이 겹칠 때 멈추는 법](/thinking-with-ai/mental-models-lollapalooza/)

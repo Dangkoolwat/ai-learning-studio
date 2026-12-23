@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-invert
-title: 04. 성공하는 법보다 망하는 법부터 찾기
+title: 04. 성공보다 망하는 법부터 찾기
 description: ‘항상 거꾸로 생각하라(Invert)’ 원칙으로 확실한 실패 요인을 먼저 걷어내는 방법을 익힙니다.
 type: static-prompt
 source: Charlie Munger, 하버드 스쿨 졸업 축사(1986) 및 〈The Psychology of Human Misjudgment〉(2005 개정) 참고 · AI Learning Studio 교육용 재구성.
@@ -56,6 +56,6 @@ description: 확실히 실패하는 행동 10가지를 뽑고, 내가 저지르�
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 03. 내가 진짜 아는 것과 안다고 착각하는 것](/thinking-with-ai/mental-models-competence/)
+[이전 · 03. 아는 것과 착각하는 것 가르기](/thinking-with-ai/mental-models-competence/)
 
-[다음 · 05. 사람 탓하기 전에 보상 구조부터 보기](/thinking-with-ai/mental-models-incentives/)
+[다음 · 05. 사람 대신 보상 구조부터 보기](/thinking-with-ai/mental-models-incentives/)

@@ -45,4 +45,8 @@
   - `mental-models.md` 제목을 `멘탈 모델 · 9가지 사고 틀`(15자)로 단축해 사이드바 레이아웃 정돈 (`navigation.json`, `page-registry.json` 동기화)
   - `mental-models.md`, `mental-models-hammer.md`, `mental-models-latticework.md`의 미지원 `>` 인용구 및 표 `<br>` 이스케이프 제거
   - `pages/sections/thinking-with-ai/references.md`에 `## 두 번째 수업 ‘멘탈 모델 · 9가지 사고 틀’ 제작 과정` 간략 소개 추가
+  - 다중 코스 사이드바 레이아웃 개선 (안 2, 사용자 승인): `data/navigation.json`(`코스 1 · 제1원리 사고법`, `코스 2 · 멘탈 모델`, `1부~3부` 대칭 정리), `assets/js/navigation.js`(`is-course-header` 클래스 부여), `assets/css/site.css`(`data-lesson-groups` 한정 코스 구분선·강조 색상 스타일 추가)
+  - 브라우저 교차 검증 PASS (`1440x900` 데스크톱): `/thinking-with-ai/mental-models/` 코스 헤더 강조·실선 분리·1~3부 아코디언·단줄 배지·본문 표 정상 렌더링 확인, `/prompt-snippets/lollapalooza-check/` 타 섹션 사이드 이펙트 0건 확인.
+  - JS 하위 모듈 캐시 우회 보강: `assets/css/site.css`에 `:not(:has(.lesson-group-toggle))` 순수 CSS 선택자 및 `var(--site-border-hover)` 구분선 대비 적용.
+  - 사이드바 제목 최종 정돈: 상단 헤더에서 `코스` 제거(`제1원리 사고법`, `멘탈 모델`), 멘탈 모델 01~09강 제목을 12~21자 단줄(`07. 완충지대 만들기` 등)로 동기화.
 

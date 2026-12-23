@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-lollapalooza
-title: 09. 여러 유혹이 한꺼번에 밀려올 때 멈추는 법
+title: 09. 유혹이 겹칠 때 멈추는 법
 description: 여러 편향이 동시에 겹치는 ‘롤라팔루자 효과’를 홈쇼핑·고가 강의 사례로 익히고 주간 점검 루틴을 완성합니다.
 type: static-prompt
 source: Charlie Munger, 하버드 로스쿨 강연 〈The Psychology of Human Misjudgment〉(1995, 2005 개정) 참고 · AI Learning Studio 교육용 재구성.
@@ -64,6 +64,6 @@ description: 결정을 한 방향으로 미는 심리·환경 요인을 모두 �
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 08. 내 판단을 흔드는 25가지 오판 체크하기](/thinking-with-ai/mental-models-misjudgment/)
+[이전 · 08. 25가지 오판 체크리스트](/thinking-with-ai/mental-models-misjudgment/)
 
 [AI와 함께 생각하기 처음으로 →](/thinking-with-ai/)

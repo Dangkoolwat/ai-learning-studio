@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-latticework
-title: 02. 한 가지 관점 대신 여섯 가지 렌즈로 보기
+title: 02. 여섯 가지 렌즈로 문제 보기
 description: 여러 분야의 핵심 원리를 엮어 문제를 입체적으로 바라보는 ‘사고의 격자 틀’을 익힙니다.
 type: static-prompt
 source: Charlie Munger, USC 경영대학원 강연 〈A Lesson on Elementary, Worldly Wisdom〉(1994) 참고 · AI Learning Studio 교육용 재구성.
@@ -59,6 +59,6 @@ description: 수학·심리학·공학·경제학·생물학·물리학 관점�
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 01. 왜 전문가도 같은 실수를 반복할까요?](/thinking-with-ai/mental-models-hammer/)
+[이전 · 01. 왜 전문가도 같은 실수를 할까요?](/thinking-with-ai/mental-models-hammer/)
 
-[다음 · 03. 내가 진짜 아는 것과 안다고 착각하는 것](/thinking-with-ai/mental-models-competence/)
+[다음 · 03. 아는 것과 착각하는 것 가르기](/thinking-with-ai/mental-models-competence/)

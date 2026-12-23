@@ -723,7 +723,7 @@
           "description": "취업 준비부터 업무 자동화까지, 사실과 가정을 나눠 해결책을 찾고 작은 실험으로 확인합니다.",
           "route": "/thinking-with-ai/first-principles/",
           "featured": true,
-          "group": "제1원리 사고법 · 수업 안내"
+          "group": "제1원리 사고법"
         },
         {
           "id": "thinking-with-ai-first-principles-analogy",
@@ -886,72 +886,72 @@
           "description": "찰리 멍거의 9가지 생각의 틀을 일상·업무 사례와 AI 질문으로 익혀 치명적인 오판을 줄입니다.",
           "route": "/thinking-with-ai/mental-models/",
           "featured": true,
-          "group": "멘탈 모델 · 수업 안내"
+          "group": "멘탈 모델"
         },
         {
           "id": "thinking-with-ai-mental-models-hammer",
-          "label": "01. 왜 전문가도 같은 실수를 반복할까요?",
+          "label": "01. 왜 전문가도 같은 실수를 할까요?",
           "description": "익숙한 해법만 먼저 떠올리는 ‘망치를 든 사람’ 편향을 일상 사례로 이해하고 다른 분야의 시선을 빌립니다.",
           "route": "/thinking-with-ai/mental-models-hammer/",
-          "group": "멘탈 모델 1부 · 시야 넓히기"
+          "group": "1부 · 시야 넓히기"
         },
         {
           "id": "thinking-with-ai-mental-models-latticework",
-          "label": "02. 한 가지 관점 대신 여섯 가지 렌즈로 보기",
+          "label": "02. 여섯 가지 렌즈로 문제 보기",
           "description": "여러 분야의 핵심 원리를 엮어 문제를 입체적으로 바라보는 ‘사고의 격자 틀’을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-latticework/",
-          "group": "멘탈 모델 1부 · 시야 넓히기"
+          "group": "1부 · 시야 넓히기"
         },
         {
           "id": "thinking-with-ai-mental-models-competence",
-          "label": "03. 내가 진짜 아는 것과 안다고 착각하는 것",
+          "label": "03. 아는 것과 착각하는 것 가르기",
           "description": "능력의 크기보다 경계선을 아는 ‘능력 범위’와 실행·포기·보류 3개 바구니 기준을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-competence/",
-          "group": "멘탈 모델 1부 · 시야 넓히기"
+          "group": "1부 · 시야 넓히기"
         },
         {
           "id": "thinking-with-ai-mental-models-invert",
-          "label": "04. 성공하는 법보다 망하는 법부터 찾기",
+          "label": "04. 성공보다 망하는 법부터 찾기",
           "description": "‘항상 거꾸로 생각하라(Invert)’ 원칙으로 확실한 실패 요인을 먼저 걷어내는 방법을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-invert/",
-          "group": "멘탈 모델 2부 · 구조와 대가 따지기"
+          "group": "2부 · 구조와 대가 따지기"
         },
         {
           "id": "thinking-with-ai-mental-models-incentives",
-          "label": "05. 사람 탓하기 전에 보상 구조부터 보기",
+          "label": "05. 사람 대신 보상 구조부터 보기",
           "description": "반복되는 문제를 개인의 성향 탓으로 돌리지 않고 인센티브(보상 구조)로 읽어내는 법을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-incentives/",
-          "group": "멘탈 모델 2부 · 구조와 대가 따지기"
+          "group": "2부 · 구조와 대가 따지기"
         },
         {
           "id": "thinking-with-ai-mental-models-opportunity-cost",
-          "label": "06. ‘괜찮은 선택’이 아니라 ‘최선의 대안’과 비교하기",
+          "label": "06. 최선의 대안과 비교하기",
           "description": "모든 선택을 내 최선의 대안과 비교해 거절 기준을 세우는 ‘기회비용’ 사고법을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-opportunity-cost/",
-          "group": "멘탈 모델 2부 · 구조와 대가 따지기"
+          "group": "2부 · 구조와 대가 따지기"
         },
         {
           "id": "thinking-with-ai-mental-models-safety-margin",
-          "label": "07. 계획이 어긋나도 버티는 완충지대 만들기",
+          "label": "07. 완충지대 만들기",
           "description": "일정·예산·AI 답변이 한 번 어긋나도 계획이 무너지지 않도록 ‘안전마진’을 설계합니다.",
           "route": "/thinking-with-ai/mental-models-safety-margin/",
           "featured": true,
-          "group": "멘탈 모델 3부 · 오판 막고 안전장치 두기"
+          "group": "3부 · 오판 막고 안전장치 두기"
         },
         {
           "id": "thinking-with-ai-mental-models-misjudgment",
-          "label": "08. 내 판단을 흔드는 25가지 오판 체크하기",
+          "label": "08. 25가지 오판 체크리스트",
           "description": "찰리 멍거가 정리한 25가지 인간 오판 경향을 쉬운 일상 말로 살펴보고 체크리스트로 점검합니다.",
           "route": "/thinking-with-ai/mental-models-misjudgment/",
-          "group": "멘탈 모델 3부 · 오판 막고 안전장치 두기"
+          "group": "3부 · 오판 막고 안전장치 두기"
         },
         {
           "id": "thinking-with-ai-mental-models-lollapalooza",
-          "label": "09. 여러 유혹이 한꺼번에 밀려올 때 멈추는 법",
+          "label": "09. 유혹이 겹칠 때 멈추는 법",
           "description": "여러 편향이 동시에 겹치는 ‘롤라팔루자 효과’를 홈쇼핑·고가 강의 사례로 익히고 주간 점검 루틴을 완성합니다.",
           "route": "/thinking-with-ai/mental-models-lollapalooza/",
           "featured": true,
-          "group": "멘탈 모델 3부 · 오판 막고 안전장치 두기"
+          "group": "3부 · 오판 막고 안전장치 두기"
         },
         {
           "id": "thinking-with-ai-references",

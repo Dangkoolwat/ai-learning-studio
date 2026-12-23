@@ -1,6 +1,6 @@
 ---
 registry_id: thinking-with-ai-mental-models-incentives
-title: 05. 사람 탓하기 전에 보상 구조부터 보기
+title: 05. 사람 대신 보상 구조부터 보기
 description: 반복되는 문제를 개인의 성향 탓으로 돌리지 않고 인센티브(보상 구조)로 읽어내는 법을 익힙니다.
 type: static-prompt
 source: Charlie Munger, USC 강연(1994) 및 〈The Psychology of Human Misjudgment〉(1995/2005 개정, FedEx·Xerox 사례) 참고 · AI Learning Studio 교육용 재구성.
@@ -58,6 +58,6 @@ description: 관련된 사람별 이해득실을 정리하고 현실적인 보�
 
 [전체 목차](/thinking-with-ai/mental-models/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 04. 성공하는 법보다 망하는 법부터 찾기](/thinking-with-ai/mental-models-invert/)
+[이전 · 04. 성공보다 망하는 법부터 찾기](/thinking-with-ai/mental-models-invert/)
 
-[다음 · 06. ‘괜찮은 선택’이 아니라 ‘최선의 대안’과 비교하기](/thinking-with-ai/mental-models-opportunity-cost/)
+[다음 · 06. 최선의 대안과 비교하기](/thinking-with-ai/mental-models-opportunity-cost/)
