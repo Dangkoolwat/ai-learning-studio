@@ -7,6 +7,14 @@ source: 개발 기관 · Center for Creative Leadership, Leadership Models for D
 ---
 
 
+## 'SBI 피드백 공식'은 어디서 나왔나요?
+
+- 기관 유래: 미국의 비영리 리더십 연구기관 CCL(Center for Creative Leadership)이 조직 내 갈등을 줄이기 위해 개발한 대화 공식입니다.
+- 약자 뜻: 구체적 상황(Situation) · 직접 본 행동(Behavior) · 그로 인한 영향(Impact) 세 단계의 앞 글자를 땄습니다.
+- 핵심 쓰임: 상대의 성격이나 의도를 넘겨짚지 않고 관찰한 사실만 차분히 전해, 기분 상하지 않게 수정 요청이나 칭찬을 건넬 때 씁니다.
+
+---
+
 ## ⚡ 바로 붙여 쓰는 한 줄
 
 설명보다 먼저 써 보고 싶다면, 전하고 싶은 메모 뒤에 아래 한 줄을 바로 붙여 넣어 보세요.

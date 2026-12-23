@@ -343,6 +343,14 @@
           "group": "🔍 검토 & 문제 찾기"
         },
         {
+          "id": "prompt-snippets-margin-of-safety",
+          "label": "계획의 안전마진 점검하기 · 안전마진",
+          "description": "일정·예산·전제가 어긋나거나 AI 답변이 한 번 틀려도 계획이 무너지지 않도록 취약 지점과 완충지대를 점검합니다. (안전마진 / Margin of Safety)",
+          "route": "/prompt-snippets/margin-of-safety/",
+          "group": "🔍 검토 & 문제 찾기",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-get-ideas",
           "label": "다양한 아이디어 얻기",
           "description": "막막할 때 창의적인 영감과 브레인스토밍",
@@ -456,6 +464,36 @@
           "label": "극단 조건·무지의 베일로 규칙 시험하기 · 사고 실험",
           "description": "실행하기 전에 머릿속 모의실험으로 규칙의 공정성과 숨은 취약점을 점검합니다. (사고 실험 · 무지의 베일 / Thought Experiment)",
           "route": "/prompt-snippets/thought-experiment/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-hammer-bias",
+          "label": "내 직업·습관의 틀 깨기 · 망치를 든 사람",
+          "description": "익숙한 해법만 먼저 떠올리는 직업적 편향을 점검하고, 다른 분야의 시선으로 새로운 해결책을 찾습니다. (망치를 든 사람 / Man with a Hammer)",
+          "route": "/prompt-snippets/hammer-bias/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-circle-of-competence",
+          "label": "내가 진짜 아는 범위 확인하기 · 능력 범위",
+          "description": "AI의 단계별 질문으로 내가 확실히 아는 영역과 짐작하는 영역의 경계를 가르고, 결정을 실행·포기·보류로 나눕니다. (능력 범위 / Circle of Competence)",
+          "route": "/prompt-snippets/circle-of-competence/",
+          "group": "🧭 아이디어 & 판단",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-follow-incentives",
+          "label": "사람 대신 보상 구조 보기 · 인센티브 분석",
+          "description": "반복되는 문제를 개인의 성향 탓으로 돌리지 않고 이해관계자별 보상 구조를 분석해 현실적인 개선안을 찾습니다. (인센티브 분석 / Follow the Incentives)",
+          "route": "/prompt-snippets/follow-incentives/",
+          "group": "🧭 아이디어 & 판단",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-lollapalooza-check",
+          "label": "여러 편향이 겹쳤는지 멈춰 보기 · 롤라팔루자 점검",
+          "description": "중요한 결정을 한 방향으로 밀어붙이는 심리·환경 요인이 여러 개 겹쳤는지 점검하고 성급한 선택을 막습니다. (롤라팔루자 효과 / Lollapalooza Effect)",
+          "route": "/prompt-snippets/lollapalooza-check/",
           "group": "🧭 아이디어 & 판단"
         },
         {
@@ -843,9 +881,82 @@
           "group": "5부 · 내 문제로 AI와 함께 실습하기"
         },
         {
+          "id": "thinking-with-ai-mental-models",
+          "label": "멘탈 모델 · 9가지 사고 틀",
+          "description": "찰리 멍거의 9가지 생각의 틀을 일상·업무 사례와 AI 질문으로 익혀 치명적인 오판을 줄입니다.",
+          "route": "/thinking-with-ai/mental-models/",
+          "featured": true,
+          "group": "멘탈 모델 · 수업 안내"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-hammer",
+          "label": "01. 왜 전문가도 같은 실수를 반복할까요?",
+          "description": "익숙한 해법만 먼저 떠올리는 ‘망치를 든 사람’ 편향을 일상 사례로 이해하고 다른 분야의 시선을 빌립니다.",
+          "route": "/thinking-with-ai/mental-models-hammer/",
+          "group": "멘탈 모델 1부 · 시야 넓히기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-latticework",
+          "label": "02. 한 가지 관점 대신 여섯 가지 렌즈로 보기",
+          "description": "여러 분야의 핵심 원리를 엮어 문제를 입체적으로 바라보는 ‘사고의 격자 틀’을 익힙니다.",
+          "route": "/thinking-with-ai/mental-models-latticework/",
+          "group": "멘탈 모델 1부 · 시야 넓히기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-competence",
+          "label": "03. 내가 진짜 아는 것과 안다고 착각하는 것",
+          "description": "능력의 크기보다 경계선을 아는 ‘능력 범위’와 실행·포기·보류 3개 바구니 기준을 익힙니다.",
+          "route": "/thinking-with-ai/mental-models-competence/",
+          "group": "멘탈 모델 1부 · 시야 넓히기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-invert",
+          "label": "04. 성공하는 법보다 망하는 법부터 찾기",
+          "description": "‘항상 거꾸로 생각하라(Invert)’ 원칙으로 확실한 실패 요인을 먼저 걷어내는 방법을 익힙니다.",
+          "route": "/thinking-with-ai/mental-models-invert/",
+          "group": "멘탈 모델 2부 · 구조와 대가 따지기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-incentives",
+          "label": "05. 사람 탓하기 전에 보상 구조부터 보기",
+          "description": "반복되는 문제를 개인의 성향 탓으로 돌리지 않고 인센티브(보상 구조)로 읽어내는 법을 익힙니다.",
+          "route": "/thinking-with-ai/mental-models-incentives/",
+          "group": "멘탈 모델 2부 · 구조와 대가 따지기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-opportunity-cost",
+          "label": "06. ‘괜찮은 선택’이 아니라 ‘최선의 대안’과 비교하기",
+          "description": "모든 선택을 내 최선의 대안과 비교해 거절 기준을 세우는 ‘기회비용’ 사고법을 익힙니다.",
+          "route": "/thinking-with-ai/mental-models-opportunity-cost/",
+          "group": "멘탈 모델 2부 · 구조와 대가 따지기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-safety-margin",
+          "label": "07. 계획이 어긋나도 버티는 완충지대 만들기",
+          "description": "일정·예산·AI 답변이 한 번 어긋나도 계획이 무너지지 않도록 ‘안전마진’을 설계합니다.",
+          "route": "/thinking-with-ai/mental-models-safety-margin/",
+          "featured": true,
+          "group": "멘탈 모델 3부 · 오판 막고 안전장치 두기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-misjudgment",
+          "label": "08. 내 판단을 흔드는 25가지 오판 체크하기",
+          "description": "찰리 멍거가 정리한 25가지 인간 오판 경향을 쉬운 일상 말로 살펴보고 체크리스트로 점검합니다.",
+          "route": "/thinking-with-ai/mental-models-misjudgment/",
+          "group": "멘탈 모델 3부 · 오판 막고 안전장치 두기"
+        },
+        {
+          "id": "thinking-with-ai-mental-models-lollapalooza",
+          "label": "09. 여러 유혹이 한꺼번에 밀려올 때 멈추는 법",
+          "description": "여러 편향이 동시에 겹치는 ‘롤라팔루자 효과’를 홈쇼핑·고가 강의 사례로 익히고 주간 점검 루틴을 완성합니다.",
+          "route": "/thinking-with-ai/mental-models-lollapalooza/",
+          "featured": true,
+          "group": "멘탈 모델 3부 · 오판 막고 안전장치 두기"
+        },
+        {
           "id": "thinking-with-ai-references",
           "label": "부록 · 제작 안내 및 출처",
-          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 11건을 모았습니다.",
+          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 16건을 모았습니다.",
           "route": "/thinking-with-ai/references/"
         }
       ]

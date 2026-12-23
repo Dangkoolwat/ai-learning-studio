@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 11건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 16건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -25,6 +25,14 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 - **한국형 사례·실습 구성**: 채용공고 분석, 주간 보고서 간소화 등 국내 학습자에게 익숙한 사례와 AI 실습 프롬프트를 새로 썼습니다.
 
 참고 문헌의 핵심 원리와 기법을 **5부 22개 학습 주제**로 체계화했고, 각 주제마다 기억해 둘 한 줄 기준을 ‘생각의 원칙’으로 정리했습니다.
+
+## 두 번째 수업 ‘멘탈 모델 · 9가지 사고 틀’ 제작 과정
+
+두 번째 수업은 투자자 찰리 멍거(Charlie Munger, 버크셔 해서웨이 전 부회장)가 평생 의사결정에 써 온 핵심 사고 틀을 AI 입문자 눈높이로 재구성했습니다.
+
+- **1차 원전 중심 구성**: 멍거의 1994년 USC 경영대학원 강연, 1995년 하버드 로스쿨 강연(2005년 개정), 워런 버핏의 1996년 주주서한, 벤저민 그레이엄의 《현명한 투자자》를 바탕으로 핵심 9가지 사고 틀을 정리했습니다.
+- **일상·AI 시대 사례 적용**: 투자 전문 용어를 걷어내고 홈쇼핑 생방송, 온라인 고가 강의 결제, 프로젝트 일정·예산 관리, AI 답변 오류 대비 등 한국 독자가 바로 공감할 사례와 실습 프롬프트를 새로 작성했습니다.
+- **프롬프트 한 스푼 상호 연결**: 각 강의에서 배운 개념을 단발성으로 바로 써먹을 수 있도록 `프롬프트 한 스푼`의 관련 페이지와 연결했습니다.
 
 ## 콘텐츠 재구성 안내
 
@@ -69,6 +77,18 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 [11] Centers for Disease Control and Prevention (CDC). [What Counts as Physical Activity for Adults](https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html). 성인 유산소·근력 운동의 기본 조건 안내.
 
+## 두 번째 수업 ‘멘탈 모델’ 참고 자료
+
+[12] Charlie Munger (1994). A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Business. USC Business School 강연 원문. 사고의 격자 틀(Latticework), 망치를 든 사람, 능력 범위, 인센티브(FedEx) 사례.
+
+[13] Charlie Munger (1995 / 2005 개정). The Psychology of Human Misjudgment. 하버드 로스쿨 강연 및 《Poor Charlie's Almanack》 수록. 25가지 인간 오판 경향, 롤라팔루자 효과, 역발상(Invert), 인센티브 사례.
+
+[14] Charlie Munger (1986). Harvard School Commencement Speech (Los Angeles, June 13, 1986). “내가 어디서 죽을지 알면 거기엔 가지 않겠다” 역발상 일화.
+
+[15] Warren Buffett (1996). Berkshire Hathaway Shareholder Letter (1996). 능력 범위(Circle of Competence) 해설.
+
+[16] Benjamin Graham (1949). 《The Intelligent Investor》(한국어판 《현명한 투자자》), 제20장. 안전마진(Margin of Safety) 개념 원전.
+
 ---
 
-[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/)
+[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/)

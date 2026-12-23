@@ -6,6 +6,15 @@ type: static-prompt
 source: 방법론 원전 · Robert F. Eberle, 《SCAMPER》(1971). 후속 합본판 · Bob Eberle, Prufrock Press, 2008 (DOI 10.4324/9781003423560). 프롬프트와 실습 예시는 AI Learning Studio 작성.
 ---
 
+
+## 'SCAMPER(스캠퍼)'는 무슨 뜻인가요?
+
+- 인물 유래: 미국의 교육자 밥 에벌리(Robert F. Eberle)가 브레인스토밍 발상 질문을 7가지 체크리스트로 묶어 1971년 책으로 펴내며 붙인 이름입니다.
+- 약자 뜻: 대체(Substitute) · 결합(Combine) · 응용(Adapt) · 변형(Modify) · 다른 용도(Put to another use) · 제거(Eliminate) · 뒤집기(Reverse)의 앞 글자를 땄습니다.
+- 핵심 쓰임: 백지에서 억지로 새 아이디어를 짜내기보다, 이미 있는 초안의 요소 하나씩을 바꿔 색다른 대안을 찾을 때 씁니다.
+
+---
+
 ## ⚡ 바로 붙여 쓰는 한 줄
 
 바꾸고 싶은 초안 뒤에 붙여 보세요.
