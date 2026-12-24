@@ -961,3 +961,21 @@
   - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
   - `dist/prompt-patterns/{infinite-generation,output-automater,refusal-breaker}/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+
+---
+
+## 후속 작업 · 상단 헤더 설명문(`.page-description`) 조기 줄바꿈 레이아웃 개선 (`assets/css/site.css`)
+- **요청**: 오른쪽 콘텐츠 상단 헤더(`.page-intro`)의 제목 아래 설명(`.page-description`)이 카드 가로폭의 절반 지점에서 일찍 줄바꿈되어 오른쪽 여백이 과도하게 비어 보이는 레이아웃 이상 점검 및 개선.
+- **원인**: `assets/css/site.css:701-710`의 `.page-description`에 `text-wrap: balance;`가 적용되어 있어, 좌측 정렬 카드에서 2줄로 넘어가는 설명문(전체 156페이지 중 55자 이상 66개 페이지)이 약 50:50으로 강제 균등 분할됨.
+- **위험도**: 높음 (High) - 공통 스타일시트(`assets/css/site.css`) 수정으로 전체 페이지 상단 헤더에 영향
+- **승인 상태**: 사전 원인·범위·검증 계획 보고 후 사용자 명시적 승인("진행해") 획득하여 반영 완료
+- **변경 내역**:
+  - `assets/css/site.css` (`+1 -1`, line 709): `.page-description`의 `text-wrap: balance;` → `text-wrap: pretty;` 변경 (`.page-title`의 `text-wrap: balance;`는 현행 유지).
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `cd399dea-27cf-47c6-ab4e-b8c02b6d9560` + 로컬 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/assets/css/site.css` 일치 및 해시 확인: `sha256[:8]` = `7b0a48ea`, `dist/` 전체 157개 HTML 파일(`dist/prompt-patterns/refusal-breaker/index.html` 포함)에서 `site.css?v=7b0a48ea` 참조 확인
+  - 정적 CSS 사이드 이펙트 검토: `.page-description` 단일 정의, 테마/미디어쿼리 충돌 없음 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 `DevToolsActivePort` 비활성화 및 Python 환경 내 Playwright 미설치로 자동 캡처 불가)

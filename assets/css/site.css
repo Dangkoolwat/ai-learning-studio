@@ -706,7 +706,7 @@ html[data-theme-mode="dark"] .site-theme-toggle__icon--moon {
   font-size: clamp(0.95rem, 1.2vw, 1.05rem);
   line-height: 1.6;
   word-break: keep-all;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 
 .page-body {
