@@ -1456,3 +1456,45 @@
   - `humanize-korean` 및 규격 점검: 양 페이지 S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, 인라인 백틱 누출 `0건`, 내부 링크 12건 모두 유효
   - 정적 HTML·사이트맵 확인: `affinity-diagram`(칩 6개·미리보기 3건) · `gap-analysis`(칩 8개·미리보기 3건) 모두 1번 정적 복사·카드 외부 최하단 독립 `.prompt-item__source`·`dist/sitemap.xml` 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 상단 헤더 제목(`.page-title`) 조기 줄바꿈 UI 개선 (`assets/css/site.css`)
+- **요청**: 상단 배너(`.page-intro`) 안에서 긴 페이지 제목이 가로 절반 지점에서 조기 줄바꿈되는 UI 이슈 원인 파악 및 수정.
+- **위험도**: 높음 (High) - 공통 CSS `assets/css/site.css` 1줄 수정 (전체 177개 페이지 상단 헤더 적용 → 빌드·단위 테스트 + 실제 브라우저 데스크톱/모바일 교차 점검 + 독립 검증 `PASS` 확인)
+- **승인 상태**: 원인 분석(`text-wrap: balance;`) 및 수정 계획 보고 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역**:
+  - `assets/css/site.css` (`L698`, `+1 -1`): `.page-title`의 `text-wrap: balance;` → `text-wrap: pretty;`로 변경 (기존 `.page-description` L709와 통일)
+- **검증 결과**: PASS (브라우저 서브에이전트 `f038a50a-ea99-43f9-b7f2-e90215d08628` 데스크톱/모바일 교차 점검 PASS + 독립 상위 검증 서브에이전트 `8b230d8a-c0b1-43ba-a758-2cec88b56b99` 원샷 `PASS` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 177`, `Assets: 86`, `Routes: 177`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.909s`, `OK (skipped=3)`)
+  - 자산 동기화: `assets/css/site.css` == `dist/assets/css/site.css` (SHA-256 `41545566ab562471d102c16a404798d9e0a710a8252bb026dd1179b000a5fa7d` 일치)
+  - 브라우저 실제 렌더링 교차 검증 (`http://localhost:8765`, 검증 완료 후 로컬 서버 종료):
+    - 데스크톱(1280×800 · 1440×900): `/prompt-snippets/positive-no/` 1줄 가로 99% 채움(`거절·일정 조율 공식 (확인-사유-대안): 관계 상하지 않게` / `선 긋기`, `(확인-사유-대안):` 온전히 유지), `/prompt-snippets/habit-design/` 1~2줄 90~92% 채움, `/ai-assistant/grow-coach/` 및 `/` 1줄 정상, 가로 오버플로 0
+    - 모바일(390×844): 4개 페이지 모두 자연스러운 줄바꿈 및 가로 오버플로 0 (`scrollWidth === 390`)
+
+
+
+---
+
+## 후속 작업 · 장문 페이지 제목 6종 1줄 맞춤 축약 (`data/` + 9개 마크다운 동기화)
+- **요청**: 전체 177개 페이지 제목 길이 전수 조사 결과, 데스크톱 1280px 1줄 폭(`w ≈ 53~55`)을 초과하는 상위 6개 장문 제목을 추천안대로 간결하게 축약하고 메타데이터·연관 링크 동기화.
+- **위험도**: 높음 (High) - `data/navigation.json` · `data/page-registry.json` 6건 타이틀 변경 및 9개 마크다운 파일 동기화
+- **승인 상태**: 상위 6개 축약 표 제안 후 사용자 명시적 승인("친구 추천으로 전부 다듬어줘") 획득하여 반영 완료
+- **변경 내역 (11개 파일, `+27 -27`)**:
+  - `habit-design`: `습관 설계 3종: 시작·연결·즐거움으로 습관 만들기` (`w=115` → `w=43`)
+  - `affinity-diagram`: `친화도법 (Affinity Diagram): 비슷한 생각끼리 묶어 추리기` (`w=73` → `w=53`)
+  - `gap-analysis`: `갭 분석 (Gap Analysis): 바라는 모습과 현재 차이 보기` (`w=69` → `w=50`)
+  - `learning-goal`: `학습 목표 (Learning Goal): 성과 부담 내려놓기` (`w=63` → `w=45`)
+  - `positive-no`: `거절·일정 조율 공식: 관계 상하지 않게 선 긋기` (`w=63` → `w=45`)
+  - `woop-if-then`: `WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획` (`w=60` → `w=53`)
+  - 동기화 파일: `data/navigation.json`, `data/page-registry.json`, 위 6개 `.md` + 연관 링크 3개 `.md`(`grow-coaching.md`, `personal-okr.md`, `smart-goals.md`)
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `84e367ca-97bb-47fe-84a9-79e8112ece6d` 원샷 `PASS`, 잔존 옛 제목 `0`건 + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 177`, `Assets: 86`, `Routes: 177`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 177 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.978s`, `OK (skipped=3)`)
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (직전 `.page-title` `text-wrap: pretty` 브라우저 검증 + 정적 HTML 6종 전수 대조로 확인)

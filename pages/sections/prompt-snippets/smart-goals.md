@@ -127,7 +127,7 @@ description: 적어 둔 목표 문장의 빈틈과 무리한 조건을 찾아 �
 
 ## 함께 사용하면 좋은 프롬프트
 
-[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/)
+[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/)
 
 ---
 

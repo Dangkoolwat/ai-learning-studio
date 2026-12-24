@@ -2135,7 +2135,7 @@
     },
     {
       "id": "prompt-snippets-woop-if-then",
-      "title": "WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획",
+      "title": "WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획",
       "description": "바람과 기대 결과에 내적 장애물과 상황별 대응(If-Then)을 묶어 실천력을 높입니다. (WOOP · 실행 의도)",
       "route": "/prompt-snippets/woop-if-then/",
       "source": "pages/sections/prompt-snippets/woop-if-then.md",
@@ -2174,7 +2174,7 @@
     },
     {
       "id": "prompt-snippets-learning-goal",
-      "title": "학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기",
+      "title": "학습 목표 (Learning Goal): 성과 부담 내려놓기",
       "description": "처음 해 보거나 복잡한 일에서 성과 숫자 대신 익히고 알아볼 점을 구체적으로 정해 출발합니다. (학습 목표 / Learning Goal)",
       "route": "/prompt-snippets/learning-goal/",
       "source": "pages/sections/prompt-snippets/learning-goal.md",
@@ -2187,7 +2187,7 @@
     },
     {
       "id": "prompt-snippets-habit-design",
-      "title": "습관 설계 3종: 해빗 스태킹 (Habit Stacking) · 유혹 묶기 (Temptation Bundling) · 새 출발 효과 (Fresh Start Effect)",
+      "title": "습관 설계 3종: 시작·연결·즐거움으로 습관 만들기",
       "description": "새 출발 효과(Fresh Start Effect)·해빗 스태킹(Habit Stacking)·유혹 묶기(Temptation Bundling)로 의지력 부담 없이 습관을 설계합니다. (습관 설계 3종)",
       "route": "/prompt-snippets/habit-design/",
       "source": "pages/sections/prompt-snippets/habit-design.md",
@@ -2265,7 +2265,7 @@
     },
     {
       "id": "prompt-snippets-positive-no",
-      "title": "거절·일정 조율 공식 (확인-사유-대안): 관계 상하지 않게 선 긋기",
+      "title": "거절·일정 조율 공식: 관계 상하지 않게 선 긋기",
       "description": "무리한 부탁을 거절하거나 마감·업무 범위를 조율할 때 확인·공감-한계·사유-대안 3단계로 정중하고 분명한 초안을 작성합니다. (긍정적 거절 / Positive No)",
       "route": "/prompt-snippets/positive-no/",
       "source": "pages/sections/prompt-snippets/positive-no.md",
@@ -2278,7 +2278,7 @@
     },
     {
       "id": "prompt-snippets-affinity-diagram",
-      "title": "친화도법 (Affinity Diagram): 뒤섞인 생각을 비슷한 것끼리 묶어 핵심 추리기",
+      "title": "친화도법 (Affinity Diagram): 비슷한 생각끼리 묶어 추리기",
       "description": "머릿속 생각이나 회의 메모를 순서 없이 쏟아낸 뒤 비슷한 항목끼리 묶고 묶음 이름을 붙여 핵심 주제를 추립니다. (친화도법 / Affinity Diagram · KJ법)",
       "route": "/prompt-snippets/affinity-diagram/",
       "source": "pages/sections/prompt-snippets/affinity-diagram.md",
@@ -2291,7 +2291,7 @@
     },
     {
       "id": "prompt-snippets-gap-analysis",
-      "title": "갭 분석 (Gap Analysis): 바라는 모습과 현재의 차이를 목록으로 정리하기",
+      "title": "갭 분석 (Gap Analysis): 바라는 모습과 현재 차이 보기",
       "description": "바라는 모습(To-Be)을 먼저 그린 뒤 현재 상태(As-Is)와 나란히 비교해 줄여야 할 차이(Gap)와 첫 행동을 찾습니다. (갭 분석 / Gap Analysis)",
       "route": "/prompt-snippets/gap-analysis/",
       "source": "pages/sections/prompt-snippets/gap-analysis.md",

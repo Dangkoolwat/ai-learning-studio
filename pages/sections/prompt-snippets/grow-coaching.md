@@ -136,7 +136,7 @@ description: 대화를 길게 나누기 어려울 때 두서없이 적은 고민
 
 ## 함께 사용하면 좋은 프롬프트
 
-[GROW 코칭 대화: 막막할 때 4단계 질문으로 방향 잡기](/prompt-snippets/grow-coaching/) ➔ [학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/)
+[GROW 코칭 대화: 막막할 때 4단계 질문으로 방향 잡기](/prompt-snippets/grow-coaching/) ➔ [학습 목표 (Learning Goal): 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획](/prompt-snippets/woop-if-then/)
 
 ---
 

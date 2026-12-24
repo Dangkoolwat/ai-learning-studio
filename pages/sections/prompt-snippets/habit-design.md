@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-habit-design
-title: 습관 설계 3종: 해빗 스태킹 (Habit Stacking) · 유혹 묶기 (Temptation Bundling) · 새 출발 효과 (Fresh Start Effect)
+title: 습관 설계 3종: 시작·연결·즐거움으로 습관 만들기
 description: 새 출발 효과(Fresh Start Effect)·해빗 스태킹(Habit Stacking)·유혹 묶기(Temptation Bundling)로 의지력 부담 없이 습관을 설계합니다. (습관 설계 3종)
 type: static-prompt
 source: 행동과학 원전 · Hengchen Dai, Katherine L. Milkman & Jason Riis, Management Science (2014) · Katherine L. Milkman, Julia A. Minson & Kevin G. M. Volpp, Management Science (2014) · BJ Fogg, Tiny Habits (2019) & James Clear, Atomic Habits (2018). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -128,7 +128,7 @@ description: 중간에 멈춘 습관을 자책하지 않고 환경 점검과 작
 
 ## 함께 사용하면 좋은 프롬프트
 
-[습관 설계 3종: 해빗 스태킹 (Habit Stacking) · 유혹 묶기 (Temptation Bundling) · 새 출발 효과 (Fresh Start Effect)](/prompt-snippets/habit-design/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/)
+[습관 설계 3종: 시작·연결·즐거움으로 습관 만들기](/prompt-snippets/habit-design/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획](/prompt-snippets/woop-if-then/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [학습 목표 (Learning Goal): 성과 부담 내려놓기](/prompt-snippets/learning-goal/)
 
 ---
 
