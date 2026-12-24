@@ -2135,7 +2135,7 @@
     },
     {
       "id": "prompt-snippets-woop-if-then",
-      "title": "WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획",
+      "title": "WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획",
       "description": "바람과 기대 결과에 내적 장애물과 상황별 대응(If-Then)을 묶어 실천력을 높입니다. (WOOP · 실행 의도)",
       "route": "/prompt-snippets/woop-if-then/",
       "source": "pages/sections/prompt-snippets/woop-if-then.md",
@@ -2200,7 +2200,7 @@
     },
     {
       "id": "prompt-snippets-grow-coaching",
-      "title": "GROW 코칭 대화 (Goal · Reality · Options · Will): 막막할 때 4단계 질문으로 방향 잡기",
+      "title": "GROW 코칭 대화: 막막할 때 4단계 질문으로 방향 잡기",
       "description": "목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 정리하고 첫 행동을 고릅니다. (GROW 코칭 모델)",
       "route": "/prompt-snippets/grow-coaching/",
       "source": "pages/sections/prompt-snippets/grow-coaching.md",
@@ -2213,7 +2213,7 @@
     },
     {
       "id": "ai-assistant-grow-coach",
-      "title": "GROW 코칭 파트너 (Goal · Reality · Options · Will)",
+      "title": "GROW 코칭 파트너",
       "description": "목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 1:1 정리해 주는 프로젝트·스킬 지침서입니다. (GROW 코칭 모델)",
       "route": "/ai-assistant/grow-coach/",
       "source": "pages/sections/ai-assistant/grow-coach.md",

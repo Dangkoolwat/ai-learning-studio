@@ -7,7 +7,7 @@ source: 무지의 베일(Veil of Ignorance) · John Rawls, A Theory of Justice (
 ---
 
 
-## ‘사고 실험’과 ‘무지의 베일’은 어디서 나온 말인가요?
+## ‘사고 실험(Thought Experiment)’과 ‘무지의 베일(Veil of Ignorance)’은 어디서 나온 말인가요?
 
 두 사람이 케이크 하나를 공평하게 나누는 쉬운 방법이 있습니다. 한 사람이 칼로 자르고 다른 사람이 먼저 조각을 고르는 방식입니다. 자르는 사람은 내가 어느 조각을 받게 될지 모르니 최대한 똑같이 자릅니다.
 

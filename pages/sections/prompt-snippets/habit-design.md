@@ -128,12 +128,12 @@ description: 중간에 멈춘 습관을 자책하지 않고 환경 점검과 작
 
 ## 함께 사용하면 좋은 프롬프트
 
-[습관 설계 3종: 해빗 스태킹 (Habit Stacking) · 유혹 묶기 (Temptation Bundling) · 새 출발 효과 (Fresh Start Effect)](/prompt-snippets/habit-design/) ➔ [WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/)
+[습관 설계 3종: 해빗 스태킹 (Habit Stacking) · 유혹 묶기 (Temptation Bundling) · 새 출발 효과 (Fresh Start Effect)](/prompt-snippets/habit-design/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/)
 
 ---
 
 ## 💡 AI 활용 TIP
 
-- 새 출발 효과 (Fresh Start Effect)는 출발 버튼입니다: 시작하는 날을 정해 두면 첫 발을 떼기 쉬워지지만 그 기분은 며칠 안에 식기 마련입니다. 시작 시점만 고르지 말고 해빗 스태킹이나 [WOOP & 실행 의도](/prompt-snippets/woop-if-then/)를 바로 붙여 두어야 흐름이 이어집니다.
+- 새 출발 효과 (Fresh Start Effect)는 출발 버튼입니다: 시작하는 날을 정해 두면 첫 발을 떼기 쉬워지지만 그 기분은 며칠 안에 식기 마련입니다. 시작 시점만 고르지 말고 해빗 스태킹이나 [WOOP & 실행 의도 (If-Then)](/prompt-snippets/woop-if-then/)를 바로 붙여 두어야 흐름이 이어집니다.
 - 해빗 스태킹 (Habit Stacking)은 규칙적인 행동에 붙이세요: "점심 먹고 나서"처럼 매일 거의 빠지지 않고 하는 일 뒤에 붙여야 잊어버리지 않습니다. 요일마다 들쑥날쑥한 행동에 붙이면 계기가 흔들리기 쉽습니다.
 - 유혹 묶기 (Temptation Bundling)는 질리면 바꿔 쓰세요: 같은 오디오북이나 영상도 몇 주 지나면 흥미가 줄어듭니다. 효과가 예전 같지 않다면 실패했다고 여기지 말고 새로운 즐길 거리로 가볍게 교체해 보세요.

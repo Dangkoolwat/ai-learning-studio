@@ -1301,3 +1301,43 @@
   - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, 내부 링크 4건 모두 유효
   - 정적 HTML·사이트맵 확인: `dist/ai-assistant/grow-coach/index.html` 순수 정적 통복사 프롬프트 1건(칩 `0`, 미리보기 `0`)·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 1그룹 타이틀·부연설명 카드 원문 병기 규칙 정교화 및 정비
+- **요청**: 사용자와 확정된 기준(영문 약어 `WOOP·SMART·OKR·GROW`는 제목에서 간결하게 약어 유지하고 본문에서 풀네임 해설, 한국어 번역·다의어 용어 `실행 의도·만다라트` 등은 제목·카드 헤딩에 짧은 원문/한자어 병기)에 맞춰 오늘 추가분 일괄 정비.
+- **위험도**: 높음 (High) - `data/navigation.json` · `data/page-registry.json` 3건 타이틀 동기화 및 연관 마크다운 9개 파일 수정
+- **승인 상태**: 변경 목록 공유 후 사용자 명시적 승인("진행") 획득하여 반영 완료 (`grow-coaching.md`의 사용자 직접 편집분 `L9`·예제 빈 줄 보존)
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/grow-coaching.md`, `pages/sections/ai-assistant/grow-coach.md`: 제목·헤딩·프롬프트 제목·링크에서 긴 `(Goal · Reality · Options · Will)` 제거 (본문·프롬프트 지시문 풀네임 해설 유지)
+  - `pages/sections/prompt-snippets/woop-if-then.md`: 제목에 `(If-Then)` 추가, L10 카드 헤딩을 `## ‘WOOP(우프)’과 ‘실행 의도(實行 意圖 · If-Then)’는 어디서 나온 말인가요?`로 보강, 연관 6개 페이지(`smart-goals`, `personal-okr`, `learning-goal`, `habit-design`, `grow-coaching`, `grow-coach`) 링크 텍스트 동기화
+  - `pages/sections/prompt-snippets/mandalart.md`: L10 카드 헤딩을 `## ‘만다라트(Mandal-Art)’는 어디서 나온 말인가요?`로 보강
+  - `data/navigation.json`, `data/page-registry.json`, `pages/sections/prompt-snippets.md`, `agent-logs/toolkit-content-checklist.md`: 3개 타이틀 동기화 및 정교화된 용어 병기 원칙 반영
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `5334a73b-517e-4e26-aae5-1c992f0f6acf` 1차 `FAIL` → `grow-coaching.md:146`·`habit-design.md:137` TIP 내 `[WOOP & 실행 의도]` 2건 동기화 보완 후 재빌드·재검증 `PASS` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 171`, `Assets: 86`, `Routes: 171`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 171 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.551s`, `OK (skipped=3)`)
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 전체 저장소 이전 작업본 16개 페이지 부연설명 카드 원문 병기 일괄 보완
+- **요청**: 전체 171개 페이지(부연설명 카드 71개) 전수 조사에서 확인된 이전 작업본 16개 페이지의 부연설명 카드 H2 제목에 본문 기준 영어/한자 원문을 일괄 보완하고, 연관 회귀 테스트 문자열 1줄 동기화.
+- **위험도**: 중간~높음 (다중 마크다운 16개 파일 및 단위 테스트 1줄 수정 → 빌드·감사·단위 테스트 + 독립 검증 `PASS` 확인)
+- **승인 상태**: 16개 목록 공유 후 "일괄 보안" 명시적 승인 + 테스트 1줄 동기화 및 커밋·푸시 명시적 승인("승인") 획득하여 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/` (13개, 각 1줄 H2 보완): `backward-planning.md`, `change-level.md`, `circle-of-competence.md`, `decision-journal.md`, `eisenhower-matrix.md`, `evaluate-tradeoff.md`, `experience-to-asset.md`, `follow-incentives.md`, `hammer-bias.md`, `margin-of-safety.md`, `multi-angle-expansion.md`, `pareto-priority.md`, `thought-experiment.md`
+  - `pages/sections/ready-to-use/photo-analysis.md` (1줄 H2 보완): `Rule of Thirds`, `The Decisive Moment`
+  - `pages/sections/image-ai/` (2개, 각 1줄 H2 보완): `color-portrait.md` (`Abstract Painting`, `Color Field Painting`), `palette-knife-impasto.md` (`Palette Knife`)
+  - `tests/test_page_renderers.py` (`L242`, `+1 -1`): `color-portrait.md` 변경된 H2 문자열 동기화 (검증 강도 동일 유지)
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `d874c8c9-926b-4dc7-9a17-aae5755d1d7e` 원샷 `PASS`, 결함·제안 0건 + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 171`, `Assets: 86`, `Routes: 171`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 171 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.368s`, `OK (skipped=3)`)
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 16개 페이지 전수 대조로 확인)

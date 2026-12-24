@@ -1,13 +1,12 @@
 ---
 registry_id: prompt-snippets-grow-coaching
-title: GROW 코칭 대화 (Goal · Reality · Options · Will): 막막할 때 4단계 질문으로 방향 잡기
+title: GROW 코칭 대화: 막막할 때 4단계 질문으로 방향 잡기
 description: 목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 정리하고 첫 행동을 고릅니다. (GROW 코칭 모델)
 type: static-prompt
 source: 코칭 원전 · John Whitmore, Coaching for Performance (1992) · Graham Alexander & Alan Fine (1980s GROW Model). 해설과 프롬프트는 AI Learning Studio 작성.
 ---
 
-
-## ‘GROW 코칭 모델 (Goal · Reality · Options · Will)’은 어디서 나온 말인가요?
+## ‘GROW 코칭 모델’은 어디서 나온 말인가요?
 
 무언가 바꾸고 싶은 마음은 드는데 정작 "내가 뭘 원하는지"와 "어디부터 손을 대야 할지"조차 흐릿할 때가 있습니다. 이럴 때 남의 조언을 한꺼번에 듣기보다 차분한 질문에 하나씩 답하다 보면 머릿속 안개가 걷히곤 합니다.
 
@@ -24,7 +23,7 @@ GROW 모델의 핵심은 정답을 대신 훈수 두지 않고 질문으로 스�
 설명보다 먼저 써 보고 싶다면 지금 막막한 고민 한 줄 뒤에 아래 문장을 바로 붙여 넣어 보세요.
 
 ```prompt
-title: GROW 코칭 대화 (Goal · Reality · Options · Will) 바로 붙여 쓰는 한 줄
+title: GROW 코칭 대화 바로 붙여 쓰는 한 줄
 description: AI가 조언을 쏟아내는 대신 목표·현실·선택지·실행 의지 4단계에 따라 한 번에 질문 하나씩 건네며 생각을 정리해 줍니다.
 ---
 위 고민을 보고 바로 해결책을 쏟아내지 말고 'GROW 코칭 모델(Goal · Reality · Options · Will)' 순서로 나와 1:1 대화를 진행해 줘. 한 번에 질문은 꼭 1개만 묻고 내 답변을 기다려 줘. 내가 요청하기 전에는 훈수나 기한 강요를 하지 말고 내가 스스로 다음 행동을 고를 수 있게 도와줘.
@@ -32,7 +31,7 @@ description: AI가 조언을 쏟아내는 대신 목표·현실·선택지·실�
 
 ---
 
-## 🗺️ GROW 코칭 모델 (Goal · Reality · Options · Will) 4단계 한눈에 보기
+## 🗺️ GROW 코칭 모델 4단계 한눈에 보기
 
 - G (목표 · Goal): "어떤 일이 조금 달라지면 좋겠는가?" 지금 대화에서 정리하고 싶은 방향이나 바라는 상태를 살핍니다.
 - R (현실 · Reality): "지금까지 해 본 일과 현재 제약은 무엇인가?" 추측을 빼고 현재 상황, 쓸 수 있는 시간, 걸림돌을 있는 그대로 짚습니다.
@@ -42,18 +41,21 @@ description: AI가 조언을 쏟아내는 대신 목표·현실·선택지·실�
 ## 📌 상황별 실전 예제
 
 ### 예제 1. 취업·이직 방향이 막막할 때
+
 - G (목표): 다음 달까지 내가 지원해 볼 직무 방향을 2개 이내로 좁히고 싶다
 - R (현실): 관심은 여러 분야에 있지만 실제로 채용 공고를 꼼꼼히 읽어 본 적은 거의 없다
 - O (선택지): 관심 공고 3개 비교해 보기 / 이전 경험 중 즐거웠던 일 3가지 적기 / 현직자 인터뷰 글 찾아보기
 - W (실행 의지): 이번 주말에 관심 직무 공고 2개를 골라 공통으로 요구하는 역량만 메모해 본다
 
 ### 예제 2. 밀린 업무나 프로젝트가 손에 안 잡힐 때
+
 - G (목표): 미루고 있는 기획서 초안을 이번 주 안에 한 번 끝까지 써 보고 싶다
 - R (현실): 도입부를 완벽하게 쓰려다 첫 문단에서 사흘째 멈춰 있고 남은 시간은 3시간 정도다
 - O (선택지): 목차만 5줄 먼저 적기 / 잘 된 기존 문서 구조 참고하기 / 완벽을 포기하고 20분 안에 거친 초안 쓰기
 - W (실행 의지): 오늘 오후 20분 타이머를 켜고 문장을 다듬지 않은 채 핵심 목차 5줄부터 적는다
 
 ### 예제 3. 퇴근 후 생활 리듬이 무너졌을 때
+
 - G (목표): 평일 저녁에 스마트폰만 보며 흘려보내는 시간을 줄이고 가볍게 쉬고 싶다
 - R (현실): 퇴근 직후 너무 피곤해서 소파에 눕자마자 2시간 넘게 영상을 보게 된다
 - O (선택지): 집에 오자마자 10분 샤워하기 / 충전기를 침실 밖에 두기 / 저녁 산책 15분만 다녀오기
@@ -73,7 +75,7 @@ description: AI가 조언을 쏟아내는 대신 목표·현실·선택지·실�
 가장 많이 쓰는 1:1 GROW 코칭 프롬프트입니다. 지금 머릿속에 맴도는 고민을 편하게 적으면 AI가 한 번에 질문 하나씩 건네며 대화를 이끌어 줍니다.
 
 ```prompt
-title: AI와 1:1 GROW 코칭 대화 (Goal · Reality · Options · Will) 시작하기
+title: AI와 1:1 GROW 코칭 대화 시작하기
 description: AI 코치가 한 번에 질문 1개씩 던지며 목표·현실·선택지·실행 의지 4단계로 내 생각을 정리해 줍니다.
 ---
 지금부터 너는 차분하고 친절한 코치 역할을 맡아 'GROW 코칭 모델(Goal · Reality · Options · Will)'로 나와 1:1 대화를 진행해 줘.
@@ -100,7 +102,7 @@ description: AI 코치가 한 번에 질문 1개씩 던지며 목표·현실·�
 ## 추가 프롬프트
 
 ```prompt
-title: 상황별 맞춤형 GROW 코칭 대화 (Goal · Reality · Options · Will)
+title: 상황별 맞춤형 GROW 코칭 대화
 description: 고민 분야와 원하는 코칭 스타일, 대화 분량을 골라 내 성향에 맞는 질문 대화를 시작합니다.
 ---
 내 성향과 상황에 맞춰 'GROW 코칭 모델(Goal · Reality · Options · Will)' 대화를 진행해 줘.
@@ -117,7 +119,7 @@ description: 고민 분야와 원하는 코칭 스타일, 대화 분량을 골�
 ```
 
 ```prompt
-title: 긴 고민 메모를 GROW 모델 (Goal · Reality · Options · Will) 4칸으로 한눈에 정리하기
+title: 긴 고민 메모를 GROW 모델 4칸으로 한눈에 정리하기
 description: 대화를 길게 나누기 어려울 때 두서없이 적은 고민 메모를 G·R·O·W 4칸으로 분류하고 빠진 질문을 뽑아 줍니다.
 ---
 아래는 내가 두서없이 적어 둔 고민 메모야. 이 내용을 'GROW 코칭 모델(Goal · Reality · Options · Will)' 4칸으로 깔끔하게 분류해 줘.
@@ -134,12 +136,12 @@ description: 대화를 길게 나누기 어려울 때 두서없이 적은 고민
 
 ## 함께 사용하면 좋은 프롬프트
 
-[GROW 코칭 대화 (Goal · Reality · Options · Will): 막막할 때 4단계 질문으로 방향 잡기](/prompt-snippets/grow-coaching/) ➔ [학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/)
+[GROW 코칭 대화: 막막할 때 4단계 질문으로 방향 잡기](/prompt-snippets/grow-coaching/) ➔ [학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/)
 
 ---
 
 ## 💡 AI 활용 TIP
 
 - 답이 떠오르지 않는 질문은 "잘 모르겠어, 예시 3개만 보여 줘"라고 말하세요: GROW 코칭은 시험이 아닙니다. 막히는 지점에서 AI에게 가벼운 선택지 예시를 요청하면 오히려 내가 진짜 원하지 않는 것부터 걸러지면서 방향이 또렷해집니다.
-- 목표가 잡혔다면 다음 도구로 자연스럽게 이어 가세요: GROW 대화로 "무엇을 해 볼지" 감이 잡혔다면 처음 해 보는 일은 [학습 목표 (Learning Goal)](/prompt-snippets/learning-goal/), 기간과 기준을 잡을 일은 [SMART 목표](/prompt-snippets/smart-goals/), 장애물 대비가 필요한 일은 [WOOP & 실행 의도](/prompt-snippets/woop-if-then/)로 이어 쓰면 좋습니다.
+- 목표가 잡혔다면 다음 도구로 자연스럽게 이어 가세요: GROW 대화로 "무엇을 해 볼지" 감이 잡혔다면 처음 해 보는 일은 [학습 목표 (Learning Goal)](/prompt-snippets/learning-goal/), 기간과 기준을 잡을 일은 [SMART 목표](/prompt-snippets/smart-goals/), 장애물 대비가 필요한 일은 [WOOP & 실행 의도 (If-Then)](/prompt-snippets/woop-if-then/)로 이어 쓰면 좋습니다.
 - 한 번에 큰 결심을 내리지 않아도 됩니다: W(실행 의지) 단계에서 거창한 장기 계획을 세우기보다 "오늘 10분 안에 해 볼 가장 가벼운 행동 하나"만 골라도 충분합니다.

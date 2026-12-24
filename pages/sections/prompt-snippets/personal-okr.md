@@ -126,7 +126,7 @@ description: 할 일처럼 적혀 있는 목표를 변화 중심의 핵심 결�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [개인용 OKR: 방향과 핵심 결과, 할 일을 깔끔하게 나누기](/prompt-snippets/personal-okr/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/)
+[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [개인용 OKR: 방향과 핵심 결과, 할 일을 깔끔하게 나누기](/prompt-snippets/personal-okr/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/)
 
 ---
 

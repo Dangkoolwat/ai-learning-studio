@@ -1,13 +1,13 @@
 ---
 registry_id: prompt-snippets-woop-if-then
-title: WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획
+title: WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획
 description: 바람과 기대 결과에 내적 장애물과 상황별 대응(If-Then)을 묶어 실천력을 높입니다. (WOOP · 실행 의도)
 type: static-prompt
 source: 심리학 연구 · Gabriele Oettingen, Rethinking Positive Thinking (2014) · Peter M. Gollwitzer, Implementation Intentions (1999) · WOOP 공식 안내(woopmylife.org). 해설과 프롬프트는 AI Learning Studio 작성.
 ---
 
 
-## ‘WOOP(우프)’과 ‘실행 의도’는 어디서 나온 말인가요?
+## ‘WOOP(우프)’과 ‘실행 의도(實行 意圖 · If-Then)’는 어디서 나온 말인가요?
 
 "매일 저녁 20분씩 운동해야지" 하고 결심한 날에는 건강해진 모습을 떠올리며 기분이 들뜹니다. 그런데 막상 퇴근해 집에 돌아오면 피곤하다는 이유로 소파에 눕게 되고 며칠 지나지 않아 다짐이 흐지부지되는 일이 잦습니다.
 
@@ -130,7 +130,7 @@ description: 목표는 분명한데 특정 상황에서 자꾸 미루게 될 때
 
 ## 함께 사용하면 좋은 프롬프트
 
-[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/) ➔ [KPT 회고: 다음 행동 정하기](/prompt-snippets/kpt-retrospective/)
+[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/) ➔ [KPT 회고: 다음 행동 정하기](/prompt-snippets/kpt-retrospective/)
 
 ---
 

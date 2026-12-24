@@ -239,7 +239,7 @@ class PageRenderersTests(unittest.TestCase):
             self.assertEqual(result.main_html.count('class="prompt-item__source"'), 1)
 
             builder_end = result.main_html.index("</section>", result.main_html.index('<section class="prompt-builder"'))
-            note_pos = result.main_html.index("참고 · ‘추상 회화’와 ‘색면 회화’는 어디서 나온 말인가요?")
+            note_pos = result.main_html.index("참고 · ‘추상 회화(Abstract Painting)’와 ‘색면 회화(Color Field Painting)’는 어디서 나온 말인가요?")
             source_pos = result.main_html.index('class="prompt-item__source"')
             self.assertLess(builder_end, note_pos)
             self.assertLess(note_pos, source_pos)

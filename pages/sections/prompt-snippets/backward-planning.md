@@ -6,7 +6,7 @@ type: static-prompt
 source: 역방향 계획 비교 연구 · Jooyoung Park, Fang-Chi Lu, William M. Hedgcock, Relative Effects of Forward and Backward Planning on Goal Pursuit (2017, DOI 10.1177/0956797617715510). 프롬프트는 AI Learning Studio 작성.
 ---
 
-## ‘역방향 계획’은 왜 효과가 좋을까요?
+## ‘역방향 계획(Backward Planning)’은 왜 효과가 좋을까요?
 
 아침 9시까지 약속 장소에 도착해야 한다고 생각해 보세요. “일단 일어나서 씻고, 밥 먹고, 옷 입고 나가야지” 하고 지금부터 순서대로 생각하면 시간이 넉넉해 보입니다. 반대로 “9시에 도착하려면 8시 20분 버스를 타야 하고 8시 10분에는 현관을 나서야 하니까 7시 30분에는 일어나야 해” 하고 도착 시각에서 거꾸로 따져 보면 언제 움직여야 할지 한눈에 보입니다.
 

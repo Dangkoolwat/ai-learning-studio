@@ -7,7 +7,7 @@ source: 개념 유래 · Charlie Munger, 〈The Psychology of Human Misjudgment�
 ---
 
 
-## ‘인센티브 분석’은 어디서 나온 말인가요?
+## ‘인센티브 분석(Follow the Incentives)’은 어디서 나온 말인가요?
 
 누군가 이해되지 않는 행동을 반복하면 우리는 흔히 성격이나 의지부터 탓합니다. 그런데 가만히 들여다보면 사람이 나빠서가 아니라 그렇게 움직일 수밖에 없는 규칙 때문인 경우가 훨씬 많습니다.
 

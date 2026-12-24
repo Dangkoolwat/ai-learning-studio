@@ -122,7 +122,7 @@ description: 내가 맡은 일에서 익숙한 구간과 낯선 구간을 나누
 
 ## 함께 사용하면 좋은 프롬프트
 
-[학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [개인용 OKR: 방향과 핵심 결과, 할 일을 깔끔하게 나누기](/prompt-snippets/personal-okr/) ➔ [WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/)
+[학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [개인용 OKR: 방향과 핵심 결과, 할 일을 깔끔하게 나누기](/prompt-snippets/personal-okr/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일을 막는 장애물 대응 계획](/prompt-snippets/woop-if-then/)
 
 ---
 

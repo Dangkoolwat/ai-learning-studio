@@ -1,18 +1,18 @@
 ---
 registry_id: ai-assistant-grow-coach
-title: GROW 코칭 파트너 (Goal · Reality · Options · Will)
+title: GROW 코칭 파트너
 description: 목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 1:1 정리해 주는 프로젝트·스킬 지침서입니다. (GROW 코칭 모델)
 ai_target: Gemini, ChatGPT, Claude
 source: 코칭 원전 · John Whitmore, Coaching for Performance (1992) · Graham Alexander & Alan Fine (1980s GROW Model). 프로젝트 지침서는 AI Learning Studio 작성.
 ---
 
-## 왜 ‘GROW 코칭 파트너 (Goal · Reality · Options · Will)’를 프로젝트 지침으로 두면 좋을까요?
+## 왜 ‘GROW 코칭 파트너’를 프로젝트 지침으로 두면 좋을까요?
 
 무언가 막막할 때마다 AI에게 고민을 털어놓으면 AI는 습관처럼 해결책 10가지를 한꺼번에 쏟아냅니다. 정작 내가 원하는 방향이 정리되지 않은 상태에서 긴 조언을 받으면 머릿속만 더 복잡해지기 쉽습니다.
 
 이 지침서를 ChatGPT Projects, Claude Projects, Gemini 스킬(Skills)에 한 번 등록해 두면 새 대화를 열 때마다 AI가 훈수를 멈추고 1:1 코치로 전환합니다. 1980년대 영국에서 정립되고 존 휘트모어(John Whitmore)의 책 《Coaching for Performance》(1992)로 널리 알려진 GROW 코칭 모델(Goal · Reality · Options · Will) 순서에 따라 한 번에 질문 하나씩만 건네며 생각을 정리해 줍니다.
 
-지침을 따로 등록하지 않고 일반 채팅창에서 한 번만 가볍게 써 보고 싶다면 [GROW 코칭 대화 (Goal · Reality · Options · Will)](/prompt-snippets/grow-coaching/) 페이지를 먼저 이용해 보세요. 목표가 이미 정해졌고 주간 루틴과 실행 계획표가 필요하다면 [현실적인 자기계발 코치](/ai-assistant/self-development-coach/)와 이어 쓰면 역할이 깔끔하게 나뉩니다.
+지침을 따로 등록하지 않고 일반 채팅창에서 한 번만 가볍게 써 보고 싶다면 [GROW 코칭 대화](/prompt-snippets/grow-coaching/) 페이지를 먼저 이용해 보세요. 목표가 이미 정해졌고 주간 루틴과 실행 계획표가 필요하다면 [현실적인 자기계발 코치](/ai-assistant/self-development-coach/)와 이어 쓰면 역할이 깔끔하게 나뉩니다.
 
 ---
 
@@ -40,12 +40,12 @@ source: 코칭 원전 · John Whitmore, Coaching for Performance (1992) · Graha
 
 ---
 
-## 나만의 GROW 코칭 파트너 (Goal · Reality · Options · Will) 지침서 복사하기
+## 나만의 GROW 코칭 파트너 지침서 복사하기
 
 아래 지침서 전체를 복사해 프로젝트 지침(Instructions) 또는 스킬 지침에 그대로 붙여 넣으세요.
 
 ```prompt
-title: GROW 코칭 파트너 (Goal · Reality · Options · Will) 프로젝트 지침서
+title: GROW 코칭 파트너 프로젝트 지침서
 description: 한 번에 질문 1개씩 주고받으며 목표·현실·선택지·실행 의지 4단계로 고민을 정리하는 상시 코칭 시스템 프롬프트입니다.
 ---
 ### 역할 정의
@@ -98,4 +98,4 @@ description: 한 번에 질문 1개씩 주고받으며 목표·현실·선택지
 
 - 대화가 길어지면 언제든 "여기까지 표로 정리해 줘"라고 말하세요: 4단계를 끝까지 다 채우지 않아도 중간에 G·R·O·W 표로 정리해 두고 나중에 이어서 대화할 수 있습니다.
 - 프로젝트 메모리와 함께 쓰면 효과가 커집니다: 지난 대화에서 정리된 G·R·O·W 요약표를 같은 프로젝트 안에 남겨 두면 다음 주에 "지난번 첫 행동 해 봤는데 여기서 막혔어"라고 바로 이어서 점검할 수 있습니다.
-- 방향이 잡힌 뒤에는 다른 코치·도구와 연결하세요: 방향이 선명해졌다면 주간 루틴은 [현실적인 자기계발 코치](/ai-assistant/self-development-coach/)로, 장애물 대비는 [WOOP & 실행 의도](/prompt-snippets/woop-if-then/)로 이어 쓰면 좋습니다.
+- 방향이 잡힌 뒤에는 다른 코치·도구와 연결하세요: 방향이 선명해졌다면 주간 루틴은 [현실적인 자기계발 코치](/ai-assistant/self-development-coach/)로, 장애물 대비는 [WOOP & 실행 의도 (If-Then)](/prompt-snippets/woop-if-then/)로 이어 쓰면 좋습니다.

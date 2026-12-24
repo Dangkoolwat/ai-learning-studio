@@ -7,7 +7,7 @@
 - **함께 검토 후 반영**: 항목마다 `[구성안·초안 공유 → 사용자 검토 및 수정 → 명시적 승인 → 파일 반영·검증]` 순서로 1개씩 독립 사이클 진행
 - **웹 AI 복붙형 재가공**: 로컬 파일 경로(`source/`, `data/`, `outputs/`), 스크립트, 자동 호출 등 CLI 전용 절차는 제거하고, 일반 사용자가 ChatGPT·Gemini 웹 채팅에 바로 붙여 쓰는 형태로 재설계
 - **문체·가드레일**: `humanize-korean` 스킬을 적용한 자연스러운 한국어 작성을 원칙으로 하며, 쉬운 설명과 친절한 안내 문장 톤을 유지 (불필요한 `**` 볼드·과장·번역투·연결어미 뒤 쉼표 C-11·em dash 제거, 원문에 없는 수치·일정·후기 생성 금지 및 `[확인 필요]` 명시)
-- **전문 용어 병기 및 풀어쓰기**: 전문 용어는 첫 등장 시 쉬운 한국어 표현 뒤에 괄호로 원문 또는 한자어를 필수 병기하며, 직역이 어색하면 쉬운 일상어로 풀어씀. 특히 페이지 제목·메뉴 라벨·소제목·프롬프트 제목·가이드맵 링크 등 **타이틀에 전문·번역 용어가 들어가는 경우 원문 병행 표기를 필수 적용**함 (예: `학습 목표 (Learning Goal)`, `실행 의도(Implementation Intention)`, `친화도법(親和圖法 · Affinity Diagram)`, `유혹 묶기(Temptation Bundling)`)
+- **전문 용어 병기 및 풀어쓰기**: 전문 용어는 첫 등장 시 쉬운 한국어 표현 뒤에 괄호로 원문 또는 한자어를 필수 병기하며, 직역이 어색하면 쉬운 일상어로 풀어씀. **타이틀·카드 헤딩·메뉴 라벨 원칙**: `WOOP·SMART·OKR·GROW`처럼 이미 영문 약어 자체가 제목에 쓰이고 본문에서 풀네임을 설명하는 경우에는 레이아웃을 위해 제목에서는 약어를 간결하게 유지하고, `실행 의도(實行 意圖 · If-Then)`, `학습 목표 (Learning Goal)`, `만다라트(Mandal-Art)`, `유혹 묶기 (Temptation Bundling)`처럼 한국어 번역이 여러 갈래이거나 낯선 용어가 제목·카드 헤딩에 들어갈 때는 짧은 원문·한자어를 필수 병기함
 - **출처·독립 재작성**: 원전 논문·서적·공식 문서를 확인해 독립 재작성하며, 미확인 사실·번역서 제목 추측 금지
 - **검증 및 동기화**: `data/navigation.json` · `data/page-registry.json` · 섹션 허브 `.md` 동기화 → `build.py` · `--check` · `audit_prompts.py --strict` · `unittest` · 독립 상위 검증 `PASS` 후 `[x]` 갱신
 
@@ -24,7 +24,7 @@
 - [x] **1-3.** `개인용 OKR` : 방향(Objective)과 확인 기준(Key Result)을 할 일과 구분해 설계 (`pages/sections/prompt-snippets/personal-okr.md`, 2026-12-24 완료)
 - [x] **1-4.** `학습 목표 (Learning Goal)` : 처음 해 보는 일에서 성과 부담 대신 알아볼 점을 목표로 설정 (`pages/sections/prompt-snippets/learning-goal.md`, 2026-12-24 완료)
 - [x] **1-5.** `습관 설계 3종 (해빗 스태킹 · 유혹 묶기 · 새 출발 효과)` : 시작 시점 고르기·기존 행동 연결·즐거움 붙이기 (`pages/sections/prompt-snippets/habit-design.md`, 2026-12-24 완료)
-- [x] **1-6.** `GROW 코칭 대화 (Goal · Reality · Options · Will)` : 막막할 때 4단계 질문으로 방향과 첫 행동 정리 (`pages/sections/prompt-snippets/grow-coaching.md` + 프로젝트·스킬 지침서 `pages/sections/ai-assistant/grow-coach.md`, 2026-12-24 완료)
+- [x] **1-6.** `GROW 코칭 대화` : 막막할 때 4단계 질문으로 방향과 첫 행동 정리 (`pages/sections/prompt-snippets/grow-coaching.md` + 프로젝트·스킬 지침서 `pages/sections/ai-assistant/grow-coach.md`, 2026-12-24 완료)
 
 ## 2그룹 · 자료 조사 & 팩트 대조 (`research-toolkit` + `evidence-check`, 2개)
 - [ ] **2-1.** `공식 자료 vs 외부 평가 분리 리서치 브리핑` : 출처·기준일·확인 범위·사실/해석을 나눠 정리 (`프롬프트 한 스푼` 또는 `바로 써보기`)
