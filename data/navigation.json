@@ -565,6 +565,22 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-smart-goals",
+          "label": "SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기",
+          "description": "추상적인 계획을 구체성·측정 가능성·달성 가능성·관련성·기한 5가지 기준으로 다듬습니다. (SMART 목표)",
+          "route": "/prompt-snippets/smart-goals/",
+          "group": "🎯 목표 & 실행",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-personal-okr",
+          "label": "개인용 OKR: 방향과 핵심 결과, 할 일을 깔끔하게 나누기",
+          "description": "이루고 싶은 방향(Objective)과 변화의 기준(Key Result), 실제 할 일(Initiative)을 구분해 개인 목표를 설계합니다. (OKR)",
+          "route": "/prompt-snippets/personal-okr/",
+          "group": "🎯 목표 & 실행",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-reflect-myself",
           "label": "AI에게 비친 내 생각과 결정 패턴",
           "description": "대화 내용을 바탕으로 내가 자주 보이는 생각과 결정 패턴을 한 걸음 떨어져 돌아보기",

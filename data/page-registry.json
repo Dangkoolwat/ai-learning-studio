@@ -2145,6 +2145,32 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-smart-goals",
+      "title": "SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기",
+      "description": "추상적인 계획을 구체성·측정 가능성·달성 가능성·관련성·기한 5가지 기준으로 다듬습니다. (SMART 목표)",
+      "route": "/prompt-snippets/smart-goals/",
+      "source": "pages/sections/prompt-snippets/smart-goals.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 150,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-personal-okr",
+      "title": "개인용 OKR: 방향과 핵심 결과, 할 일을 깔끔하게 나누기",
+      "description": "이루고 싶은 방향(Objective)과 변화의 기준(Key Result), 실제 할 일(Initiative)을 구분해 개인 목표를 설계합니다. (OKR)",
+      "route": "/prompt-snippets/personal-okr/",
+      "source": "pages/sections/prompt-snippets/personal-okr.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 151,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

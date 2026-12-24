@@ -1166,3 +1166,47 @@
   - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, 비인용 C-11 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
   - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/woop-if-then/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개 및 실시간 미리보기·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+---
+
+## 후속 작업 · 체크리스트 `1-2` `SMART 목표` 페이지 신설 (`smart-goals.md`)
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 `1-2` 항목(`SMART 목표`)을 `프롬프트 한 스푼` > `🎯 목표 & 실행` 그룹에 신설 (`humanize-korean`, 쉬운·친절한 안내 톤, 전문 용어 괄호 원어 병기 원칙 적용).
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 및 체크리스트 갱신
+- **승인 상태**: 전체 마크다운 초안·배치 계획 공동 검토 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/smart-goals.md` (신규): 상단 유래 스토리 카드(조지 도란 1981 `Management Review` · SMART 5요소 · 결과 지표/후행 지표 vs 실천 지표/선행 지표), 바로 붙여 쓰는 한 줄(정적), SMART 5기준·실전 예제 3종, 대표 프롬프트(SMART 변환 + 결과·실천 지표), 추가 프롬프트 2종(분야별 맞춤형 SMART · 기존 목표 진단), 활용 TIP 구성
+  - `data/navigation.json` (`+8 -0`): `🎯 목표 & 실행` 그룹(`woop-if-then` 뒤)에 `prompt-snippets-smart-goals` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 150`, `/prompt-snippets/smart-goals/` 라우트 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `🎯 목표 & 실행` 항목에 `[SMART 목표](/prompt-snippets/smart-goals/)` 연결 추가
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): `1-2` 항목 `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `0e5851b0-1a6a-4dac-8a61-752e3785e5b5` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 166`, `Assets: 86`, `Routes: 166`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 166 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.083s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/smart-goals/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개 및 실시간 미리보기·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+---
+
+## 후속 작업 · 체크리스트 `1-3` `개인용 OKR` 페이지 신설 (`personal-okr.md`)
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 `1-3` 항목(`개인용 OKR`)을 `프롬프트 한 스푼` > `🎯 목표 & 실행` 그룹에 신설 (`humanize-korean`, 쉬운·친절한 안내 톤, 전문 용어 괄호 원어 병기 원칙 적용).
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 및 체크리스트 갱신
+- **승인 상태**: 전체 마크다운 초안·배치 계획 공동 검토 후 사용자 명시적 승인("진행") 획득하여 반영 완료 (반영 직전 `강하고,` C-11 연결어미 쉼표 제거)
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/personal-okr.md` (신규): 상단 유래 스토리 카드(앤디 그로브 1970년대 인텔·1983 `High Output Management` · 존 도어 1999 구글·2018 `Measure What Matters` · 핵심 결과 vs 실행 과제 구분), 바로 붙여 쓰는 한 줄(정적), OKR 3층 구조·실전 예제 3종, 대표 프롬프트(3층 구조 설계), 추가 프롬프트 2종(상황별 맞춤형 OKR · 할 일 목록을 핵심 결과로 변환), 활용 TIP(SMART와의 차이 포함) 구성
+  - `data/navigation.json` (`+8 -0`): `🎯 목표 & 실행` 그룹(`smart-goals` 뒤)에 `prompt-snippets-personal-okr` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 151`, `/prompt-snippets/personal-okr/` 라우트 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `🎯 목표 & 실행` 항목에 `[개인용 OKR](/prompt-snippets/personal-okr/)` 연결 추가
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): `1-3` 항목 `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `cb80750a-67f9-413c-a84f-d99761f49d86` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 167`, `Assets: 86`, `Routes: 167`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 167 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.857s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/personal-okr/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개 및 실시간 미리보기·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
