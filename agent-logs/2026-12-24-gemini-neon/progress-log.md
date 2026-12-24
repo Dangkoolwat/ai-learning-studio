@@ -1103,3 +1103,25 @@
   - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, 비인용 C-11 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 누락 `0건`
   - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/mandalart/index.html`의 1번 정적 복사(미리보기 없음) · 2~4번 동적 칩/미리보기 · 카드 외부 최하단 독립 `.prompt-item__source` 1건 및 `dist/sitemap.xml` 164개 경로 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 정적 HTML DOM 대조로 대체)
+
+
+---
+
+## 후속 작업 · 파레토 법칙(`pareto-priority.md`) 상단 소개 문단 연결성 보강
+- **요청**: `pages/sections/prompt-snippets/pareto-priority.md` 상단 소개 카드(`## ‘파레토 법칙(80/20)’은 어디서 나온 말인가요?`) 4개 문단의 문장·문단 간 연결고리 약화 지점을 보완한 수정본 반영.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 현상 파악·수정 범위·검증 계획 보고 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/pareto-priority.md` (`+4 -4`, 12~18행):
+    - 1문단 끝에 `‘파레토 법칙’ 또는 ‘80/20 법칙’` 명칭을 명시해 2문단 `이 이름은` 지시 대상을 연결
+    - 2문단 토지 통계와 완두콩 일화 사이에 `이런 편중은 경제 통계에만 그치지 않아` 전환 연결 추가
+    - 3문단 도입을 앞 문장('관찰')에 맞물리도록 다듬고 2·3번째 문장의 중복 서술을 경위 설명으로 정돈
+    - 4문단 도입에 역사에서 실무 적용으로 넘어가는 전환 표현 및 마지막 프롬프트 안내 연결 문구 보강
+    - Frontmatter(`registry_id`, `title`, `description`, `type`, `source`) 및 하단 섹션 무변경 보존
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `b7c056cb-49b3-4b22-b9a6-f0e5285a5043` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 164`, `Assets: 86`, `Routes: 164`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 164 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.145s`, `OK (skipped=3)`)
+  - 정적 HTML 확인: `dist/prompt-snippets/pareto-priority/index.html`에 수정된 4개 `<p>` 단락 반영 및 카드 외부 최하단 독립 `.prompt-item__source` 정상 유지 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (텍스트 문단 교체 작업으로 정적 HTML 렌더링 대조로 확인)
