@@ -2132,6 +2132,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-woop-if-then",
+      "title": "WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획",
+      "description": "바람과 기대 결과에 내적 장애물과 상황별 대응(If-Then)을 묶어 실천력을 높입니다. (WOOP · 실행 의도)",
+      "route": "/prompt-snippets/woop-if-then/",
+      "source": "pages/sections/prompt-snippets/woop-if-then.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 149,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

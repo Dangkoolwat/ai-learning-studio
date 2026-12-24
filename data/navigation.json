@@ -557,6 +557,14 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-woop-if-then",
+          "label": "WOOP & 실행 의도: 작심삼일을 막는 장애물 대응 계획",
+          "description": "바람과 기대 결과에 내적 장애물과 상황별 대응(If-Then)을 묶어 실천력을 높입니다. (WOOP · 실행 의도)",
+          "route": "/prompt-snippets/woop-if-then/",
+          "group": "🎯 목표 & 실행",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-reflect-myself",
           "label": "AI에게 비친 내 생각과 결정 패턴",
           "description": "대화 내용을 바탕으로 내가 자주 보이는 생각과 결정 패턴을 한 걸음 떨어져 돌아보기",
