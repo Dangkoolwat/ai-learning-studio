@@ -808,4 +808,156 @@
   - 2그룹(5): `palette-knife-impasto.md`, `paper-collage.md`, `recipe-infographic.md`, `color-portrait.md`, `crayon-travel-poster.md`
   - 3그룹(4): `cognitive-verifier.md`, `meta-language-creation.md`, `reflection.md`, `visualization-generator.md`
   - 4그룹(5): `film-analysis.md`, `photo-analysis.md`, `hallucination-minimizer.md`, `multi-angle-expansion.md`, `find-missing.md`
-- **다음 대기 사항**: 사용자 지시 시 커밋 및 원격 `git push` 실행.
+- **다음 대기 사항**: 사용자 지시 시 커밋 및 원격 `git push` 실행. -> `Georges de Mestral` 보정 후 `1d2f286` 커밋 및 `e2a14c1..1d2f286` `origin/main` 푸시 완료.
+
+---
+
+## 후속 작업 · 추가 보강 [5-1] 손금 인포그래픽 (`palmistry-infographic.md`)
+- **요청**: 체크리스트 5그룹(11곳) 등록 및 `pages/sections/image-ai/palmistry-infographic.md` 상단 소개 카드 아래에 손바닥 맞대기 일상 도입, 동양 수상(手相)·서양 파미스트리(Palmistry, palm) 어원, 재미 삼아 즐기는 성격과 `/image-ai/recipe-infographic/` 링크를 담은 독립 스토리 카드 신설(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/image-ai/palmistry-infographic.md` (`+12 -0`): 소개 카드 아래·준비 사항 위에 독립 카드(`## ‘손금 보기(Palmistry)’는 어디서 나온 문화인가요?` + `---`) 신설. Frontmatter·소개 카드·준비 사항·프롬프트 본문 무변경.
+  - `agent-logs/story-enrichment-checklist.md`: 5그룹 11개 항목 추가 및 `5-1` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `313e696b-ebf7-4bb3-a093-4f0a244570ea` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/image-ai/palmistry-infographic/index.html`: 신설 `.practice-step-card` 분리 렌더링 및 내부 링크(`/image-ai/recipe-infographic/`) 정상 확인
+
+---
+
+## 후속 작업 · 추가 보강 [5-2] 출력 틀 지정하기 · Template (`template.md`)
+- **요청**: `pages/sections/prompt-patterns/template.md` 상단에 쿠키 틀 비유, 건축·목공 ‘본·거푸집’ 어원, 2023년 밴더빌트대 줄스 화이트 논문 배경을 담은 독립 소개 카드 신설(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/template.md` (`+12 -0`): 최상단 독립 카드(`## ‘출력 틀 지정하기(Template)’는 어디서 나온 말인가요?` + `---`) 신설. Frontmatter·`상황:` 카드·1~6단계 실습·해설·예제·프롬프트 무변경.
+  - `agent-logs/story-enrichment-checklist.md`: `5-2` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `70732176-aacc-4085-ae1e-665bbd0634f1` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/template/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 추가 보강 [5-3] 중간 단계 채우기 · Recipe (`recipe.md`)
+- **요청**: `pages/sections/prompt-patterns/recipe.md` 상단에 시작과 끝만 아는 계획 고민, 라틴어 처방전(‘받으라’) 레시피 어원, 2023년 밴더빌트대 줄스 화이트 논문 배경을 담은 독립 소개 카드 신설(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/recipe.md` (`+12 -0`): 최상단 독립 카드(`## ‘중간 단계 채우기(Recipe)’는 어디서 나온 말인가요?` + `---`) 신설. Frontmatter·`상황:` 카드·1~6단계 실습·해설·예제·프롬프트 무변경.
+  - `agent-logs/story-enrichment-checklist.md`: `5-3` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `c28765b2-9ef3-4804-9b87-97a895a9ec6c` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/recipe/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 추가 보강 [5-4] 질문 다듬기 · Question Refinement (`question-refinement.md`) & `recipe.md` 1글자 보정
+- **요청**: `pages/sections/prompt-patterns/question-refinement.md` 상단에 흐릿한 질문의 한계, ‘정련(Refinement)’ 어원, 2023년 밴더빌트대 줄스 화이트 논문 배경, 채택 전 확인 절차를 담은 독립 소개 카드 신설(`humanize-korean` 윤문 적용) 및 `recipe.md` 12행 `그사이 5주` → `그사이 6주` 보정.
+- **위험도**: 중간 위험 (단일 페이지 소개 카드 신설 + 1글자 보정)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/question-refinement.md` (`+12 -0`): 최상단 독립 카드(`## ‘질문 다듬기(Question Refinement)’는 어디서 나온 말인가요?` + `---`) 신설.
+  - `pages/sections/prompt-patterns/recipe.md` (`+1 -1`, L12): `그사이 5주` → `그사이 6주` 보정.
+  - `agent-logs/story-enrichment-checklist.md`: `5-4` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `446dd23e-63e5-48ec-8ef4-5f9618075ad9` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/question-refinement/index.html` 및 `recipe/index.html`: 렌더링 정상 확인
+
+---
+
+## 후속 작업 · 추가 보강 [5-5] 다른 방법 비교하기 · Alternative Approaches (`alternative-approaches.md`)
+- **요청**: `pages/sections/prompt-patterns/alternative-approaches.md` 상단에 ‘터널 시야’ 경험, 시킨 길만 파는 AI 성향, ‘얼터너티브’ 어원과 2023년 밴더빌트대 줄스 화이트 논문 배경을 담은 독립 소개 카드 신설(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/alternative-approaches.md` (`+12 -0`): 최상단 독립 카드(`## ‘다른 방법 비교하기(Alternative Approaches)’는 어디서 나온 말인가요?` + `---`) 신설. Frontmatter·`상황:` 카드·1~6단계 실습·해설·예제·프롬프트 무변경.
+  - `agent-logs/story-enrichment-checklist.md`: `5-5` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `e5bbaad8-6ccb-43d3-bf89-c29435e01fe4` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/alternative-approaches/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 추가 보강 [5-6] 사실 확인 목록 뽑기 · Fact Check List (`fact-check-list.md`)
+- **요청**: `pages/sections/prompt-patterns/fact-check-list.md` 상단에 조종사 체크리스트·1920년대 미국 잡지(《타임》·《뉴요커》) 팩트체크 유래, 2023년 밴더빌트대 줄스 화이트 논문 배경, 검증 목록 추출 원리를 담은 독립 소개 카드 신설(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/fact-check-list.md` (`+12 -0`): 최상단 독립 카드(`## ‘사실 확인 목록 뽑기(Fact Check List)’는 어디서 나온 말인가요?` + `---`) 신설. Frontmatter·`상황:` 카드·1~6단계 실습·해설·예제·프롬프트 무변경.
+  - `agent-logs/story-enrichment-checklist.md`: `5-6` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `b1ac58ae-b2a8-49f4-94db-05e1cc75467b` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/fact-check-list/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 추가 보강 [5-7] 대화 맥락 지정하기 · Context Manager (`context-manager.md`)
+- **요청**: `pages/sections/prompt-patterns/context-manager.md` 상단에 책상 위 잡동사니 비유, 라틴어 ‘함께 짜다(Context)’·‘Text’ 어원, 2023년 밴더빌트대 줄스 화이트 논문 배경을 담은 독립 소개 카드 신설(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/context-manager.md` (`+12 -0`): 최상단 독립 카드(`## ‘대화 맥락 지정하기(Context Manager)’는 어디서 나온 말인가요?` + `---`) 신설. Frontmatter·`상황:` 카드·1~6단계 실습·해설·예제·프롬프트 무변경.
+  - `agent-logs/story-enrichment-checklist.md`: `5-7` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `899bdc54-63e6-4963-a566-a5a282a97a82` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/context-manager/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+
+---
+
+## 후속 작업 · 추가 보강 [5-8] 게임처럼 연습하기 · Game Play (`game-play.md`)
+- **요청**: `pages/sections/prompt-patterns/game-play.md` 상단에 자전거 연습 비유, 조종사 모의훈련·닉 펠링(2002 게이미피케이션), 2023년 밴더빌트대 줄스 화이트 논문 배경을 담은 독립 소개 카드 신설(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/game-play.md` (`+12 -0`): 최상단 독립 카드(`## ‘게임처럼 연습하기(Game Play)’는 어디서 나온 말인가요?` + `---`) 신설. Frontmatter·`상황:` 카드·1~6단계 실습·해설·예제·프롬프트 무변경.
+  - `agent-logs/story-enrichment-checklist.md`: `5-8` 완료(`[x]`) 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `1a6f1b13-4f6c-4155-b38b-39cc907b4d63` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/game-play/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+
+---
+
+## 후속 작업 · 추가 보강 [5-9 ~ 5-11] 프롬프트 패턴 최종 3종 일괄 반영 (`infinite-generation.md`, `output-automater.md`, `refusal-breaker.md`)
+- **요청**: 5그룹 잔여 3종 상단에 각각 독립 배경 스토리 카드 신설(`humanize-korean` 윤문 적용) 및 5그룹 전체(11곳) 커밋·푸시.
+  - `5-9` (`infinite-generation.md`): Infinite/Generation 어원, 컨베이어·소프트웨어 Generator 비유, 2023년 밴더빌트대 줄스 화이트 논문(Interaction) 배경
+  - `5-10` (`output-automater.md`): 고대 그리스어 Automatos·1940년대 후반 포드 공장 오토메이션 유래, 2023년 밴더빌트대 줄스 화이트 논문 배경 및 안전 조건
+  - `5-11` (`refusal-breaker.md`): 안내 데스크 비유, Refusal Breaker 직역 오해 해소, 2023년 밴더빌트대 줄스 화이트 논문(Prompt Improvement) 배경 (기존 안전 고지 카드 원형 보존)
+- **위험도**: 중간 위험 (3개 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-patterns/infinite-generation.md` (`+12 -0`): 최상단 독립 카드 + `---` 신설.
+  - `pages/sections/prompt-patterns/output-automater.md` (`+12 -0`): 최상단 독립 카드 + `---` 신설 (재검증 과정에서 14행 `영어 ‘자동화...’` → `‘자동화...’` 다듬기 반영).
+  - `pages/sections/prompt-patterns/refusal-breaker.md` (`+12 -0`): 최상단 독립 카드 + `---` 신설 (1차 독립 검증에서 B-1 `(Refusal Breaker)` 중복 지적 → 14행 괄호 영문 제거 후 재빌드·재검증 PASS).
+  - `agent-logs/story-enrichment-checklist.md`: `5-1`~`5-11` 전체 완료(`[x]`) 및 5그룹 11/11 마감 표시.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `cb4c41c5-fe49-40cc-8db7-d78601120cf8` 재검증 PASS + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-patterns/{infinite-generation,output-automater,refusal-breaker}/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
