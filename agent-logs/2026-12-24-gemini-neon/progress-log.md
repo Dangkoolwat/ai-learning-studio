@@ -133,3 +133,128 @@
   - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
   - `dist/prompt-snippets/evaluate-tradeoff/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 1/24] 설명 수준 바꾸기 (`change-level.md`)
+- **요청**: `pages/sections/prompt-snippets/change-level.md` 상단 3줄 불릿 카드를 파인만 아버지의 새 이름 일화(`~말해 주었다고 합니다`), 칼텍 1학년 일화, 레딧 ELI5/ELI15 유래를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 하단 중복 2줄 문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/change-level.md` (`+8 -6`): 최상단 독립 카드(`## ‘파인만 기법’과 ‘ELI5’는 어디서 나온 말인가요?`) 교체 및 `---` 직후 중복 파인만 2줄 문단 제거. Frontmatter·5단계 설명·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `dbedb044-5990-4cee-a09f-312d225cda8f` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/change-level/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 2/24] 파레토 80/20 (`pareto-priority.md`)
+- **요청**: `pages/sections/prompt-snippets/pareto-priority.md` 상단 3줄 불릿 카드를 10가지 할 일을 같은 중요도로 다루는 문제, 빌프레도 파레토(1896 토지 통계·완두콩 꼬투리 일화), 조셉 주란(1940년대 명명·1974년 비화)을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/pareto-priority.md` (`+8 -4`): 최상단 독립 카드(`## ‘파레토 법칙(80/20)’은 어디서 나온 말인가요?`) 교체. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `bd1a752e-a0c1-443e-98f0-e3b1be732abb` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/pareto-priority/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 3/24] 아이젠하워 매트릭스 (`eisenhower-matrix.md`)
+- **요청**: `pages/sections/prompt-snippets/eisenhower-matrix.md` 상단 3줄 불릿 카드를 일상 예시(타임 세일·단톡방·공과금·운동·쇼츠)와 드와이트 아이젠하워(1954 연설)·스티븐 코비(1989 《성공하는 사람들의 7가지 습관》) 배경을 담은 소개 카드로 교체(`humanize-korean` 윤문 적용), 중복 2문단 정리, `📌 상황별 실전 예제`에 일상생활 4사분면 예제 보강.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/eisenhower-matrix.md` (`+17 -11`): 최상단 독립 카드(`## ‘아이젠하워 매트릭스’는 어디서 나온 말인가요?`) 교체, `## 🗺️ 아이젠하워 4사분면 한눈에 보기` 직전 중복 2문단 제거, `### 예제 1. 일상생활 할 일 4사분면 정리` 추가 및 기존 예제 `2~4`로 재번호. Frontmatter·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `1b30382b-d510-4b90-b3e1-b71be6a80db2` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/eisenhower-matrix/index.html`: 최상단 `.practice-step-card` 분리 렌더링, 4개 예제·프롬프트, 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 4/24] 5 Whys (`five-whys.md`)
+- **요청**: `pages/sections/prompt-snippets/five-whys.md` 상단 3줄 불릿 카드를 자전거 타이어 비유, 도요타 사키치·오노 다이이치(1978 《도요타 생산방식》 기계 멈춤·거름망 사례)를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/five-whys.md` (`+8 -8`): 최상단 독립 카드(`## ‘5 Whys(파이브 와이즈)’는 어디서 나온 말인가요?`) 교체 및 `## 🗺️ 5 Whys 진행 원리` 직전 중복 2문단 제거. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `35034c0a-f6c1-43d9-8a98-f3108b3fd8b5` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/five-whys/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 5/24] 사전 부검 (`pre-mortem.md`)
+- **요청**: `pages/sections/prompt-snippets/pre-mortem.md` 상단 3줄 불릿 카드를 여행·행사 낙관 편향 도입, 게리 클라인(2007 HBR) 사전 부검 vs 사후 부검, 1989년 데버라 미첼 외 연구팀(실패 원인 30% 더 잘 탐지)을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 하단 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/pre-mortem.md` (`+8 -8`): 최상단 독립 카드(`## ‘사전 부검(Pre-Mortem)’은 어디서 나온 말인가요?`) 교체 및 `## 언제 사용하나요?` 하위 중복 2문단 제거. Frontmatter·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `796a6f6a-6792-4254-abeb-5a4774f7fc18` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/pre-mortem/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 6/24] 인지 편향 (`detect-biases.md`)
+- **요청**: `pages/sections/prompt-snippets/detect-biases.md` 상단 3줄 불릿 카드를 쇼핑몰 할인·인간관계 예시, 아모스 트버스키 & 대니얼 카너먼(1974 《사이언스》·2002 노벨 경제학상), 뇌의 지름길 습관, AI 편향(사람 글 학습 + 질문 전제에 끌리는 `앵커링·동조 현상`)을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/detect-biases.md` (`+10 -4`): 최상단 독립 카드(`## ‘인지 편향(Cognitive Bias)’은 어디서 나온 말인가요?`) 교체. Frontmatter·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `b790854b-3d81-4e3c-986a-53e078094479` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/detect-biases/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 7/24] 사고 실험 · 무지의 베일 (`thought-experiment.md`)
+- **요청**: `pages/sections/prompt-snippets/thought-experiment.md` 상단 3줄 불릿 카드를 케이크 공평 나누기 비유, 머릿속 시뮬레이션 정의·16세 아인슈타인 일화, 존 롤스(1971 《정의론》) 무지의 베일을 대표 사고 실험으로 풀어낸 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 1줄 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/thought-experiment.md` (`+9 -5`): 최상단 독립 카드(`## ‘사고 실험’과 ‘무지의 베일’은 어디서 나온 말인가요?`) 교체 및 `## 🗺️ 바로 써먹는 사고 실험 3가지 렌즈` 하단 1줄 단순화. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `2a0992ba-c3be-4cea-9f69-ab843f63e61b` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/thought-experiment/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 중간 체크포인트 (그룹 2 · 7/24 완료 · 남은 목록 및 문체 합의)
+- **확정 문체 규칙**:
+  - 어린 학생도 술술 읽히는 구체적 일상 예시로 시작, 기름기·과장·AI 문체 제거 (`humanize-korean` 사전 점검 필수)
+  - 전해지는 역사·인물 일화는 사실 톤(`~했다고 합니다`, `~전해집니다`) 유지
+  - `그가`/`그는`/`그를`/`그의`, `수업` 표현, 불필요한 볼드(`**`) 사용 금지
+  - 첫 등장 시 원어 병기 유지 (`docs/prompt-page-guidelines.md`)
+- **미커밋 완료분 (그룹 2 · 1~7번)**:
+  1. `change-level.md` (파인만 기법 · ELI5)
+  2. `pareto-priority.md` (파레토 80/20)
+  3. `eisenhower-matrix.md` (아이젠하워 매트릭스 + 일상 4사분면 예제 보강)
+  4. `five-whys.md` (5 Whys)
+  5. `pre-mortem.md` (사전 부검)
+  6. `detect-biases.md` (인지 편향 + AI 앵커링·동조 현상)
+  7. `thought-experiment.md` (사고 실험 · 무지의 베일)
+- **남은 작업 목록 (그룹 2 · 8~24번, 총 17개)**:
+  - 인물·역사형 잔여 4개: `08. listen-opposing.md` (악마의 변호인), `09. scqa-framework.md` (SCQA), `10. pasona-persuasion.md` (파소나 법칙), `11. kpt-retrospective.md` (KPT 회고)
+  - 용어·현장형 13개: `12. lollapalooza-check.md`, `13. hanlons-razor.md`, `14. steelman.md`, `15. audit-assumptions.md`, `16. second-order-effect.md`, `17. scamper.md`, `18. elevator-pitch.md`, `19. prep-framework.md`, `20. bab-storytelling.md`, `21. star-framework.md`, `22. sbi-feedback.md`, `23. decision-journal.md`, `24. reduce-hallucination.md`
