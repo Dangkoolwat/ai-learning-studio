@@ -23,7 +23,7 @@
 - [x] **1-2.** `SMART 목표` : 막연한 다짐을 구체성·확인 기준·현실성·기한으로 점검 (`pages/sections/prompt-snippets/smart-goals.md`, 2026-12-24 완료)
 - [x] **1-3.** `개인용 OKR` : 방향(Objective)과 확인 기준(Key Result)을 할 일과 구분해 설계 (`pages/sections/prompt-snippets/personal-okr.md`, 2026-12-24 완료)
 - [x] **1-4.** `학습 목표 (Learning Goal)` : 처음 해 보는 일에서 성과 부담 대신 알아볼 점을 목표로 설정 (`pages/sections/prompt-snippets/learning-goal.md`, 2026-12-24 완료)
-- [ ] **1-5.** `습관 설계 3종 (해빗 스태킹 · 유혹 묶기 · 새 출발 효과)` : 시작 시점 고르기·기존 행동 연결·즐거움 붙이기 (`프롬프트 한 스푼` · `🎯 목표 & 실행`)
+- [x] **1-5.** `습관 설계 3종 (해빗 스태킹 · 유혹 묶기 · 새 출발 효과)` : 시작 시점 고르기·기존 행동 연결·즐거움 붙이기 (`pages/sections/prompt-snippets/habit-design.md`, 2026-12-24 완료)
 - [ ] **1-6.** `GROW 코칭 대화` : 막막할 때 4단계 질문으로 방향과 첫 행동 정리 (`프롬프트 한 스푼` 또는 `나만의 AI 만들기`)
 
 ## 2그룹 · 자료 조사 & 팩트 대조 (`research-toolkit` + `evidence-check`, 2개)

@@ -2184,6 +2184,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-habit-design",
+      "title": "습관 설계 3종: 해빗 스태킹 (Habit Stacking) · 유혹 묶기 (Temptation Bundling) · 새 출발 효과 (Fresh Start Effect)",
+      "description": "새 출발 효과(Fresh Start Effect)·해빗 스태킹(Habit Stacking)·유혹 묶기(Temptation Bundling)로 의지력 부담 없이 습관을 설계합니다. (습관 설계 3종)",
+      "route": "/prompt-snippets/habit-design/",
+      "source": "pages/sections/prompt-snippets/habit-design.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 153,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

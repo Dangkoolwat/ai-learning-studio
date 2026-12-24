@@ -589,6 +589,14 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-habit-design",
+          "label": "습관 설계 3종: 해빗 스태킹 (Habit Stacking) · 유혹 묶기 (Temptation Bundling) · 새 출발 효과 (Fresh Start Effect)",
+          "description": "새 출발 효과(Fresh Start Effect)·해빗 스태킹(Habit Stacking)·유혹 묶기(Temptation Bundling)로 의지력 부담 없이 습관을 설계합니다. (습관 설계 3종)",
+          "route": "/prompt-snippets/habit-design/",
+          "group": "🎯 목표 & 실행",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-reflect-myself",
           "label": "AI에게 비친 내 생각과 결정 패턴",
           "description": "대화 내용을 바탕으로 내가 자주 보이는 생각과 결정 패턴을 한 걸음 떨어져 돌아보기",
