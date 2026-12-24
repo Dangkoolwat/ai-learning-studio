@@ -90,19 +90,19 @@ def render_prompt_builder_page(context: PageRendererContext) -> PageRendererResu
         else ""
     )
 
+    body_html_content = context.rendered_markdown_html
+    has_placeholders = "<!-- RENDERER_CONTROL_BLOCK:" in body_html_content
+
     section_result = render_prompt_builder_component(
         PromptBuilderComponent(
             prompt_fields_html=fields_html,
             prompt_template_html=prompt_template_html,
             ai_badges_html=ai_badges_block,
             ai_actions_html=ai_actions_block,
-            prompt_source_html=source_html,
+            prompt_source_html="" if has_placeholders else source_html,
         ),
         context.component_templates,
     )
-
-    body_html_content = context.rendered_markdown_html
-    has_placeholders = "<!-- RENDERER_CONTROL_BLOCK:" in body_html_content
 
     if has_placeholders:
         first_replaced = False
@@ -123,6 +123,8 @@ def render_prompt_builder_page(context: PageRendererContext) -> PageRendererResu
             body_html_content,
         )
         body_html_content = re.sub(r'<div class="practice-step-card">\s*</div>', '', body_html_content)
+        if source_html:
+            body_html_content = f"{body_html_content.rstrip()}\n{source_html}"
         section_html = ""
     else:
         section_html = section_result.rendered_html

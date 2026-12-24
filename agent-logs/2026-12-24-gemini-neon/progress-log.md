@@ -979,3 +979,28 @@
   - `dist/assets/css/site.css` 일치 및 해시 확인: `sha256[:8]` = `7b0a48ea`, `dist/` 전체 157개 HTML 파일(`dist/prompt-patterns/refusal-breaker/index.html` 포함)에서 `site.css?v=7b0a48ea` 참조 확인
   - 정적 CSS 사이드 이펙트 검토: `.page-description` 단일 정의, 테마/미디어쿼리 충돌 없음 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 `DevToolsActivePort` 비활성화 및 Python 환경 내 Playwright 미설치로 자동 캡처 불가)
+
+
+---
+
+## 후속 작업 · 이미지 메뉴 6종 보충 설명 하단 참고사항 이동 및 `prompt-builder` Source 하단 정렬
+- **요청**: `image-ai` 메뉴 6개 페이지의 중간 보충 설명(유래/배경 스토리 카드)을 최하단 참고사항 카드로 이동해 메뉴 전체 흐름(`미리보기 → 소개 → 꿀팁 → 프롬프트`)을 일관되게 맞추고, `prompt-builder` 유형도 `static-prompt`와 동일하게 `Source` 띠가 맨 하단에 오도록 정렬.
+- **위험도**: 높음 (High) - 6개 마크다운 페이지 본문 이동 외에 공통 렌더러(`core/renderers/prompt_builder.py`)의 `Source` 배치 로직 수정 포함
+- **승인 상태**: 사전 모델 적합성 점검, 수정 범위, 검증 계획 보고 후 사용자 명시적 승인("진행하라") 획득하여 반영 완료
+- **변경 내역**:
+  - `pages/sections/image-ai/palette-knife-impasto.md` (`+12 -12`): 유래 카드를 프롬프트 하단(`---`)으로 이동, 제목 `## 참고 · ...` 적용, 끝 문장 `아래` → `위` 수정
+  - `pages/sections/image-ai/paper-collage.md` (`+12 -12`): 유래 카드를 프롬프트 하단(`---`)으로 이동, 제목 `## 참고 · ...` 적용, 끝 문장 `아래` → `위` 수정
+  - `pages/sections/image-ai/crayon-travel-poster.md` (`+12 -12`): 유래 카드를 프롬프트 하단(`---`)으로 이동, 제목 `## 참고 · ...` 적용, 끝 문장 `아래` → `위` 수정
+  - `pages/sections/image-ai/palmistry-infographic.md` (`+12 -12`): 유래 카드를 프롬프트 하단(`---`)으로 이동, 제목 `## 참고 · ...` 적용, 끝 문장 `아래` → `위` 수정
+  - `pages/sections/image-ai/color-portrait.md` (`+12 -12`): 유래 카드를 조립기 하단(`---`)으로 이동, 제목 `## 참고 · ...` 적용, 끝 문장 `아래` → `위` 수정
+  - `pages/sections/image-ai/recipe-infographic.md` (`+12 -12`): 유래 카드를 조립기 하단(`---`)으로 이동, 제목 `## 참고 · ...` 적용, 끝 문장 `아래` → `위` 수정
+  - `core/renderers/prompt_builder.py` (`+9 -7`): `has_placeholders`가 참일 때 `PromptBuilderComponent` 내부 `prompt_source_html`을 비우고, `body_html_content` 최하단(하단 카드 뒤)에 `source_html`을 배치하도록 정렬 (`has_placeholders=False` 분기 유지)
+  - `tests/test_page_renderers.py` (`+40 -0`): `test_prompt_builder_source_placed_after_trailing_card` 단위 테스트 추가
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `39039ee8-f40c-4fd9-b36a-9918e817a5bd` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 156 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - 정적 HTML DOM 대조: `dist/image-ai/` 6종(`프롬프트/조립기 → 참고 · ... 카드 → Source 띠`, `palmistry-infographic`은 `source` 없음 정상) 및 기존 `prompt-builder` 2종(`dist/ai-assistant/{language-tutor-guide,active-recall-tutor}/index.html`, 회귀 없음) 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 `DevToolsActivePort` 비활성화로 브라우저 서브에이전트 접속 불가)
+- **차기 참고 메모 (비차단)**: `color-portrait`·`recipe-infographic` 등 `prompt-builder` 페이지에서는 기존 렌더러 동작대로 조립기와 하단 참고 카드 사이에 `step-flow-arrow` (`↓`)가 유지됩니다. 브라우저 확인 후 불필요하다고 느껴지면 별도 조정 가능합니다.

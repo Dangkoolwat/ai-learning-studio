@@ -205,6 +205,46 @@ class PageRenderersTests(unittest.TestCase):
             self.assertEqual(result.renderer_name, "prompt-builder")
             self.assertIn("prompt-builder", result.main_html)
 
+    def test_prompt_builder_source_placed_after_trailing_card(self) -> None:
+        """Verify Source box appears at the bottom after trailing note cards on prompt-builder pages."""
+        entry = self.registry.page_by_id("image-ai-color-portrait")
+        self.assertIsNotNone(entry, "image-ai-color-portrait page must exist in registry")
+        if entry:
+            source_path = self.repo_root / entry.source
+            page_src = parse_page_source(source_path)
+            parsed_renderer = parse_renderer_source(page_src.raw_source_text, source_path=source_path)
+            rendered_md_html = render_markdown_fragment(parsed_renderer.markdown_body, source_path=source_path)
+
+            ctx = PageRendererContext(
+                page_id=entry.id,
+                page_type=entry.type,
+                page_route=entry.route,
+                page_section=entry.section or "",
+                page_title=entry.title,
+                page_description=entry.description,
+                page_lang=entry.lang,
+                source_path=source_path,
+                raw_markdown_source=page_src.raw_source_text,
+                parsed_front_matter=page_src.front_matter,
+                markdown_body=parsed_renderer.markdown_body,
+                rendered_markdown_html=rendered_md_html,
+                heading_structure=parsed_renderer.heading_structure,
+                source_heading_count=parsed_renderer.source_heading_count,
+                active_theme_id="studio-default",
+                control_blocks=parsed_renderer.control_blocks,
+                component_templates=self.component_templates,
+            )
+            result = render_page(ctx)
+            self.assertEqual(result.renderer_name, "prompt-builder")
+            self.assertEqual(result.main_html.count('class="prompt-item__source"'), 1)
+
+            builder_end = result.main_html.index("</section>", result.main_html.index('<section class="prompt-builder"'))
+            note_pos = result.main_html.index("참고 · ‘추상 회화’와 ‘색면 회화’는 어디서 나온 말인가요?")
+            source_pos = result.main_html.index('class="prompt-item__source"')
+            self.assertLess(builder_end, note_pos)
+            self.assertLess(note_pos, source_pos)
+            self.assertNotIn("practice-step-card", result.main_html[source_pos:])
+
     def test_render_practice_timeline_page(self) -> None:
         """Verify practice-timeline page renderer execution."""
         sample_timeline_md = """---
