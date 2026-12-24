@@ -1050,3 +1050,19 @@
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
   - 산출물 대조: `dist/assets/favicon.svg`와 `assets/favicon.svg` 바이트 단위 일치(`536 bytes`), `dist/**/*.html` 전체 164개 파일 모두 신규 `.site-brand__icon` 포함 및 구형 홈 아이콘 0건 확인, XML/SVG 파싱 정상
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 정적 HTML·SVG·CSS 규칙 대조로 대체)
+
+
+---
+
+## 후속 작업 · 파비콘(`assets/favicon.svg`) B-2 (얇은 흰 외곽선 + 안쪽 꽉 채움) 조정
+- **요청**: 상단 헤더 브랜드 아이콘(`templates/partials/site-header.html`)은 현행 배지 형태를 유지하고, 브라우저 탭·주소창 파비콘(`assets/favicon.svg`)만 두꺼운 여백을 없앤 B-2(얇은 `#FAF8F4` 외곽선 `2.5` + 딥 슬레이트 블루 `#2E516F` 꽉 채움 + 확대 `>_` 커서)로 교체.
+- **위험도**: 중간 위험 (단일 정적 아이콘 파일 수정, 공통 헤더 템플릿 무변경)
+- **승인 상태**: 비교 시안 확인 및 수정·검증 계획 보고 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역**:
+  - `assets/favicon.svg` (`+3 -5`): B-2 SVG 적용 (`409 bytes`, `sha256: 2b754888...`, `templates/partials/site-header.html` 미수정)
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `a6a63876-c79a-4bce-88e9-b081b5bd32be` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 163`, `Assets: 86`, `Routes: 163`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - `dist/assets/favicon.svg` 바이트·SHA-256 일치 및 XML/뷰박스 클리핑 없음 검증 완료
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 SVG 좌표·XML·바이트 대조로 대체)
