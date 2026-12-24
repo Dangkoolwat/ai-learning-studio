@@ -2171,6 +2171,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-learning-goal",
+      "title": "학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기",
+      "description": "처음 해 보거나 복잡한 일에서 성과 숫자 대신 익히고 알아볼 점을 구체적으로 정해 출발합니다. (학습 목표 / Learning Goal)",
+      "route": "/prompt-snippets/learning-goal/",
+      "source": "pages/sections/prompt-snippets/learning-goal.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 152,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

@@ -581,6 +581,14 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-learning-goal",
+          "label": "학습 목표 (Learning Goal): 처음 해 보는 일의 성과 부담 내려놓기",
+          "description": "처음 해 보거나 복잡한 일에서 성과 숫자 대신 익히고 알아볼 점을 구체적으로 정해 출발합니다. (학습 목표 / Learning Goal)",
+          "route": "/prompt-snippets/learning-goal/",
+          "group": "🎯 목표 & 실행",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-reflect-myself",
           "label": "AI에게 비친 내 생각과 결정 패턴",
           "description": "대화 내용을 바탕으로 내가 자주 보이는 생각과 결정 패턴을 한 걸음 떨어져 돌아보기",
