@@ -2236,6 +2236,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-cross-check-docs",
+      "title": "문서·표 주장과 수치 대조하기",
+      "description": "보고서·회의록·표 자료의 주장과 수치를 일치·차이 발견·확인 필요 3가지로 나누고 기간·단위·근거 위치까지 함께 대조합니다. (자료 교차 대조)",
+      "route": "/prompt-snippets/cross-check-docs/",
+      "source": "pages/sections/prompt-snippets/cross-check-docs.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 157,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

@@ -1364,3 +1364,26 @@
   - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
   - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/research-briefing/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개(텍스트 3 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 체크리스트 `2-2` `문서·표 주장과 수치 대조하기` 페이지 신설 (`cross-check-docs.md`)
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 `2-2` 항목(`문서·표 주장과 수치 대조하기`)을 `프롬프트 한 스푼` > `🔍 검토 & 문제 찾기` 그룹에 신설하여 2그룹(자료 조사 & 팩트 대조, 2개) 완결.
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 및 체크리스트 갱신
+- **승인 상태**: 구성안·초안 공동 검토 후 사용자 명시적 승인("진행") 획득하여 반영 완료 (체크리스트 `[x]`는 독립 검증 `PASS` 확인 후 최종 갱신)
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/cross-check-docs.md` (신규): 상단 유래 스토리 카드(Norman K. Denzin 1970 `The Research Act` · 삼각 검증/자료 삼각 검증 · 기간/단위/결정 상태 구분), 바로 붙여 쓰는 한 줄(정적), 3분류 한눈에 보기·실전 예제 3종, 대표 프롬프트(두 문서·표 3분류 정밀 대조), 추가 프롬프트 2종(문서 종류별 맞춤형 교차 대조표 · 보고서 초안 숫자와 단정 표현을 원본 표로 검수), 활용 TIP 구성
+  - `data/navigation.json` (`+8 -0`): `🔍 검토 & 문제 찾기` 그룹(`research-briefing` 뒤, 총 12종)에 `prompt-snippets-cross-check-docs` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 157`, `/prompt-snippets/cross-check-docs/` 라우트 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `🔍 검토 & 문제 찾기` 항목에 `[문서·표 주장과 수치 대조하기](/prompt-snippets/cross-check-docs/)` 연결 추가
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): 독립 검증 `PASS` 확인 후 `2-2` 항목 `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `909aef64-f172-4029-84b1-c2f135219de5` 원샷 `PASS` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 173`, `Assets: 86`, `Routes: 173`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 173 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.721s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/cross-check-docs/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 8개(텍스트 5 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
