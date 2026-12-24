@@ -426,10 +426,90 @@
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
   - `dist/prompt-snippets/elevator-pitch/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
 
-## 남은 작업 목록 (그룹 2 · 19~24번, 총 6개)
-- `19. prep-framework.md` (PREP)
-- `20. bab-storytelling.md` (BAB)
-- `21. star-framework.md` (STAR)
-- `22. sbi-feedback.md` (SBI 피드백)
-- `23. decision-journal.md` (의사결정 일지 · 사후 확신 편향)
-- `24. reduce-hallucination.md` (할루시네이션)
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 19/24] PREP 법칙 (`prep-framework.md`)
+- **요청**: `pages/sections/prompt-snippets/prep-framework.md` 상단 3줄 불릿 카드를 앞뒤 사정이 길어지는 일상 장면, 1924년 시작된 토스트마스터즈(Toastmasters International) 즉흥 말하기 훈련·1984년 회보 소개 배경, 두괄식 4단계 풀이를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 `## 🗺️ PREP 4단계 한눈에 보기` 직전 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/prep-framework.md` (`+11 -11`): 최상단 독립 카드(`## ‘PREP(프렙) 법칙’은 어디서 나온 말인가요?`) 교체 및 `## 🗺️ PREP 4단계 한눈에 보기` 직전 중복 2문단 제거. Frontmatter·4단계 요약·예제·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `d23b0635-e9c0-4a1d-98c4-bfe176d60be3` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/prep-framework/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 20/24] BAB 법칙 (`bab-storytelling.md`)
+- **요청**: `pages/sections/prompt-snippets/bab-storytelling.md` 상단 3줄 불릿 카드를 성과 자랑/과정 나열 고민(`눈에 잘 들어오지 않습니다` 사용자 피드백 반영), 카피라이팅·케반 리(Kevan Lee) 유래, ‘비포 앤 애프터’ 비유와 3단 구성을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 `## 🗺️ BAB 3단계 한눈에 보기` 직전 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/bab-storytelling.md` (`+11 -11`): 최상단 독립 카드(`## ‘BAB 법칙’은 어디서 나온 말인가요?`) 교체 및 `## 🗺️ BAB 3단계 한눈에 보기` 직전 중복 2문단 제거. Frontmatter·3단계 요약·예제·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `a67b1204-4b0f-4d2c-86b7-643964ff218b` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/bab-storytelling/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 21/24] STAR 기법 (`star-framework.md`)
+- **요청**: `pages/sections/prompt-snippets/star-framework.md` 상단 3줄 불릿 카드를 막연한 표현(“열심히 했습니다”) 한계, 1970년대 미국 행동면접·미국 노동부 면접 안내서 유래, 4단계 핵심(‘내가 한 행동’)을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 `## 🗺️ STAR 4단계 한눈에 보기` 직전 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/star-framework.md` (`+9 -9`): 최상단 독립 카드(`## ‘STAR(스타) 기법’은 어디서 나온 말인가요?`) 교체 및 `## 🗺️ STAR 4단계 한눈에 보기` 직전 중복 2문단 제거. Frontmatter·한 줄 프롬프트·4단계 요약·예제·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `d1aef625-a14b-47ee-98a4-e4d2f67897d8` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/star-framework/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 22/24] SBI 피드백 공식 (`sbi-feedback.md`)
+- **요청**: `pages/sections/prompt-snippets/sbi-feedback.md` 상단 3줄 불릿 카드를 공격적 표현으로 마음이 닫히는 일상 장면, 1970년 설립 미국 CCL(Center for Creative Leadership) 개발 배경, 상황·행동·영향 3단계(수정 요청 및 칭찬)를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 `## 🗺️ SBI 3단계 한눈에 보기` 직전 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/sbi-feedback.md` (`+9 -9`): 최상단 독립 카드(`## ‘SBI 피드백 공식’은 어디서 나온 말인가요?`) 교체 및 `## 🗺️ SBI 3단계 한눈에 보기` 직전 중복 2문단 제거. Frontmatter·한 줄 프롬프트·3단계 요약·예제·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `2a02c625-89b5-4f6e-8c27-9231f3b8e515` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/sbi-feedback/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 23/24] 의사결정 일지 (`decision-journal.md`)
+- **요청**: `pages/sections/prompt-snippets/decision-journal.md` 상단 3줄 불릿 카드를 경기·시험 뒤 기억이 바뀌는 일상 장면, 바루크 피쇼프(1975)·대니얼 카너먼(2011) 사후 확신 편향, 애니 듀크(2018 《Thinking in Bets》) 빨간불 비유, 피터 드러커·셰인 패리시 의사결정 일지 유래를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 `## 🗺️ 의사결정 일지에 꼭 남길 6가지` 아래 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/decision-journal.md` (`+9 -9`): 최상단 독립 카드(`## ‘사후 확신 편향’과 ‘의사결정 일지’는 어디서 나온 말인가요?`) 교체 및 `## 🗺️ 의사결정 일지에 꼭 남길 6가지` 바로 아래 중복 2문단 제거. Frontmatter·한 줄 프롬프트·6가지 목록·워크시트·예제·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `64dc06b9-4344-4d61-b779-8c5dcb7619c1` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/decision-journal/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 24/24] 할루시네이션 줄이기 (`reduce-hallucination.md`)
+- **요청**: `pages/sections/prompt-snippets/reduce-hallucination.md` 상단 3줄 불릿 카드를 AI가 없는 내용을 자신 있게 대답하는 일상 경험, ‘환각’ 어원·2010년대 후반 연구 유래, 2023년 케임브리지 사전 ‘올해의 단어’(`hallucinate`) 선정 및 미국 뉴욕 변호사 가짜 판례 제재 사건, 다음 단어 예측 원리를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 `## 언제 사용하나요?` 첫 줄 중복 정의 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/reduce-hallucination.md` (`+9 -7`): 최상단 독립 카드(`## ‘할루시네이션(Hallucination)’은 어디서 나온 말인가요?`) 교체 및 `## 언제 사용하나요?` 첫 줄 중복 정의 제거. Frontmatter·주의 구간·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `8d153a30-8cfb-4ee3-8e13-52af065e1894` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/reduce-hallucination/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 최종 체크포인트 · 1번 그룹(7종) + 2번 그룹(24종) 총 31종 완주
+- **완료 현황**:
+  - 1번 그룹 (7/7 완료, `edd85ba` 커밋 완료)
+  - 2번 그룹 1~7번 (7/24 완료, `fb5f69d` 커밋 완료)
+  - 2번 그룹 8~11번 (4/24 완료, `f1fbf2b` 커밋 완료)
+  - 2번 그룹 12~14번 (3/24 완료, `0d11156` 커밋 완료)
+  - 2번 그룹 15~18번 (4/24 완료, `8e593db` 커밋 완료)
+  - 2번 그룹 19~24번 (6/24 완료, 미커밋): `prep-framework.md`, `bab-storytelling.md`, `star-framework.md`, `sbi-feedback.md`, `decision-journal.md`, `reduce-hallucination.md`
+- **다음 대기 사항**: 사용자 지시 시 19~24번 로컬 커밋 및(명시적 요청 시) 원격 `git push` 실행.
