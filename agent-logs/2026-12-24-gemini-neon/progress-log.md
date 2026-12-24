@@ -258,3 +258,68 @@
 - **남은 작업 목록 (그룹 2 · 8~24번, 총 17개)**:
   - 인물·역사형 잔여 4개: `08. listen-opposing.md` (악마의 변호인), `09. scqa-framework.md` (SCQA), `10. pasona-persuasion.md` (파소나 법칙), `11. kpt-retrospective.md` (KPT 회고)
   - 용어·현장형 13개: `12. lollapalooza-check.md`, `13. hanlons-razor.md`, `14. steelman.md`, `15. audit-assumptions.md`, `16. second-order-effect.md`, `17. scamper.md`, `18. elevator-pitch.md`, `19. prep-framework.md`, `20. bab-storytelling.md`, `21. star-framework.md`, `22. sbi-feedback.md`, `23. decision-journal.md`, `24. reduce-hallucination.md`
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 8/24] 악마의 변호인 (`listen-opposing.md`)
+- **요청**: `pages/sections/prompt-snippets/listen-opposing.md` 상단 3줄 불릿 카드를 회의·AI 맞장구 도입, 1587년 가톨릭 교회 공식 직책(‘악마의 변호인’), 1986년 데이비드 슈바이거 등 경영학 연구를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/listen-opposing.md` (`+8 -4`): 최상단 독립 카드(`## ‘악마의 변호인(Devil’s Advocate)’은 어디서 나온 말인가요?`) 교체. Frontmatter·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `a1b7b0bc-5c83-4164-baa6-d9bf4fd17fa5` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/listen-opposing/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 9/24] SCQA 프레임워크 (`scqa-framework.md`)
+- **요청**: `pages/sections/prompt-snippets/scqa-framework.md` 상단 3줄 불릿 카드를 기획·발표 도입부 고민, 바바라 민토(1963 맥킨지 첫 여성 컨설턴트·1966 런던 사무소·1970년대 《논리의 기술》), SCQ/SCQA 4단계 설명을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/scqa-framework.md` (`+7 -7`): 최상단 독립 카드(`## ‘SCQA 프레임워크’는 어디서 나온 말인가요?`) 교체 및 `## 🗺️ SCQA 4단계 한눈에 보기` 직전 중복 2문단 제거. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `d5f7327c-dc15-43b8-bebb-323327a31a55` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/scqa-framework/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 10/24] 파소나 법칙 (`pasona-persuasion.md`)
+- **요청**: `pages/sections/prompt-snippets/pasona-persuasion.md` 상단 3줄 불릿 카드를 행사 안내문·모집글 공감 도입(`신청이 안 될 때가 흔합니다`), 간다 마사노리(1990년대 후반 5단계 → 2016 《돈이 되는 말의 법칙》 6단계 신 PASONA) 배경을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/pasona-persuasion.md` (`+7 -7`): 최상단 독립 카드(`## ‘파소나(PASONA) 법칙’은 어디서 나온 말인가요?`) 교체 및 `## 🔄 구 PASONA에서 신 PASONA로 바뀐 이유` 직전 중복 2문단 제거. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `2e2887a8-25ea-4ec7-8345-865cffe9e0fb` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/pasona-persuasion/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 11/24] KPT 회고 (`kpt-retrospective.md`)
+- **요청**: `pages/sections/prompt-snippets/kpt-retrospective.md` 상단 3줄 불릿 카드를 막연한 반성문 vs 회고 도입, 알리스테어 콕번(2001) & 아마노 마사루(2006) KPT 유래, Keep/Problem/Try·‘만약–그러면’ 대안을 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/kpt-retrospective.md` (`+8 -8`): 최상단 독립 카드(`## ‘KPT 회고’는 어디서 나온 말인가요?`) 교체 및 `## 🗺️ KPT 3단계 한눈에 보기` 직전 중복 2문단 제거. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `104fee96-927c-469e-b82b-3ac069060cc8` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/kpt-retrospective/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 중간 체크포인트 (그룹 2 · 11/24 완료 · 인물·역사형 11종 완료)
+- **미커밋 완료분 (그룹 2 · 8~11번)**: `listen-opposing.md`, `scqa-framework.md`, `pasona-persuasion.md`, `kpt-retrospective.md`
+- **남은 작업 목록 (그룹 2 · 용어·현장형 13개, 12~24번)**:
+  - `12. lollapalooza-check.md` (롤라팔루자), `13. hanlons-razor.md` (한론의 면도날), `14. steelman.md` (강철인간 논증), `15. audit-assumptions.md` (제1원리 사고법), `16. second-order-effect.md` (2차적 사고), `17. scamper.md` (SCAMPER), `18. elevator-pitch.md` (엘리베이터 피치), `19. prep-framework.md` (PREP), `20. bab-storytelling.md` (BAB), `21. star-framework.md` (STAR), `22. sbi-feedback.md` (SBI 피드백), `23. decision-journal.md` (의사결정 일지 · 사후 확신 편향), `24. reduce-hallucination.md` (할루시네이션)
