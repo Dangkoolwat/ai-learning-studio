@@ -1004,3 +1004,49 @@
   - 정적 HTML DOM 대조: `dist/image-ai/` 6종(`프롬프트/조립기 → 참고 · ... 카드 → Source 띠`, `palmistry-infographic`은 `source` 없음 정상) 및 기존 `prompt-builder` 2종(`dist/ai-assistant/{language-tutor-guide,active-recall-tutor}/index.html`, 회귀 없음) 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 `DevToolsActivePort` 비활성화로 브라우저 서브에이전트 접속 불가)
 - **차기 참고 메모 (비차단)**: `color-portrait`·`recipe-infographic` 등 `prompt-builder` 페이지에서는 기존 렌더러 동작대로 조립기와 하단 참고 카드 사이에 `step-flow-arrow` (`↓`)가 유지됩니다. 브라우저 확인 후 불필요하다고 느껴지면 별도 조정 가능합니다.
+
+
+---
+
+## 후속 작업 · 프롬프트 패턴 연습 `🧩 확장 · 실전 응용` 7종 신설 (`humanize-korean` 적용)
+- **요청**: `프롬프트 패턴 연습`의 `🚀 심화` 그룹 아래에 밴더빌트대학교 줄스 화이트(Jules White) 연구진의 Coursera 확장 패턴 5종과 2차 후속 논문(`arXiv:2303.07839`) 일반 업무 응용 패턴 2종을 `🧩 확장 · 실전 응용` 그룹(총 7종)으로 보강하고, `humanize-korean` 스킬을 적용해 자연스러운 한국어 문체로 작성.
+- **위험도**: 높음 (High) - 신규 정적 라우트 7개 추가, `data/navigation.json` · `data/page-registry.json` 데이터 등록, 허브 페이지 갱신
+- **승인 상태**: 사전 모델 적합성 점검, 7종 구성안, 수정·검증 계획 보고 후 사용자 명시적 승인("진행하고 에이아이가 글쓴티 없도록 스킬 적용할 것") 획득하여 반영 완료
+- **변경 내역**:
+  - 신규 패턴 7종 (`pages/sections/prompt-patterns/*.md`, 6단계 전후 비교 실습 + 상단 스토리 소개 카드 + `humanize-korean` Fast 모드 적용):
+    - `audience-persona.md` (`청중 지정하기 · Audience Persona`, Coursera 2023)
+    - `outline-expansion.md` (`개요부터 펼쳐 쓰기 · Outline Expansion`, Coursera 2023)
+    - `menu-actions.md` (`메뉴 명령으로 제어하기 · Menu Actions`, Coursera 2023)
+    - `tail-generation.md` (`답변 끝 문장 고정하기 · Tail Generation`, Coursera 2023)
+    - `semantic-filter.md` (`의미 기준으로 걸러 내기 · Semantic Filter`, Coursera 2023)
+    - `specification-disambiguation.md` (`모호한 조건 짚어내기 · Specification Disambiguation`, `arXiv:2303.07839` v1, 2023-03-11)
+    - `change-request-simulation.md` (`변경 영향 미리 보기 · Change Request Simulation`, `arXiv:2303.07839` v1, 2023-03-11)
+  - `pages/sections/prompt-patterns.md` (`+19 -9`): 허브 설명(`23개 프롬프트 패턴`), 1차 논문 16종 + Coursera·2차 후속 논문 확장 7종 출처 안내, `🧩 확장 · 실전 응용 (7개)` 패턴 지도 추가
+  - `data/navigation.json` (`+53 -1`): `prompt-patterns` 섹션 설명 동기화 및 `🧩 확장 · 실전 응용` 그룹 7개 항목 등록
+  - `data/page-registry.json` (`+92 -1`): `prompt-patterns` 설명 동기화 및 신규 7개 라우트(`order: 141~147`) 등록
+  - 중간 수정 이력: 1차 빌드 후 정적 HTML DOM 점검에서 `menu-actions.md`(`'[요약]'` 대괄호), `tail-generation.md`(2단계 예시 대괄호), `semantic-filter.md`(`'[비공개]'`)의 대괄호가 인라인 입력 칩(`.itc`)으로 오파싱되는 결함을 사전 포착해 따옴표·소괄호 표기로 보완 후 재빌드 완료
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `516cad07-bbf4-40cd-a997-d47d04766fb1` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 163`, `Assets: 86`, `Routes: 163`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 163 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - `humanize-korean` Fast 모드 기준 점검: 신규 7종 기준 S1 AI 티 패턴 0건, 비인용 C-11 연결어미 쉼표 0건, 중복 영어 괄호 병기(B-1) 0건, 불필요한 `**` 볼드 0건, em dash(`U+2014`) 0건
+  - 정적 HTML 및 사이트맵 검증: 신규 7개 페이지 모두 1·2단계 정적 복사(`.itc=0`, 미리보기 없음) / 5단계 동적 콤보박스·미리보기 / 최하단 카드 외부 독립 `.prompt-item__source` 1건 확인, 내부 링크 56건 깨짐 0건, `dist/sitemap.xml` 163개 경로 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 `DevToolsActivePort` 비활성화로 정적 HTML DOM 대조로 대체)
+
+
+---
+
+## 후속 작업 · 사이트 파비콘 및 상단 헤더 브랜드 아이콘 B안(프롬프트 작업실) 교체
+- **요청**: 브라우저 탭 파비콘(`assets/favicon.svg`) 및 좌측 상단 헤더 브랜드 아이콘(`templates/partials/site-header.html`)을 B안(웜 페이퍼 `#F3F1ED` 프레임 + 딥 슬레이트 블루 `#2E516F` 화면 + `#FAF8F4`/`#E6AD4F` 프롬프트 커서 `>_`)으로 통일 교체.
+- **위험도**: 높음 (High) - 공통 헤더 템플릿(`templates/partials/site-header.html`) 수정으로 전체 164개 정적 HTML에 영향
+- **승인 상태**: 4종 시각 시안 비교 및 수정·검증 계획 보고 후 사용자 명시적 승인("승인") 획득하여 추천안(2번: 파비콘 + 헤더 브랜드 아이콘 함께 통일) 반영 완료
+- **변경 내역**:
+  - `assets/favicon.svg` (`+4 -5`): 64×64 viewBox B안 SVG로 교체 (`role="img"`, `aria-hidden="true"`)
+  - `templates/partials/site-header.html` (`+6 -3`): `.site-brand__icon`을 기존 집(Home) 선 아이콘에서 22×22 B안 SVG로 교체 (`assets/css/site.css` 무변경)
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `288605e1-0ba2-4e17-bc9e-2ef9a4e24a30` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 163`, `Assets: 86`, `Routes: 163`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - 산출물 대조: `dist/assets/favicon.svg`와 `assets/favicon.svg` 바이트 단위 일치(`536 bytes`), `dist/**/*.html` 전체 164개 파일 모두 신규 `.site-brand__icon` 포함 및 구형 홈 아이콘 0건 확인, XML/SVG 파싱 정상
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 정적 HTML·SVG·CSS 규칙 대조로 대체)

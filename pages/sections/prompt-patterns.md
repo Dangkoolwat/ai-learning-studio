@@ -1,15 +1,15 @@
 ---
 registry_id: prompt-patterns
 title: 프롬프트 패턴 연습
-description: 16개 프롬프트 패턴을 전후 비교 실습과 안전 사례로 익혀 보세요.
-source: 논문 원전 · Jules White 외 8명, "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT" (밴더빌트대학교, 2023-02-21 제출, arXiv:2302.11382 v1). 해설과 실습 예시는 AI Learning Studio 작성.
+description: 23개 프롬프트 패턴을 전후 비교 실습과 안전 사례로 익혀 보세요.
+source: 논문·강의 원전 · Jules White 외 8명, "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT" (2023-02-21, arXiv:2302.11382 v1) · Jules White, "Prompt Engineering for ChatGPT" (밴더빌트대학교 · Coursera, 2023) · Jules White 외 4명, "ChatGPT Prompt Patterns for Improving Code Quality, Refactoring, Requirements Elicitation, and Software Design" (2023-03-11, arXiv:2303.07839 v1). 해설과 실습 예시는 AI Learning Studio 작성.
 ---
 
 # 프롬프트 패턴 연습
 
 같은 요청이라도 어떤 패턴을 한 줄 더하느냐에 따라 AI의 답변 수준이 크게 달라집니다.
 
-이곳에서는 White 외(2023) 논문에 정리된 16가지 프롬프트 패턴 중 15개 패턴은 같은 요청으로 전후를 비교해 보고, '거절된 질문 다시 묻기'는 안전과 정당한 활용 사례로 살펴봅니다.
+이곳에서는 White 외(2023) 1차 논문에 정리된 16가지 핵심 패턴에 밴더빌트대학교 Coursera 강의와 2차 후속 논문의 실전 확장 패턴 7가지를 더해 총 23개 패턴을 다룹니다. 22개 패턴은 같은 요청으로 전후를 비교해 보고, '거절된 질문 다시 묻기'는 안전과 정당한 활용 사례로 살펴봅니다.
 
 ## 기존 메뉴와 무엇이 다른가요?
 
@@ -47,14 +47,14 @@ source: 논문 원전 · Jules White 외 8명, "A Prompt Pattern Catalog to Enha
 
 참고 안내:
 
-- 기준 버전: 2023-02-21 공개본(arXiv:2302.11382 v1) 기준이며 원문은 ChatGPT를 중심으로 패턴을 설명합니다.
-- 분류 개수 주석: 논문 본문에는 "five categories"라고 적혀 있으나 논문 분류표에는 위 6개 분류가 수록되어 있습니다. 이 섹션은 논문 분류표의 6개 분류를 따릅니다.
+- 1차 카탈로그 (16개): 2023-02-21 공개본(arXiv:2302.11382 v1) 기준이며 원문은 ChatGPT를 중심으로 패턴을 설명합니다. 논문 본문에는 "five categories"라고 적혀 있으나 논문 분류표에는 위 6개 분류가 수록되어 있어 이 섹션은 분류표의 6개 분류를 따릅니다.
+- 실전 확장 패턴 (7개): 줄스 화이트 교수의 밴더빌트대학교 Coursera 강의(*Prompt Engineering for ChatGPT*, 2023)에서 보강된 5개 패턴과, 2차 후속 논문 "ChatGPT Prompt Patterns for Improving Code Quality, Refactoring, Requirements Elicitation, and Software Design" (2023-03-11, arXiv:2303.07839 v1) 중 일반 기획·업무에 바로 쓰는 2개 패턴을 출처를 구분해 함께 수록했습니다.
 
 ---
 
 ## 패턴 페이지 구성 안내
 
-16개 패턴 중 15개는 체험을 먼저 하고 설명을 나중에 읽는 6단계 비교 실습으로 구성되며, 안전상 우회 체험을 제외한 1개 패턴([거절된 질문 다시 묻기 · Refusal Breaker](/prompt-patterns/refusal-breaker/))은 개념과 주의점을 다루는 읽기 자료로 제공합니다.
+23개 패턴 중 22개는 체험을 먼저 하고 설명을 나중에 읽는 6단계 비교 실습으로 구성되며, 안전상 우회 체험을 제외한 1개 패턴([거절된 질문 다시 묻기 · Refusal Breaker](/prompt-patterns/refusal-breaker/))은 개념과 주의점을 다루는 읽기 자료로 제공합니다.
 
 1. 패턴 없이 먼저 해보기: 짧은 요청으로 일반적인 답을 겪어 봅니다.
 2. 패턴을 넣어 다시 해보기: 같은 요청에 패턴 문장만 더해 차이를 확인합니다.
@@ -65,9 +65,9 @@ source: 논문 원전 · Jules White 외 8명, "A Prompt Pattern Catalog to Enha
 
 ---
 
-## 16가지 프롬프트 패턴 지도
+## 23가지 프롬프트 패턴 지도
 
-입문 7개, 활용 5개, 심화 4개로 총 16개 패턴을 정리했습니다.
+1차 논문 16개(입문 7 · 활용 5 · 심화 4)와 실전 확장 7개로 총 23개 패턴을 정리했습니다.
 
 ### 🌱 입문 (7개) · 바로 써먹기 좋은 기본 패턴
 
@@ -93,6 +93,16 @@ source: 논문 원전 · Jules White 외 8명, "A Prompt Pattern Catalog to Enha
 - [도표·그림 입력 생성하기 · Visualization Generator](/prompt-patterns/visualization-generator/) (Output Customization): 그림·도표를 만들 입력을 생성하게 하기
 - [같은 형식 계속 생성하기 · Infinite Generation](/prompt-patterns/infinite-generation/) (Interaction): 같은 형식의 결과를 계속 생성하게 하기
 - [거절된 질문 다시 묻기 · Refusal Breaker](/prompt-patterns/refusal-breaker/) (Prompt Improvement · 읽기 자료): 거절된 질문을 다른 표현으로 다시 묻게 하기
+
+### 🧩 확장 · 실전 응용 (7개) · 밴더빌트 강의 · 후속 연구 실전 패턴
+
+- [청중 지정하기 · Audience Persona](/prompt-patterns/audience-persona/) (Coursera · 출력 맞춤): 글을 읽을 독자와 눈높이를 지정해 설명 맞추기
+- [개요부터 펼쳐 쓰기 · Outline Expansion](/prompt-patterns/outline-expansion/) (Coursera · 장문 작성): 전체 목차부터 잡은 뒤 선택한 항목만 깊게 펼치기
+- [메뉴 명령으로 제어하기 · Menu Actions](/prompt-patterns/menu-actions/) (Coursera · 반복 작업): 짧은 메뉴 명령어를 등록해 한 단어로 작업 전환하기
+- [답변 끝 문장 고정하기 · Tail Generation](/prompt-patterns/tail-generation/) (Coursera · 대화 유지): 매 답변 끝에 다음 선택지나 확인 질문을 고정해 붙이기
+- [의미 기준으로 걸러 내기 · Semantic Filter](/prompt-patterns/semantic-filter/) (Coursera · 문서 정제): 단어가 아닌 의미 기준으로 민감 정보·군더더기 걸러 내기
+- [모호한 조건 짚어내기 · Specification Disambiguation](/prompt-patterns/specification-disambiguation/) (2차 논문 · 요구사항 점검): 요청서·기획서의 모호한 표현과 빠진 조건 미리 찾기
+- [변경 영향 미리 보기 · Change Request Simulation](/prompt-patterns/change-request-simulation/) (2차 논문 · 변경 점검): 조건 하나를 바꿀 때 연쇄적으로 부딪히는 항목 미리 보기
 
 ---
 

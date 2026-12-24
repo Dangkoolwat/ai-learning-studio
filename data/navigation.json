@@ -38,7 +38,7 @@
     {
       "id": "prompt-patterns",
       "label": "프롬프트 패턴 연습",
-      "description": "16개 프롬프트 패턴을 전후 비교 실습과 안전 사례로 익혀 보세요.",
+      "description": "23개 프롬프트 패턴을 전후 비교 실습과 안전 사례로 익혀 보세요.",
       "order": 2,
       "items": [
         {
@@ -158,6 +158,58 @@
           "description": "AI가 답변을 거절했을 때 이유를 설명하고 안전하고 답할 수 있는 다른 표현으로 질문을 바꾸도록 돕는 패턴의 개념과 주의점을 정리합니다.",
           "route": "/prompt-patterns/refusal-breaker/",
           "group": "🚀 심화"
+        },
+        {
+          "id": "prompt-patterns-audience-persona",
+          "label": "청중 지정하기 · Audience Persona",
+          "description": "AI의 역할 대신 글을 읽을 대상과 눈높이를 구체적으로 지정해 설명의 난이도와 어조를 맞추는 패턴을 전후 비교로 체험합니다.",
+          "route": "/prompt-patterns/audience-persona/",
+          "group": "🧩 확장 · 실전 응용",
+          "featured": true
+        },
+        {
+          "id": "prompt-patterns-outline-expansion",
+          "label": "개요부터 펼쳐 쓰기 · Outline Expansion",
+          "description": "긴 글이나 기획서를 한 번에 쓰게 하지 않고 전체 목차부터 잡은 뒤 선택한 항목만 깊이 있게 펼치는 패턴을 전후 비교로 체험합니다.",
+          "route": "/prompt-patterns/outline-expansion/",
+          "group": "🧩 확장 · 실전 응용",
+          "featured": true
+        },
+        {
+          "id": "prompt-patterns-menu-actions",
+          "label": "메뉴 명령으로 제어하기 · Menu Actions",
+          "description": "대화 첫머리에 짧은 작업 메뉴를 정해 두고 한 단어 명령만 입력해 반복 업무를 빠르게 전환하는 패턴을 전후 비교로 체험합니다.",
+          "route": "/prompt-patterns/menu-actions/",
+          "group": "🧩 확장 · 실전 응용"
+        },
+        {
+          "id": "prompt-patterns-tail-generation",
+          "label": "답변 끝 문장 고정하기 · Tail Generation",
+          "description": "매 답변의 맨 마지막에 다음 선택지나 확인 질문을 자동으로 붙이게 해 대화 흐름을 이어 가는 패턴을 전후 비교로 체험합니다.",
+          "route": "/prompt-patterns/tail-generation/",
+          "group": "🧩 확장 · 실전 응용"
+        },
+        {
+          "id": "prompt-patterns-semantic-filter",
+          "label": "의미 기준으로 걸러 내기 · Semantic Filter",
+          "description": "특정 단어가 아니라 문맥과 의미 기준으로 민감 정보나 중복 내용을 가려 내고 필요한 내용만 남기는 패턴을 전후 비교로 체험합니다.",
+          "route": "/prompt-patterns/semantic-filter/",
+          "group": "🧩 확장 · 실전 응용"
+        },
+        {
+          "id": "prompt-patterns-specification-disambiguation",
+          "label": "모호한 조건 짚어내기 · Specification Disambiguation",
+          "description": "기획서나 업무 요청서에서 사람마다 다르게 읽힐 모호한 표현과 빠진 조건을 미리 찾아내는 패턴을 전후 비교로 체험합니다.",
+          "route": "/prompt-patterns/specification-disambiguation/",
+          "group": "🧩 확장 · 실전 응용",
+          "featured": true
+        },
+        {
+          "id": "prompt-patterns-change-request-simulation",
+          "label": "변경 영향 미리 보기 · Change Request Simulation",
+          "description": "기존 계획이나 규칙에서 조건 하나를 바꿀 때 연쇄적으로 수정이 필요한 항목과 충돌 지점을 미리 점검하는 패턴을 전후 비교로 체험합니다.",
+          "route": "/prompt-patterns/change-request-simulation/",
+          "group": "🧩 확장 · 실전 응용"
         }
       ]
     },
