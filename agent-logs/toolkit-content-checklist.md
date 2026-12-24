@@ -24,7 +24,7 @@
 - [x] **1-3.** `개인용 OKR` : 방향(Objective)과 확인 기준(Key Result)을 할 일과 구분해 설계 (`pages/sections/prompt-snippets/personal-okr.md`, 2026-12-24 완료)
 - [x] **1-4.** `학습 목표 (Learning Goal)` : 처음 해 보는 일에서 성과 부담 대신 알아볼 점을 목표로 설정 (`pages/sections/prompt-snippets/learning-goal.md`, 2026-12-24 완료)
 - [x] **1-5.** `습관 설계 3종 (해빗 스태킹 · 유혹 묶기 · 새 출발 효과)` : 시작 시점 고르기·기존 행동 연결·즐거움 붙이기 (`pages/sections/prompt-snippets/habit-design.md`, 2026-12-24 완료)
-- [ ] **1-6.** `GROW 코칭 대화` : 막막할 때 4단계 질문으로 방향과 첫 행동 정리 (`프롬프트 한 스푼` 또는 `나만의 AI 만들기`)
+- [x] **1-6.** `GROW 코칭 대화 (Goal · Reality · Options · Will)` : 막막할 때 4단계 질문으로 방향과 첫 행동 정리 (`pages/sections/prompt-snippets/grow-coaching.md` + 프로젝트·스킬 지침서 `pages/sections/ai-assistant/grow-coach.md`, 2026-12-24 완료)
 
 ## 2그룹 · 자료 조사 & 팩트 대조 (`research-toolkit` + `evidence-check`, 2개)
 - [ ] **2-1.** `공식 자료 vs 외부 평가 분리 리서치 브리핑` : 출처·기준일·확인 범위·사실/해석을 나눠 정리 (`프롬프트 한 스푼` 또는 `바로 써보기`)

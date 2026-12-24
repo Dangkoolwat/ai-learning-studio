@@ -597,6 +597,14 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-grow-coaching",
+          "label": "GROW 코칭 대화 (Goal · Reality · Options · Will): 막막할 때 4단계 질문으로 방향 잡기",
+          "description": "목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 정리하고 첫 행동을 고릅니다. (GROW 코칭 모델)",
+          "route": "/prompt-snippets/grow-coaching/",
+          "group": "🎯 목표 & 실행",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-reflect-myself",
           "label": "AI에게 비친 내 생각과 결정 패턴",
           "description": "대화 내용을 바탕으로 내가 자주 보이는 생각과 결정 패턴을 한 걸음 떨어져 돌아보기",
@@ -781,6 +789,13 @@
           "label": "현실적인 자기계발 코치",
           "description": "사용자의 환경과 조건에 맞춰 무리하지 않고 실천 가능한 현실적인 자기계발 코칭 가이드",
           "route": "/ai-assistant/self-development-coach/"
+        },
+        {
+          "id": "ai-assistant-grow-coach",
+          "label": "GROW 코칭 파트너 (Goal · Reality · Options · Will)",
+          "description": "목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 1:1 정리해 주는 프로젝트·스킬 지침서입니다. (GROW 코칭 모델)",
+          "route": "/ai-assistant/grow-coach/",
+          "featured": true
         },
         {
           "id": "ai-assistant-life-story-interviewer",

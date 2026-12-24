@@ -2197,6 +2197,32 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-grow-coaching",
+      "title": "GROW 코칭 대화 (Goal · Reality · Options · Will): 막막할 때 4단계 질문으로 방향 잡기",
+      "description": "목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 정리하고 첫 행동을 고릅니다. (GROW 코칭 모델)",
+      "route": "/prompt-snippets/grow-coaching/",
+      "source": "pages/sections/prompt-snippets/grow-coaching.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 154,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "ai-assistant-grow-coach",
+      "title": "GROW 코칭 파트너 (Goal · Reality · Options · Will)",
+      "description": "목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 1:1 정리해 주는 프로젝트·스킬 지침서입니다. (GROW 코칭 모델)",
+      "route": "/ai-assistant/grow-coach/",
+      "source": "pages/sections/ai-assistant/grow-coach.md",
+      "type": "static-prompt",
+      "section": "ai-assistant",
+      "order": 155,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

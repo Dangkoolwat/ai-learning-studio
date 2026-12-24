@@ -1256,3 +1256,48 @@
   - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 5건 모두 유효
   - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/habit-design/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개(텍스트 3 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 체크리스트 `1-6` `GROW 코칭 대화` 페이지 신설 (`grow-coaching.md`)
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 `1-6` 항목(`GROW 코칭 대화 (Goal · Reality · Options · Will)`)을 `프롬프트 한 스푼` > `🎯 목표 & 실행` 그룹에 신설하여 1그룹(6개) 완결. 모든 타이틀·소제목·메뉴·프롬프트 제목·가이드맵 링크에 `(Goal · Reality · Options · Will)` 원문 병행 표기 및 `humanize-korean` 적용.
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 및 체크리스트 갱신
+- **승인 상태**: 구성안·초안 공동 검토 후 사용자 명시적 승인("승인") 획득하여 반영 완료 (체크리스트 `[x]`는 독립 검증 `PASS` 확인 후 최종 갱신)
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/grow-coaching.md` (신규): 상단 유래 스토리 카드(1980년대 영국 Graham Alexander · Alan Fine · John Whitmore · Timothy Gallwey *Inner Game* · 1992 *Coaching for Performance*), 바로 붙여 쓰는 한 줄(정적), GROW 4단계 한눈에 보기·실전 예제 3종, 대표 프롬프트(1:1 질문 대화 시작), 추가 프롬프트 2종(상황별 맞춤형 GROW 대화 · 긴 고민 메모 4칸 분류), 활용 TIP 구성
+  - `data/navigation.json` (`+8 -0`): `🎯 목표 & 실행` 그룹(`habit-design` 뒤, 총 10종 완성)에 `prompt-snippets-grow-coaching` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 154`, `/prompt-snippets/grow-coaching/` 라우트 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `🎯 목표 & 실행` 항목에 `[GROW 코칭 대화 (Goal · Reality · Options · Will)](/prompt-snippets/grow-coaching/)` 연결 추가
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): 독립 검증 `PASS` 확인 후 `1-6` 항목 `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `4e423793-d81f-4e87-a426-b235cc9b4064` 원샷 `PASS`, 결함·제안 0건 + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 170`, `Assets: 86`, `Routes: 170`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 170 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.335s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/grow-coaching/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개(텍스트 3 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 체크리스트 `1-6` 연계 `GROW 코칭 파트너` 프로젝트·스킬 지침서 신설 (`grow-coach.md`)
+- **요청**: `1-6` GROW 코칭 대화를 `나만의 AI 만들기` (`ai-assistant`)의 ChatGPT/Claude Projects · Gemini 스킬(Skills)용 상시 프로젝트 지침서(`GROW 코칭 파트너 (Goal · Reality · Options · Will)`)로 추가 신설.
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 체크리스트 연계 갱신
+- **승인 상태**: 기존 `ai-assistant` 구조 확인 후 초안·배치 계획 공동 검토 및 사용자 명시적 승인("진행") 획득하여 반영 완료
+- **변경 내역**:
+  - `pages/sections/ai-assistant/grow-coach.md` (신규): 상단 도입 카드(프로젝트 지침으로 쓰는 이유 + `prompt-snippets/grow-coaching` · `ai-assistant/self-development-coach` 역할 연결), 지침서 핵심 특징, ChatGPT/Claude Projects 및 Gemini 스킬 등록 안내, 순수 정적 통복사 시스템 프롬프트(1문 1답 Stop 조건 · 첫 대화 규칙 · G·R·O·W 4단계 · 안전 주의 · 마크다운 표 요약 출력), 활용 팁 구성
+  - `data/navigation.json` (`+7 -0`): `ai-assistant` 섹션 내 `현실적인 자기계발 코치` 바로 뒤에 `ai-assistant-grow-coach` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 155`, `/ai-assistant/grow-coach/` 라우트 등록
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): 독립 검증 `PASS` 확인 후 `1-6` 항목에 `pages/sections/ai-assistant/grow-coach.md` 연계 완료 표기
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `3ff1dc9f-c412-482b-acb6-b4c03d32ecee` 원샷 `PASS` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 171`, `Assets: 86`, `Routes: 171`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 171 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.736s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, 내부 링크 4건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/ai-assistant/grow-coach/index.html` 순수 정적 통복사 프롬프트 1건(칩 `0`, 미리보기 `0`)·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
