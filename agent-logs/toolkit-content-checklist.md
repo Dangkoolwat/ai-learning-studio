@@ -35,8 +35,8 @@
 - [x] **3-2.** `거절·일정 조율 공식 (확인-사유-대안)` : 관계 상하지 않게 부탁을 거절하거나 마감·범위 조율 (`pages/sections/prompt-snippets/positive-no.md`, 2026-12-24 완료)
 
 ## 4그룹 · 사고 정리 빈틈 보강 (`thinking-toolkit`, 2개)
-- [ ] **4-1.** `친화도법 (親和圖法 · Affinity Diagram)` : 머릿속 생각을 다 적은 뒤 비슷한 것끼리 묶어 핵심 추리기 (`프롬프트 한 스푼` · `🧭 아이디어 & 판단`)
-- [ ] **4-2.** `갭 분석 (Gap Analysis)` : 바라는 모습을 먼저 그리고 현재와의 차이를 목록화 (`프롬프트 한 스푼` · `🧭 아이디어 & 판단`)
+- [x] **4-1.** `친화도법 (親和圖法 · Affinity Diagram)` : 머릿속 생각을 다 적은 뒤 비슷한 것끼리 묶어 핵심 추리기 (`pages/sections/prompt-snippets/affinity-diagram.md`, 2026-12-24 완료)
+- [x] **4-2.** `갭 분석 (Gap Analysis)` : 바라는 모습을 먼저 그리고 현재와의 차이를 목록화 (`pages/sections/prompt-snippets/gap-analysis.md`, 2026-12-24 완료)
 
 ## 5그룹 · 보너스 성인 학습법 (`learning-toolkit`, 선택 2개)
 - [ ] **5-1.** `간격 반복 & 섞어서 풀기 (Spaced Repetition · Interleaving)` : 잊기 전에 복습하고 여러 유형을 섞어 연습 (`프롬프트 한 스푼` 또는 `바로 써보기`)

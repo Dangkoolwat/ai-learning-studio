@@ -1432,3 +1432,27 @@
   - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, 인라인 백틱 누출 `0건`, 내부 링크 4건 모두 유효
   - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/positive-no/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개(텍스트 3 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 체크리스트 4그룹 (`4-1` `친화도법` · `4-2` `갭 분석`) 2종 페이지 신설
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 4그룹 2종(`친화도법 (Affinity Diagram)`, `갭 분석 (Gap Analysis)`)을 `프롬프트 한 스푼` > `🧭 아이디어 & 판단` 그룹에 연속 신설하고 이상 없을 시 커밋·푸시까지 완료.
+- **위험도**: 높음 (High) - 신규 정적 라우트 2건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 및 체크리스트 갱신
+- **승인 상태**: 두 페이지 구성안·초안 전문 공동 검토 후 사용자 명시적 승인("모두 작업 진행 이상없으면 커밋 푸쉬") 획득하여 완료 (체크리스트 `[x]`는 독립 검증 `PASS` 확인 후 최종 갱신)
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/affinity-diagram.md` (신규, `order: 160`, `/prompt-snippets/affinity-diagram/`): 가와기타 지로 1967 《発想法(발상법)》 KJ법·친화도법 유래 카드, 바로 붙여 쓰는 한 줄(정적), 4단계·실전 예제 3종, 대표 프롬프트(메모 묶기 + 'AI 제안' 구분), 추가 프롬프트 2종(상황별 맞춤형 묶기 · 고객 후기 반복 패턴/소수 의견 분리), 활용 TIP
+  - `pages/sections/prompt-snippets/gap-analysis.md` (신규, `order: 161`, `/prompt-snippets/gap-analysis/`): 이고르 앤소프 1965 《Corporate Strategy》·As-Is/To-Be 갭 분석 유래 카드, 바로 붙여 쓰는 한 줄(정적), 3단계·실전 예제 3종, 대표 프롬프트(As-Is/To-Be/Gap 비교표 + '가능성'/'확인 필요' 구분), 추가 프롬프트 2종(분야별 맞춤형 갭 분석 · 채용 공고 vs 내 경험 차이 짚기), 활용 TIP
+  - `data/navigation.json` (`+16 -0`): `🧭 아이디어 & 판단` 그룹(`lollapalooza-check` 뒤)에 2종 등록 (`featured: true`)
+  - `data/page-registry.json` (`+26 -0`): `order: 160`·`161` 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `🧭 아이디어 & 판단` 항목에 2종 링크 연결 추가
+  - `agent-logs/toolkit-content-checklist.md` (`+2 -2`): 독립 검증 `PASS` 확인 후 `4-1`·`4-2` `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `99084b42-43b0-4b0d-84e1-d753754f79ce` 원샷 `PASS` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 177`, `Assets: 86`, `Routes: 177`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 177 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.966s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: 양 페이지 S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, 인라인 백틱 누출 `0건`, 내부 링크 12건 모두 유효
+  - 정적 HTML·사이트맵 확인: `affinity-diagram`(칩 6개·미리보기 3건) · `gap-analysis`(칩 8개·미리보기 3건) 모두 1번 정적 복사·카드 외부 최하단 독립 `.prompt-item__source`·`dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)

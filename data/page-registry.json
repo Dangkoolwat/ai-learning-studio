@@ -2275,6 +2275,32 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-affinity-diagram",
+      "title": "친화도법 (Affinity Diagram): 뒤섞인 생각을 비슷한 것끼리 묶어 핵심 추리기",
+      "description": "머릿속 생각이나 회의 메모를 순서 없이 쏟아낸 뒤 비슷한 항목끼리 묶고 묶음 이름을 붙여 핵심 주제를 추립니다. (친화도법 / Affinity Diagram · KJ법)",
+      "route": "/prompt-snippets/affinity-diagram/",
+      "source": "pages/sections/prompt-snippets/affinity-diagram.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 160,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-gap-analysis",
+      "title": "갭 분석 (Gap Analysis): 바라는 모습과 현재의 차이를 목록으로 정리하기",
+      "description": "바라는 모습(To-Be)을 먼저 그린 뒤 현재 상태(As-Is)와 나란히 비교해 줄여야 할 차이(Gap)와 첫 행동을 찾습니다. (갭 분석 / Gap Analysis)",
+      "route": "/prompt-snippets/gap-analysis/",
+      "source": "pages/sections/prompt-snippets/gap-analysis.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 161,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }
