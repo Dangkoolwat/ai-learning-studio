@@ -2223,6 +2223,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-research-briefing",
+      "title": "공식 자료 vs 외부 평가 분리 리서치 브리핑",
+      "description": "기업·제품·정책을 조사할 때 공식 자료(1차 자료)와 외부 평가(2차 자료), 기준일, 확인 필요 항목을 섞지 않고 정리합니다. (리서치 브리핑)",
+      "route": "/prompt-snippets/research-briefing/",
+      "source": "pages/sections/prompt-snippets/research-briefing.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 156,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

@@ -27,7 +27,7 @@
 - [x] **1-6.** `GROW 코칭 대화` : 막막할 때 4단계 질문으로 방향과 첫 행동 정리 (`pages/sections/prompt-snippets/grow-coaching.md` + 프로젝트·스킬 지침서 `pages/sections/ai-assistant/grow-coach.md`, 2026-12-24 완료)
 
 ## 2그룹 · 자료 조사 & 팩트 대조 (`research-toolkit` + `evidence-check`, 2개)
-- [ ] **2-1.** `공식 자료 vs 외부 평가 분리 리서치 브리핑` : 출처·기준일·확인 범위·사실/해석을 나눠 정리 (`프롬프트 한 스푼` 또는 `바로 써보기`)
+- [x] **2-1.** `공식 자료 vs 외부 평가 분리 리서치 브리핑` : 출처·기준일·확인 범위·사실/해석을 나눠 정리 (`pages/sections/prompt-snippets/research-briefing.md`, 2026-12-24 완료)
 - [ ] **2-2.** `문서·표 주장과 수치 대조하기` : 여러 자료를 일치·차이 발견·확인 필요 3분류로 대조 (`프롬프트 한 스푼` · `🔍 검토 & 문제 찾기`)
 
 ## 3그룹 · 실전 기획 & 협업 글쓰기 (`planning-toolkit` + `workplace-toolkit`, 2개)

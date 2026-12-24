@@ -1341,3 +1341,26 @@
   - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 171 markdown pages and 76 image assets`)
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.368s`, `OK (skipped=3)`)
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 16개 페이지 전수 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 체크리스트 `2-1` `공식 자료 vs 외부 평가 분리 리서치 브리핑` 페이지 신설 (`research-briefing.md`)
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 `2-1` 항목(`공식 자료 vs 외부 평가 분리 리서치 브리핑`)을 `프롬프트 한 스푼` > `🔍 검토 & 문제 찾기` 그룹에 신설 (`humanize-korean`, 정교화된 용어 원문 병기 원칙 적용).
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 및 체크리스트 갱신
+- **승인 상태**: 배치 제안·초안 공동 검토 후 사용자 명시적 승인("승인") 획득하여 반영 완료 (체크리스트 `[x]`는 독립 검증 `PASS` 확인 후 최종 갱신)
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/research-briefing.md` (신규): 상단 유래 스토리 카드(Sam Wineburg & Sarah McGrew 2017/2019 `Teachers College Record` · 1차 자료 vs 2차 자료 · 수평적 읽기), 바로 붙여 쓰는 한 줄(정적), 출처 계층 4단계·실전 예제 3종, 대표 프롬프트(출처·기준일 밝히는 분리 브리핑), 추가 프롬프트 2종(목적별 맞춤형 비교 브리핑 · 직접 모은 자료에서 공식 사실과 외부 평가 갈라내기), 활용 TIP 구성
+  - `data/navigation.json` (`+8 -0`): `🔍 검토 & 문제 찾기` 그룹(`margin-of-safety` 뒤)에 `prompt-snippets-research-briefing` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 156`, `/prompt-snippets/research-briefing/` 라우트 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `🔍 검토 & 문제 찾기` 항목에 `[공식 자료 vs 외부 평가 분리 리서치 브리핑](/prompt-snippets/research-briefing/)` 연결 추가
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): 독립 검증 `PASS` 확인 후 `2-1` 항목 `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `7f9cf44b-cf05-420a-89cd-17b209aa1050` 1차 `FAIL` → TIP 2건: `3번째 프롬프트` → `마지막 프롬프트(...)` 수정 및 `쓰고,` C-11 쉼표 제거 후 재빌드·재검증 `PASS` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 172`, `Assets: 86`, `Routes: 172`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 172 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.719s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/research-briefing/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개(텍스트 3 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
