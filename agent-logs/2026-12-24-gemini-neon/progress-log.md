@@ -1066,3 +1066,19 @@
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
   - `dist/assets/favicon.svg` 바이트·SHA-256 일치 및 XML/뷰박스 클리핑 없음 검증 완료
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 SVG 좌표·XML·바이트 대조로 대체)
+
+
+---
+
+## 후속 작업 · 상단 헤더 브랜드 아이콘(`templates/partials/site-header.html`)도 파비콘과 동일한 B-2로 통일
+- **요청**: 좌측 상단 헤더 브랜드 아이콘(`.site-brand__icon`)도 현재 파비콘(`assets/favicon.svg`)과 완전히 동일한 B-2(얇은 `#FAF8F4` 외곽선 `2.5` + 딥 슬레이트 블루 `#2E516F` 꽉 채움 + 확대 `>_` 커서)로 통일하고 커밋·푸시까지 완료.
+- **위험도**: 높음 (High) - 공통 헤더 템플릿(`templates/partials/site-header.html`) 수정으로 전체 164개 정적 HTML에 영향
+- **승인 상태**: 사전 수정·검증·배포 계획 보고 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역**:
+  - `templates/partials/site-header.html` (`+3 -5`): `.site-brand__icon`(22×22px)을 B-2 SVG로 교체 (`assets/favicon.svg` · `assets/css/site.css` 무변경)
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `6cf8648d-091e-43c1-8d25-024aa6487fda` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 163`, `Assets: 86`, `Routes: 163`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - `dist/**/*.html` 164개 파일 전수 B-2 `.site-brand__icon` 반영 및 이전 배지 아이콘 잔존 0건, `assets/favicon.svg`와 좌표·색상·선 굵기 100% 일치 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 정적 HTML·SVG 전수 대조로 대체)
