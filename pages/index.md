@@ -57,4 +57,4 @@ AI Learning Studio는 강의 밖에서도 스스로 충분히 연습할 수 있�
 
 ## 문의사항
 
-사이트 이용 문의나 의견은 [chingoo2@naver.com](mailto:chingoo2@naver.com)으로 보내 주세요.
+사이트를 둘러보시다 궁금한 점이나 제안하고 싶은 내용이 있으면 [chingoo2@naver.com](mailto:chingoo2@naver.com)으로 편하게 보내 주세요.

@@ -512,4 +512,19 @@
   - 2번 그룹 12~14번 (3/24 완료, `0d11156` 커밋 완료)
   - 2번 그룹 15~18번 (4/24 완료, `8e593db` 커밋 완료)
   - 2번 그룹 19~24번 (6/24 완료, 미커밋): `prep-framework.md`, `bab-storytelling.md`, `star-framework.md`, `sbi-feedback.md`, `decision-journal.md`, `reduce-hallucination.md`
-- **다음 대기 사항**: 사용자 지시 시 19~24번 로컬 커밋 및(명시적 요청 시) 원격 `git push` 실행.
+- **다음 대기 사항**: 사용자 지시 시 19~24번 로컬 커밋 및(명시적 요청 시) 원격 `git push` 실행. -> `7e25eed` 커밋 및 `0eb9fcf..7e25eed` `origin/main` 푸시 완료.
+
+---
+
+## 후속 작업 · 홈 페이지 문의사항 문구 다듬기 (`pages/index.md`)
+- **요청**: `pages/index.md` 하단 `## 문의사항` 문구를 부드럽고 자연스러운 톤(추천안 1번)으로 수정 후 커밋·푸시.
+- **위험도**: 낮음 (단일 페이지 1줄 문구 수정)
+- **승인 상태**: 사용자 명시적 승인 및 커밋·푸시 지시 확인
+- **변경 내역**:
+  - `pages/index.md` (`+1 -1`, L60): `사이트를 둘러보시다 궁금한 점이나 제안하고 싶은 내용이 있으면 [chingoo2@naver.com](mailto:chingoo2@naver.com)으로 편하게 보내 주세요.`로 교체.
+- **검증 결과**: PASS
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/index.html:997`: 수정 문구 및 `mailto:` 링크 정상 렌더링 확인
