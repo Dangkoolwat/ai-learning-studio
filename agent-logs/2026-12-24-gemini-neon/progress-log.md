@@ -1387,3 +1387,48 @@
   - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 4건 모두 유효
   - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/cross-check-docs/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 8개(텍스트 5 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 체크리스트 `3-1` `상황별 1장 기획서 작성 도우미` 페이지 신설 (`one-page-planner.md`)
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 `3-1` 항목(`상황별 1장 기획서 작성 도우미`)을 `바로 써보기` (`ready-to-use`) 섹션에 신설 (`humanize-korean`, 정교화된 용어 원문 병기 원칙, `'확인 필요'` 사실·가설 가드레일 적용).
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 체크리스트 갱신
+- **승인 상태**: 구성안·초안 공동 검토 후 사용자 명시적 승인("진행") 획득하여 반영 완료 (체크리스트 `[x]`는 독립 검증 `PASS` 확인 후 최종 갱신)
+- **변경 내역**:
+  - `pages/sections/ready-to-use/one-page-planner.md` (신규): 상단 유래 스토리 카드(도요타 A3 보고서 · John Shook 2008 `Managing to Learn` · Durward K. Sobek II & Art Smalley 2008 `Understanding A3 Thinking`), 5가지 기획 유형별 핵심, 메인 완성형 프롬프트(5유형·독자·도입방식·분량 드롭다운 4개 + 자유 입력 2개 + 사실/가설/'확인 필요' 가드레일), 추가 프롬프트(대상자·실무자·결정권자 3관점 사전 점검), 활용 팁 구성
+  - `data/navigation.json` (`+7 -0`): `ready-to-use` 섹션 맨 끝에 `ready-to-use-one-page-planner` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 158`, `/ready-to-use/one-page-planner/` 라우트 등록
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): 독립 검증 `PASS` 확인 후 `3-1` 항목 `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `2ba6113f-1e7e-47c4-8d13-880338e88af1` 1차 `FAIL` → L85 인라인 백틱 4개 제거 후 재빌드·재검증 `PASS` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 174`, `Assets: 86`, `Routes: 174`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 174 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 8.099s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, 인라인 백틱 누출 `0건`, 내부 링크 3건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/ready-to-use/one-page-planner/index.html` 프롬프트 2건·의도된 칩 8개(드롭다운 5 + 텍스트 3)·실시간 미리보기 2건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
+
+
+
+---
+
+## 후속 작업 · 체크리스트 `3-2` `거절·일정 조율 공식 (확인-사유-대안)` 페이지 신설 (`positive-no.md`)
+- **요청**: `agent-logs/toolkit-content-checklist.md`의 `3-2` 항목(`거절·일정 조율 공식 (확인-사유-대안)`)을 `프롬프트 한 스푼` > `📣 설득 & 말하기·쓰기 공식` 그룹(`sbi-feedback` 뒤)에 신설하여 3그룹(실전 기획 & 협업 글쓰기, 2개) 완결.
+- **위험도**: 높음 (High) - 신규 정적 라우트 1건 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 및 체크리스트 갱신
+- **승인 상태**: 구성안·초안 공동 검토 후 사용자 명시적 승인("진행") 획득하여 반영 완료 (체크리스트 `[x]`는 독립 검증 `PASS` 확인 후 최종 갱신)
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/positive-no.md` (신규): 상단 유래 스토리 카드(William Ury 2007 `The Power of a Positive No` · 하버드 협상 프로젝트 · Yes-No-Yes 3단계), 바로 붙여 쓰는 한 줄(정적), 확인-사유-대안 3단계·실전 예제 3종, 대표 프롬프트(2가지 톤 비교 + 권리·임의약속 가드레일), 추가 프롬프트 2종(상황·상대·채널별 맞춤 초안 · 미안해서 길어진 초안 교정), 활용 TIP 구성
+  - `data/navigation.json` (`+8 -0`): `📣 설득 & 말하기·쓰기 공식` 그룹(`sbi-feedback` 뒤, 총 8종)에 `prompt-snippets-positive-no` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 159`, `/prompt-snippets/positive-no/` 라우트 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `📣 설득 & 말하기·쓰기 공식` 항목에 `[SBI 피드백 공식](/prompt-snippets/sbi-feedback/)` 및 `[거절·일정 조율 공식 (확인-사유-대안)](/prompt-snippets/positive-no/)` 연결 추가
+  - `agent-logs/toolkit-content-checklist.md` (`+1 -1`): 독립 검증 `PASS` 확인 후 `3-2` 항목 `[x]` 완료 표시
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `09a68cd2-dc64-48cd-bed6-bba52fe71320` 원샷 `PASS`, 결함·제안 0건 + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 175`, `Assets: 86`, `Routes: 175`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 175 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 8.060s`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, `C-11` 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, 인라인 백틱 누출 `0건`, 내부 링크 4건 모두 유효
+  - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/positive-no/index.html` 1번 정적 복사(미리보기 없음)·2~4번 의도된 칩 6개(텍스트 3 + 드롭다운 3) 및 실시간 미리보기 3건·카드 외부 최하단 독립 `.prompt-item__source` 1건, `dist/sitemap.xml` 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML DOM 대조로 확인)
