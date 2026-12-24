@@ -2119,6 +2119,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-mandalart",
+      "title": "만다라트: 큰 목표를 64개 실천 행동으로 쪼개기",
+      "description": "막연한 핵심 목표 하나를 8개 세부 영역과 64개 구체 실천 행동으로 펼쳐 한눈에 정리합니다. (만다라트 / Mandal-Art)",
+      "route": "/prompt-snippets/mandalart/",
+      "source": "pages/sections/prompt-snippets/mandalart.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 148,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

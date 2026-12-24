@@ -505,6 +505,14 @@
           "group": "🧭 아이디어 & 판단"
         },
         {
+          "id": "prompt-snippets-mandalart",
+          "label": "만다라트: 큰 목표를 64개 실천 행동으로 쪼개기",
+          "description": "막연한 핵심 목표 하나를 8개 세부 영역과 64개 구체 실천 행동으로 펼쳐 한눈에 정리합니다. (만다라트 / Mandal-Art)",
+          "route": "/prompt-snippets/mandalart/",
+          "group": "🧭 아이디어 & 판단",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-scamper",
           "label": "기존 아이디어 바꿔 보기 · SCAMPER",
           "description": "기존 초안의 요소를 바꾸거나 결합하고 순서를 뒤집어 대안을 만듭니다.",

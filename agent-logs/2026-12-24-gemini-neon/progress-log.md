@@ -1082,3 +1082,24 @@
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
   - `dist/**/*.html` 164개 파일 전수 B-2 `.site-brand__icon` 반영 및 이전 배지 아이콘 잔존 0건, `assets/favicon.svg`와 좌표·색상·선 굵기 100% 일치 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 정적 HTML·SVG 전수 대조로 대체)
+
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 `만다라트` 페이지 신설 (`mandalart.md`, `humanize-korean` 적용)
+- **요청**: `프롬프트 한 스푼`의 `🧭 아이디어 & 판단` 그룹에 만다라트(Mandal-Art) 기법 페이지를 추가하고, `humanize-korean` Fast 모드 기준을 적용해 자연스러운 문체로 작성.
+- **위험도**: 높음 (High) - 신규 정적 라우트 1개 추가, `data/navigation.json` · `data/page-registry.json` 등록, 섹션 허브 갱신
+- **승인 상태**: 사전 모델 적합성 점검, 페이지 구성안, 수정·검증 계획 보고 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/mandalart.md` (신규 143줄): 상단 유래 스토리 카드(1979 마쓰무라 야스오 · 1987 이마이즈미 히로아키 · 오타니 쇼헤이 고교 목표표), 바로 붙여 쓰는 한 줄(정적), 9×9 구조·실전 예제 4종, 대표 프롬프트(64칸 설계), 추가 프롬프트 2종(맞춤형 설계기 · 주간 핵심 습관 압축), 활용 TIP 구성 (`humanize-korean` Fast 모드 적용)
+  - `data/navigation.json` (`+8 -0`): `🧭 아이디어 & 판단` 그룹(`backward-planning` 뒤)에 `prompt-snippets-mandalart` 등록 (`featured: true`)
+  - `data/page-registry.json` (`+13 -0`): `order: 148`, `/prompt-snippets/mandalart/` 라우트 등록
+  - `pages/sections/prompt-snippets.md` (`+1 -1`): 가이드맵 `🧭 아이디어 & 판단` 항목에 `[만다라트](/prompt-snippets/mandalart/)` 연결 추가
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `ccdce84e-9f6d-44fd-b118-28d295faf6dc` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 164`, `Assets: 86`, `Routes: 164`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 164 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - `humanize-korean` 및 규격 점검: S1 AI 티 패턴 `0건`, 비인용 C-11 연결어미 쉼표 `0건`, 불필요한 `**` 볼드 `0건`, em dash `0건`, `"[자유 입력]"` `0건`, 내부 링크 누락 `0건`
+  - 정적 HTML·사이트맵 확인: `dist/prompt-snippets/mandalart/index.html`의 1번 정적 복사(미리보기 없음) · 2~4번 동적 칩/미리보기 · 카드 외부 최하단 독립 `.prompt-item__source` 1건 및 `dist/sitemap.xml` 164개 경로 반영 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (Chrome 원격 디버깅 비활성화로 정적 HTML DOM 대조로 대체)
