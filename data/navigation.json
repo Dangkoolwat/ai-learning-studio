@@ -484,35 +484,6 @@
           "featured": true
         },
         {
-          "id": "prompt-snippets-pareto-priority",
-          "label": "파레토 80/20: 가장 중요한 일부터 추리기",
-          "description": "할 일과 아이디어 중 가장 중요한 핵심 20%부터 먼저 추려내기 (파레토 법칙 / Pareto Principle)",
-          "route": "/prompt-snippets/pareto-priority/",
-          "group": "🧭 아이디어 & 판단"
-        },
-        {
-          "id": "prompt-snippets-eisenhower-matrix",
-          "label": "아이젠하워 매트릭스: 긴급도와 중요도로 할 일 분류하기",
-          "description": "쏟아지는 업무와 할 일을 지금 실행-일정 예약-위임-삭제 4사분면으로 정리 (아이젠하워 매트릭스)",
-          "route": "/prompt-snippets/eisenhower-matrix/",
-          "group": "🧭 아이디어 & 판단"
-        },
-        {
-          "id": "prompt-snippets-backward-planning",
-          "label": "마감에서 거꾸로 계획하기",
-          "description": "완성 조건부터 거슬러 올라가 필요한 준비와 오늘 시작할 일을 정합니다.",
-          "route": "/prompt-snippets/backward-planning/",
-          "group": "🧭 아이디어 & 판단"
-        },
-        {
-          "id": "prompt-snippets-mandalart",
-          "label": "만다라트: 큰 목표를 64개 실천 행동으로 쪼개기",
-          "description": "막연한 핵심 목표 하나를 8개 세부 영역과 64개 구체 실천 행동으로 펼쳐 한눈에 정리합니다. (만다라트 / Mandal-Art)",
-          "route": "/prompt-snippets/mandalart/",
-          "group": "🧭 아이디어 & 판단",
-          "featured": true
-        },
-        {
           "id": "prompt-snippets-scamper",
           "label": "기존 아이디어 바꿔 보기 · SCAMPER",
           "description": "기존 초안의 요소를 바꾸거나 결합하고 순서를 뒤집어 대안을 만듭니다.",
@@ -555,6 +526,35 @@
           "description": "중요한 결정을 한 방향으로 밀어붙이는 심리·환경 요인이 여러 개 겹쳤는지 점검하고 성급한 선택을 막습니다. (롤라팔루자 효과 / Lollapalooza Effect)",
           "route": "/prompt-snippets/lollapalooza-check/",
           "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-pareto-priority",
+          "label": "파레토 80/20: 가장 중요한 일부터 추리기",
+          "description": "할 일과 아이디어 중 가장 중요한 핵심 20%부터 먼저 추려내기 (파레토 법칙 / Pareto Principle)",
+          "route": "/prompt-snippets/pareto-priority/",
+          "group": "🎯 목표 & 실행"
+        },
+        {
+          "id": "prompt-snippets-eisenhower-matrix",
+          "label": "아이젠하워 매트릭스: 긴급도와 중요도로 할 일 분류하기",
+          "description": "쏟아지는 업무와 할 일을 지금 실행-일정 예약-위임-삭제 4사분면으로 정리 (아이젠하워 매트릭스)",
+          "route": "/prompt-snippets/eisenhower-matrix/",
+          "group": "🎯 목표 & 실행"
+        },
+        {
+          "id": "prompt-snippets-backward-planning",
+          "label": "마감에서 거꾸로 계획하기",
+          "description": "완성 조건부터 거슬러 올라가 필요한 준비와 오늘 시작할 일을 정합니다.",
+          "route": "/prompt-snippets/backward-planning/",
+          "group": "🎯 목표 & 실행"
+        },
+        {
+          "id": "prompt-snippets-mandalart",
+          "label": "만다라트: 큰 목표를 64개 실천 행동으로 쪼개기",
+          "description": "막연한 핵심 목표 하나를 8개 세부 영역과 64개 구체 실천 행동으로 펼쳐 한눈에 정리합니다. (만다라트 / Mandal-Art)",
+          "route": "/prompt-snippets/mandalart/",
+          "group": "🎯 목표 & 실행",
+          "featured": true
         },
         {
           "id": "prompt-snippets-reflect-myself",

@@ -1125,3 +1125,22 @@
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 7.145s`, `OK (skipped=3)`)
   - 정적 HTML 확인: `dist/prompt-snippets/pareto-priority/index.html`에 수정된 4개 `<p>` 단락 반영 및 카드 외부 최하단 독립 `.prompt-item__source` 정상 유지 확인
   - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (텍스트 문단 교체 작업으로 정적 HTML 렌더링 대조로 확인)
+
+
+---
+
+## 후속 작업 · 외부 스킬 기반 체크리스트 생성 및 `🎯 목표 & 실행` 그룹 신설 (`0-1`)
+- **요청**: `AI_Problem_Solving_Project/.skills` 아이디어 기반 장기 콘텐츠 작업 체크리스트(`agent-logs/toolkit-content-checklist.md`) 생성 및 1그룹 착수 전 선결 작업으로 `프롬프트 한 스푼`에 `🎯 목표 & 실행` 그룹 신설·기존 4종 이동.
+- **위험도**: 높음 (High) - `data/navigation.json` 변경으로 전체 164개 정적 페이지 사이드바 메뉴 구조에 영향 + `agent-logs/` 신규 체크리스트 생성
+- **승인 상태**: 체크리스트 전문·사이드바 그룹 재편안·가이드맵 수정안(`humanize-korean` 및 전문 용어 원어/한자 병기 원칙 반영) 공동 검토 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역**:
+  - `agent-logs/toolkit-content-checklist.md` (신규): 합의 작성 원칙(함께 검토 사이클, 웹 AI 복붙형 재가공, `humanize-korean` 쉬운·친절한 톤, 전문 용어 괄호 원어/한자 병기, 원전 확인 독립 재작성) + 선결 작업 `0-1`(`[x]`) + 5개 그룹 14개 항목 체크리스트 생성
+  - `data/navigation.json` (`+29 -29`): `🧭 아이디어 & 판단` 21개 중 4종(`pareto-priority`, `eisenhower-matrix`, `backward-planning`, `mandalart`)을 `🧭 아이디어 & 판단`(17개)과 `🪞 회고 & 자산화`(4개) 사이에 **`🎯 목표 & 실행`** (4개) 연속 블록으로 분리 (`id`·`label`·`description`·`route`·`featured` 무변경)
+  - `pages/sections/prompt-snippets.md` (`+2 -1`): 목적별 가이드맵에서 `🧭 아이디어 & 판단`과 `🎯 목표 & 실행`을 2개 항목으로 분리하고 `humanize-korean` 기준(연결어미 뒤 쉼표 C-11 제거, 쉬운 일상 안내 톤) 적용
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `546020ea-68ba-431a-91f5-f0e95eb6e5f4` + 로컬 Python `3.12.16` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 164`, `Assets: 86`, `Routes: 164`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 164 markdown pages and 76 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests in 6.741s`, `OK (skipped=3)`)
+  - 정적 HTML 확인: `dist/prompt-snippets/index.html` 및 `dist/prompt-snippets/mandalart/index.html`에서 사이드바 7개 `.sub-nav-group-title` 중복 없이 순서대로 렌더링, 4개 항목 `🎯 목표 & 실행` 소속 및 가이드맵 11개 링크 무결성 확인
+  - 브라우저 실시간 스크린샷 검증: `미확인(Unverified)` (정적 HTML 사이드바·가이드맵 DOM 대조로 확인)
