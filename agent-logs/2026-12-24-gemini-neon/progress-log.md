@@ -370,15 +370,66 @@
   - `dist/prompt-snippets/steelman/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
 
 ## 중간 체크포인트 (그룹 2 · 14/24 완료 · 남은 10개)
-- **커밋 예정분 (그룹 2 · 12~14번)**: `lollapalooza-check.md`, `hanlons-razor.md`, `steelman.md`
-- **남은 작업 목록 (그룹 2 · 15~24번, 총 10개)**:
-  - `15. audit-assumptions.md` (제1원리 사고법)
-  - `16. second-order-effect.md` (2차적 사고)
-  - `17. scamper.md` (SCAMPER)
-  - `18. elevator-pitch.md` (엘리베이터 피치)
-  - `19. prep-framework.md` (PREP)
-  - `20. bab-storytelling.md` (BAB)
-  - `21. star-framework.md` (STAR)
-  - `22. sbi-feedback.md` (SBI 피드백)
-  - `23. decision-journal.md` (의사결정 일지 · 사후 확신 편향)
-  - `24. reduce-hallucination.md` (할루시네이션)
+- **커밋 완료분 (그룹 2 · 12~14번, `0d11156`)**: `lollapalooza-check.md`, `hanlons-razor.md`, `steelman.md`
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 15/24] 제1원리 사고법 (`audit-assumptions.md`)
+- **요청**: `pages/sections/prompt-snippets/audit-assumptions.md` 상단 3줄 불릿 카드를 유추(남의 방식 따라 하기) 대비, 아리스토텔레스 정의, 일론 머스크 배터리 일화를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 기존 `/thinking-with-ai/first-principles/` 링크 보존.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/audit-assumptions.md` (`+11 -5`): 최상단 독립 카드(`## ‘제1원리 사고법(First Principles Thinking)’은 어디서 나온 말인가요?`) 교체. Frontmatter·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `9b478741-f43a-4f20-8c8a-629adb130117` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/audit-assumptions/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 16/24] 2차적 사고 (`second-order-effect.md`)
+- **요청**: `pages/sections/prompt-snippets/second-order-effect.md` 상단 3줄 불릿 카드를 시험 전날 밤샘 공부 예시, 하워드 막스(2011 《투자에 대한 생각》), 영국령 인도 델리 ‘코브라 효과’ 일화를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/second-order-effect.md` (`+9 -5`): 최상단 독립 카드(`## ‘2차적 사고(Second-Order Thinking)’는 어디서 나온 말인가요?`) 교체. Frontmatter·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `1bbd5919-bc21-4003-bf42-056900a02812` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/second-order-effect/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 17/24] SCAMPER (`scamper.md`)
+- **요청**: `pages/sections/prompt-snippets/scamper.md` 상단 3줄 불릿 카드를 빈 종이 막막함·캐리어 바퀴·스마트폰 사례, 알렉스 오스본(1950년대 발상 질문 목록) & 밥 에벌리(1971 《SCAMPER》) 유래, 7가지 동작 풀이를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용).
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/scamper.md` (`+9 -5`): 최상단 독립 카드(`## ‘SCAMPER(스캠퍼)’는 어디서 나온 말인가요?`) 교체. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `a1120a47-1fce-4b4c-a3fa-c7da9457b3b3` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/scamper/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 18/24] 엘리베이터 피치 (`elevator-pitch.md`)
+- **요청**: `pages/sections/prompt-snippets/elevator-pitch.md` 상단 3줄 불릿 카드를 배경 설명이 길어지는 일상 장면, 피치(Pitch) 어원·미국 할리우드/언론계에서 실리콘밸리로 퍼진 유래, 일반 요약과의 차이를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 `## 언제 사용하나요?` 직전 중복 2문단 정리.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/elevator-pitch.md` (`+11 -12`): 최상단 독립 카드(`## ‘엘리베이터 피치(Elevator Pitch)’는 어디서 나온 말인가요?`) 교체 및 `## 언제 사용하나요?` 직전 중복 2문단 제거. Frontmatter·프롬프트·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `658ea3bb-5590-4d81-ade7-9f5c37c72ef0` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/elevator-pitch/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 남은 작업 목록 (그룹 2 · 19~24번, 총 6개)
+- `19. prep-framework.md` (PREP)
+- `20. bab-storytelling.md` (BAB)
+- `21. star-framework.md` (STAR)
+- `22. sbi-feedback.md` (SBI 피드백)
+- `23. decision-journal.md` (의사결정 일지 · 사후 확신 편향)
+- `24. reduce-hallucination.md` (할루시네이션)
