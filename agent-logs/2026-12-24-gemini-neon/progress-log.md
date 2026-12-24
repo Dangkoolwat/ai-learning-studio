@@ -323,3 +323,62 @@
 - **미커밋 완료분 (그룹 2 · 8~11번)**: `listen-opposing.md`, `scqa-framework.md`, `pasona-persuasion.md`, `kpt-retrospective.md`
 - **남은 작업 목록 (그룹 2 · 용어·현장형 13개, 12~24번)**:
   - `12. lollapalooza-check.md` (롤라팔루자), `13. hanlons-razor.md` (한론의 면도날), `14. steelman.md` (강철인간 논증), `15. audit-assumptions.md` (제1원리 사고법), `16. second-order-effect.md` (2차적 사고), `17. scamper.md` (SCAMPER), `18. elevator-pitch.md` (엘리베이터 피치), `19. prep-framework.md` (PREP), `20. bab-storytelling.md` (BAB), `21. star-framework.md` (STAR), `22. sbi-feedback.md` (SBI 피드백), `23. decision-journal.md` (의사결정 일지 · 사후 확신 편향), `24. reduce-hallucination.md` (할루시네이션)
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 12/24] 롤라팔루자 점검 (`lollapalooza-check.md`)
+- **요청**: `pages/sections/prompt-snippets/lollapalooza-check.md` 상단 3줄 불릿 카드를 마감·군중·유명인 중첩 도입, 19세기 말 미국 속어·시카고 축제·찰리 멍거(1995 하버드 로스쿨 강연) 명명, 공개 경매장 사례를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 문단 축약.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/lollapalooza-check.md` (`+9 -5`): 최상단 독립 카드(`## ‘롤라팔루자(Lollapalooza)’는 어디서 나온 말인가요?`) 교체 및 `## 🗺️ 롤라팔루자 점검 3단계` 중복 문단을 2문장 연결 문장으로 정리. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `47e594f0-d29b-47c6-a7a1-78265b5604c0` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/lollapalooza-check/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 13/24] 한론의 면도날 (`hanlons-razor.md`)
+- **요청**: `pages/sections/prompt-snippets/hanlons-razor.md` 상단 3줄 불릿 카드를 답장 지연·문서 누락 일상 오해 도입, 1980년 로버트 한론(《머피의 법칙 2권》)·1941년 로버트 하인라인, 철학 용어 ‘면도날(오컴의 면도날)’ 의미를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 문단 축약.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/hanlons-razor.md` (`+9 -5`): 최상단 독립 카드(`## ‘한론의 면도날(Hanlon’s Razor)’은 어디서 나온 말인가요?`) 교체 및 `## 🗺️ 한론의 면도날 3단계` 중복 문단을 2문장 연결 문장으로 정리. Frontmatter·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `9294e1fe-3472-4a99-bd08-e18738be0790` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/hanlons-razor/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+---
+
+## 후속 작업 · 프롬프트 한 스푼 보충 소개 [그룹 2 · 14/24] 강철인간 논증 (`steelman.md`)
+- **요청**: `pages/sections/prompt-snippets/steelman.md` 상단 3줄 불릿 카드를 허수아비 때리기(정신승리 대비), 강철인간 논증, 철학의 자비의 원리·2010년대 초 온라인 토론 유래를 담은 담백한 사실 중심 소개 카드로 교체(`humanize-korean` 윤문 적용) 및 중간 중복 문단 축약.
+- **위험도**: 중간 위험 (단일 페이지 마크다운 본문 및 정적 HTML 생성 결과 변경)
+- **승인 상태**: 사용자 명시적 승인 후 반영 완료
+- **변경 내역**:
+  - `pages/sections/prompt-snippets/steelman.md` (`+9 -5`): 최상단 독립 카드(`## ‘강철인간 논증(Steelmanning)’은 어디서 나온 말인가요?`) 교체 및 `## 🗺️ 허수아비(Strawman) vs 강철인간(Steelman)` 중복 2줄을 1문장으로 정리. Frontmatter·비교 표·프롬프트·예제·하단 섹션 무변경.
+- **검증 결과**: PASS (독립 상위 검증 서브에이전트 `c54602c7-b249-48fa-a121-de5333c6e7fd` + 로컬 Python `3.12.13` 실행 검증)
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 156`, `Assets: 86`, `Routes: 156`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 92 tests`, `OK (skipped=3)`)
+  - `dist/prompt-snippets/steelman/index.html`: 최상단 `.practice-step-card` 분리 렌더링 및 하단 독립 `.prompt-item__source` 정상 확인
+
+## 중간 체크포인트 (그룹 2 · 14/24 완료 · 남은 10개)
+- **커밋 예정분 (그룹 2 · 12~14번)**: `lollapalooza-check.md`, `hanlons-razor.md`, `steelman.md`
+- **남은 작업 목록 (그룹 2 · 15~24번, 총 10개)**:
+  - `15. audit-assumptions.md` (제1원리 사고법)
+  - `16. second-order-effect.md` (2차적 사고)
+  - `17. scamper.md` (SCAMPER)
+  - `18. elevator-pitch.md` (엘리베이터 피치)
+  - `19. prep-framework.md` (PREP)
+  - `20. bab-storytelling.md` (BAB)
+  - `21. star-framework.md` (STAR)
+  - `22. sbi-feedback.md` (SBI 피드백)
+  - `23. decision-journal.md` (의사결정 일지 · 사후 확신 편향)
+  - `24. reduce-hallucination.md` (할루시네이션)
