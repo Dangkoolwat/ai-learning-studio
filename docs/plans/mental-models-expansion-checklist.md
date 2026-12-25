@@ -103,26 +103,26 @@
 > **참고 패턴**: `pages/sections/image-ai/recipe-infographic.md`, `palmistry-infographic.md`
 
 ### B-1. 페이지 및 프롬프트 설계
-- [ ] **페이지 유형 확정**: `prompt-builder` (입력 폼 조립기) vs `static-prompt` (인라인 콤보박스) 결정
-- [ ] **페이지 작성**: `pages/sections/image-ai/knowledge-card-infographic.md`
+- [x] **페이지 유형 확정**: `static-prompt` (인라인 스마트 콤보박스 칩 방식) 확정
+- [x] **페이지 작성**: `pages/sections/image-ai/knowledge-card-infographic.md`
   - **경로 / ID**: `/image-ai/knowledge-card-infographic/` · `image-ai-knowledge-card-infographic`
   - **배치 그룹**: `📊 인포그래픽·타이포·콜라주`
   - **입력/선택 옵션 설계**:
     - 주제·개념명 (예: 제1원리 사고법, 회의 잘하는 5가지 원칙, 독서 핵심 요약)
     - 핵심 내용 입력 (자동 정리 모드 또는 3~5개 포인트 직접 입력)
     - 컬러 팔레트 선택 (`에디토리얼 네이비·테라코타` / `모던 차콜·세이지 그린` / `따뜻한 크림·버건디` / `클린 화이트·코발트 블루`)
-    - 화면 비율 선택 (`세로형 9:16 (모바일·카드뉴스)` / `포스터 3:4 (블로그·저장용)` / `정방형 1:1 (인스타그램)`)
+    - 화면 비율 선택 (`3:4 (세로 포스터·블로그 저장용)` / `9:16 (모바일·카드뉴스)` / `4:5 (인스타그램 피드)` / `1:1 (정방형 피드)`)
   - **레이아웃 프롬프트 핵심**:
     - 원작자 고유 브랜드 요소(`by@Ivy`, `IVY 10` 등) 완전 배제, 범용 잡지형 에디토리얼 지식 포스터 원리로 재설계
     - 상단 제목·부제 배너 → 핵심 요약 스트립 + 키워드 3~4개 → 5개 핵심 원칙(2×2 그리드 + 하단 와이드 블록) + 각 블록별 맞춤 미니 도식(막대 비교, 깔때기, 체크리스트, 2×2 매트릭스, 순환도) 자동 배치
     - 한글 타이포그래피 가독성 및 오탈자 방지 지침 포함
 
 ### B-2. 예시 이미지 및 동기화·검증
-- [ ] 샘플 인포그래픽 예시 이미지 1~2장 제작 후 `assets/images/image-ai/knowledge-card-infographic/` 저장
-- [ ] `python3 scripts/optimize_images.py --replace` 실행 (WebP 변환, 파일당 1MB 이하 확인)
-- [ ] Frontmatter `preview:` 경로 연결 및 실존 확인
-- [ ] `data/navigation.json`, `data/page-registry.json`, `pages/sections/image-ai.md` 동기화
-- [ ] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `pytest`, 브라우저 이미지·프리뷰 렌더링 점검
+- [ ] *(후속 보류 - 2026-12-25 이미지 생성 모델 HTTP 503으로 추후 추가)* 샘플 인포그래픽 예시 이미지 1~2장 제작 후 `assets/images/image-ai/knowledge-card-infographic/` 저장
+- [ ] *(후속 보류)* `python3 scripts/optimize_images.py --replace` 실행 (신규 파일만 WebP 변환, 파일당 1MB 이하 확인)
+- [ ] *(후속 보류)* Frontmatter `preview:` 경로 연결 및 실존 확인
+- [x] `data/navigation.json`, `data/page-registry.json` 동기화 (`pages/sections/image-ai.md`는 개요 허브로 무변경 확인)
+- [x] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `pytest`, 브라우저 렌더링 점검 완료
 
 ---
 
@@ -187,6 +187,6 @@
 각 Phase를 마칠 때마다 아래 5가지를 모두 확인한 뒤 완료 처리한다.
 
 - [x] **Phase 1 완료 게이트**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `progress-log.md` 기록
-- [ ] **Phase 2 완료 게이트**: `optimize_images.py --replace` + `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `progress-log.md` 기록
+- [x] **Phase 2 완료 게이트 (페이지 완성·샘플 이미지 추후 추가)**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `progress-log.md` 기록 *(샘플 WebP 이미지는 B-2 후속 항목으로 추적)*
 - [ ] **Phase 3 완료 게이트**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `progress-log.md` 기록
 - [ ] **Phase 4 완료 게이트**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `references.md` 갱신 + `progress-log.md` 기록

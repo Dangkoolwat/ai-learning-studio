@@ -664,3 +664,29 @@
     - Mobile `390×844` (`occams-razor`, `antifragile-barbell`): 가로 오버플로 `0px` (`390/390`), 사이트 콘솔 오류 `0`건, 카드·칩·출처 바 줄바꿈 정상
   - **독립 상위 사후 검증** (`3ba9fba5-0850-43a7-a0af-c7e74e43766f`, Independent Higher-Tier): **PASS** (요구사항 구현 `Yes`, 회귀/빌드 무결성 `Yes`, Scope Lock `Yes`, 차단 결함 `0`건, `dist/` 정적 HTML·`sitemap.xml` 반영 확인)
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · Phase 2 (Track B): `이미지 만들기` 에디토리얼 지식 인포그래픽 프롬프트 추가 (`knowledge-card-infographic`)
+- **요청 배경**: [mental-models-expansion-checklist.md](../../docs/plans/mental-models-expansion-checklist.md)의 Phase 2(Track B)로, 책 요약·사고 모델·업무 원칙을 5가지 핵심 원칙 + 미니 벡터 도식의 잡지형 지식 포스터로 생성하는 인라인 칩 프롬프트 페이지 추가.
+- **위험도 및 승인**: 중간 (Medium, 신규 1개 마크다운 + JSON/체크리스트/로그 갱신, 공통 템플릿·CSS·코어 렌더러 무변경) · 사전 설계 및 수정 범위 보고 후 사용자 명시적 승인("진행") 확인. 샘플 이미지 생성 중 내장 모델(`gemini-nano-banana-3`) HTTP 503 용량 부족 발생으로 사용자 선택("`preview` 없이 페이지만 먼저 완성·검증하고, 실제 AI 결과물 이미지는 추후 추가")을 반영해 B-2 이미지 항목을 후속 보류로 추적.
+- **변경 파일 (신규 1개 + 수정 4개)**:
+  - 신규 `pages/sections/image-ai/knowledge-card-infographic.md` (`type: static-prompt`, `ai_target: Gemini, ChatGPT`, 인라인 칩 5종: 자유 입력 2 + 콤보 3, 제3자 서명·워터마크 금지 규칙 포함, `source:` 카드 외부 독립 띠 박스)
+  - `data/navigation.json` (`+8/-0`, `image-ai` > `📊 인포그래픽·타이포·콜라주` 5번째 항목 연속 배치, `featured: true`)
+  - `data/page-registry.json` (`+13/-0`, `order: 220` 등록)
+  - `docs/plans/mental-models-expansion-checklist.md` (Phase 2 B-1 및 동기화·검증 `[x]` 갱신, B-2 샘플 WebP 이미지 3항목 후속 보류 표기)
+  - `agent-logs/2026-12-25-gemini-neon/progress-log.md` (본 작업 기록 추가)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 데스크톱·모바일 브라우저 검증 PASS)**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 236`, `Assets: 120`, `Routes: 236`)
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 236 markdown pages and 110 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`02a860d8-bfab-4b30-bd49-612707f94574`, `http://127.0.0.1:4182`, 검증 후 서버 종료):
+    - Desktop `1280×800` (`/image-ai/`, `/image-ai/knowledge-card-infographic/`): 사이트 콘솔 오류 `0`건, 가로 오버플로 `0px`, 4그룹 `5/5/5/5=20` 아코디언 중복 0건, 5개 인라인 칩(`"자유 입력"` 0건) 및 3개 옵션 동시 편집 시 `.prompt-item__preview-code` 즉시 반영, `.prompt-item__source` 카드 외부 독립 배치, 연관 링크 3건 전원 HTTP `200` 확인
+    - Mobile `390×844`: 가로 오버플로 `0px` (`390/390`), 사이트 콘솔 오류 `0`건, 카드·칩·미리보기·출처 바 줄바꿈 정상
+    - 브라우저 참고 메모로 발견된 본문 팁 목록의 리터럴 백틱(`` `핵심 내용` ``)을 `‘핵심 내용’`으로 보정 후 재빌드 완료
+  - **독립 상위 사후 검증** (`d395d09d-e2e3-4af8-ac86-df5a5acc84d9`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, 차단 결함 `0`건, `dist/` 내 `‘핵심 내용’` 수정본 반영·raw 백틱/별표 0건·제3자 핸들 0건·`sitemap.xml` 등록 확인)
+- **차기 참고 메모**:
+  - 샘플 미리보기 이미지(`assets/images/image-ai/knowledge-card-infographic/*.webp` + `preview:`)는 이미지 생성기 복구 또는 실제 ChatGPT/Gemini 생성 결과물 확보 시 B-2 후속 항목으로 추가 예정.
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
