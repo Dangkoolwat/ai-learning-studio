@@ -690,3 +690,108 @@
 - **차기 참고 메모**:
   - 샘플 미리보기 이미지(`assets/images/image-ai/knowledge-card-infographic/*.webp` + `preview:`)는 이미지 생성기 복구 또는 실제 ChatGPT/Gemini 생성 결과물 확보 시 B-2 후속 항목으로 추가 예정.
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · Phase 3 (Track D): 사고 모델 자동 추천 & 교차 진단 허브 2종 추가 (`ready-to-use` · `ai-assistant`)
+- **요청 배경**: [mental-models-expansion-checklist.md](../../docs/plans/mental-models-expansion-checklist.md)의 Phase 3(Track D)로, 사이트 내 10대 핵심 사고 모델 중 현재 고민에 맞는 2~3개 렌즈를 골라 교차 진단하는 1회용 진단기와 상시 프로젝트·스킬 지침서를 상호 연계해 추가.
+- **위험도 및 승인**: 중간 (Medium, 신규 2개 마크다운 + JSON/체크리스트/로그 갱신, 공통 템플릿·CSS·코어 렌더러 무변경) · 사전 설계 및 수정 범위 보고 후 사용자 명시적 승인("승인") 확인.
+- **표 레이아웃 이슈 원인 및 수정**:
+  - 원인: `mental-model-diagnosis.md` 25행의 마크다운 표 구분선이 `| :--- | :--- | :--- |`로 작성되어 `core/renderers/base.py:62` 정규식(`r"\|(?:\s*-{3,}\s*\|)+"`)과 불일치해 일반 `<p>`로 출력됨.
+  - 수정: `| --- | --- | --- |`로 수정(`mental-model-advisor.md` 89행의 `| :--- | :--- |`는 복사형 `prompt` 코드 블록 내부 원문이므로 유지)하고 재빌드해 `<table class="lesson-table">` 3열 × 10행 정상 렌더링 확인.
+- **변경 파일 (신규 2개 + 수정 4개)**:
+  - 신규 `pages/sections/ready-to-use/mental-model-diagnosis.md` (`order: 221`, `type: static-prompt`, 10대 모델 라우팅 표 + 인라인 칩 프롬프트 2종, `source:` 카드 외부 독립 띠 박스)
+  - 신규 `pages/sections/ai-assistant/mental-model-advisor.md` (`order: 222`, `type: static-prompt`, ChatGPT/Claude Projects · Gemini Skills 등록 가이드 + 4단계 Stop 조건 정적 지침서, `source:` 카드 외부 독립 띠 박스)
+  - `data/navigation.json` (`+14/-0`, `ready-to-use` 16개 · `ai-assistant` 14개 평면 구조 유지, 2종 모두 `featured: true`)
+  - `data/page-registry.json` (`+26/-0`, `order: 221`, `222` 등록)
+  - `docs/plans/mental-models-expansion-checklist.md` (`+6/-9`, Phase 3 D-1·D-2·완료 게이트 `[x]` 갱신)
+  - `agent-logs/2026-12-25-gemini-neon/progress-log.md` (본 작업 기록 추가)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 데스크톱·모바일 브라우저 검증 PASS)**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 238`, `Assets: 120`, `Routes: 238`)
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 238 markdown pages and 110 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`de0052b0-8e81-43e7-93ee-b248cb0c8490`, `http://127.0.0.1:4184`, 검증 후 서버 종료):
+    - Desktop `1280×800` & Mobile `390×844` (2개 URL): 사이트 콘솔 오류 `0`건, 가로 오버플로 `0px`, 내부 링크 `21/21` HTTP `200`
+    - `<table class="lesson-table">` 3열 × 10행 정상 렌더링 확인 (데스크톱 `261px/261px/261px`, 모바일 `108px/108px/108px`, raw `| 사고 모델 |` 0건)
+    - `mental-model-diagnosis`: Card 1·2 미리보기 박스 `2`개, `.prompt-item__source` 카드 외부 독립 배치
+    - `mental-model-advisor`: 정적 지침서 미리보기 박스 `0`개, 복사 버튼 `1`개, `.prompt-item__source` 카드 외부 독립 배치
+  - **독립 상위 사후 검증** (`76870623-6953-4fc9-8f24-04c96f98b36e`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, 차단 결함 `0`건, `dist/sitemap.xml` 등록 확인)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · Phase 4 (Track C): `AI와 함께 생각하기` 6코스 신설 완결 (`불확실성 시대의 판단과 전략`, 허브 1 + 9강 + 개념도 10종)
+- **요청 배경**: [mental-models-expansion-checklist.md](../../docs/plans/mental-models-expansion-checklist.md)의 마지막 단계인 Phase 4(Track C)로, Batch 1~3 전체를 연속 실행하여 3부 9강 6코스를 완결. 모든 신규 본문에 `humanize-korean` 규칙을 엄격 적용해 S1 AI 티 패턴 `0`건과 쉽고 자연스러운 문장 톤을 유지.
+- **위험도 및 승인**: 높음 (High, 신규 10개 마크다운 + 10개 WebP 개념도 + `navigation.json` · `page-registry.json` · `references.md` · `thinking-with-ai.md` · 기존 2~5코스 허브 비교표 4곳 · `tests/test_template_engine.py` 동기화) · 사전 `[모델 적합성 점검]` 및 Batch 1~3 설계 보고 후 사용자 명시적 승인("3번으로 하고 에이아이 쓴 글 티를 없애기 위해 스킬을 적용할 것 그리고 쉽고 자연스럽게 읽히는 문장으로 작성할 것") 확인.
+- **변경 파일**:
+  - 신규 마크다운 10종 (`pages/sections/thinking-with-ai/`, `type: static-prompt`, `order: 223`~`232`, `humanize-korean` S1/서식 점검 `0`건):
+    - 허브: `uncertainty-strategy.md` (`불확실성 시대의 판단과 전략 · 덜어내고 확률로 버티는 법`, `featured` 미부여)
+    - 1부: `uncertainty-strategy-occams-razor.md` (`01강`), `uncertainty-strategy-simple-causes.md` (`02강`)
+    - 2부: `uncertainty-strategy-probabilistic.md` (`03강`), `uncertainty-strategy-bayesian.md` (`04강`), `uncertainty-strategy-expected-value.md` (`05강`)
+    - 3부: `uncertainty-strategy-antifragile.md` (`06강`), `uncertainty-strategy-barbell.md` (`07강`), `uncertainty-strategy-power-law.md` (`08강`), `uncertainty-strategy-playbook.md` (`09강`, 5칸 워크시트 포함)
+  - 신규 한국어 개념도 10종 (`assets/images/thinking-with-ai/uncertainty-strategy*/concept.webp`, 모두 `1200×900` WebP, `34.2KB`~`50.8KB`, 잔여 PNG `0`건)
+  - 동기화 및 테스트:
+    - `data/navigation.json`, `data/page-registry.json` (10개 페이지 등록 및 `references` `60건` → `68건` 동기화)
+    - `pages/sections/thinking-with-ai/references.md` (6코스 제작 과정 및 1차 원전 `[61]`~`[68]` 추가, `68건` 반영)
+    - `pages/sections/thinking-with-ai.md` (`여섯 번째 학습 주제` 추가, 빠른 링크 1줄 추가, `68건` 반영)
+    - `pages/sections/thinking-with-ai/{mental-models,metacognition,systems-thinking,thinking-fast-slow}.md` (비교표에 6코스 행 1줄씩 추가)
+    - `tests/test_template_engine.py` (`6코스 · 불확실성 시대의 판단과 전략` 단언 1줄 추가)
+    - `docs/plans/mental-models-expansion-checklist.md` (Phase 4 C-1~C-5 및 완료 게이트 `[x]` 갱신)
+    - `agent-logs/2026-12-25-gemini-neon/progress-log.md` (본 작업 기록 추가)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 데스크톱·모바일 브라우저 검증 PASS)**
+  - **`humanize-korean` S1/서식 자동 점검**: 10개 신규 파일 합계 `0`건 (초기 검출된 `고,` 쉼표 10건 전량 수정 및 JSON 동기화 후 재검증)
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 248`, `Assets: 130`, `Routes: 248`)
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 248 markdown pages and 120 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`851b2de1-47f2-415a-8596-a3cde761fe9c`, `http://127.0.0.1:4185`, 검증 후 서버 종료):
+    - Desktop `1280×800` (6개 URL: `/thinking-with-ai/`, `uncertainty-strategy/`, `occams-razor/`, `bayesian/`, `playbook/`, `references/`): 사이트 콘솔 오류 `0`건, 가로 오버플로 `0px`, 3단 사이드바 `1코스`~`6코스` + `부록` 노출, `6코스` 허브 무배지, 모든 `concept.webp` `1200×900` 로드, `<table class="lesson-table">` 정상 렌더링(raw pipe `<p>` 0건), `.prompt-item__source` 카드 외부 독립 배치, `[61]`~`[68]` 및 내부 링크 전원 HTTP `200`
+    - Mobile `390×844` (`uncertainty-strategy/`, `playbook/`): 가로 오버플로 `0px` (`390/390`), `concept.webp` `323×242`, 표 너비 `324px`, 워크시트·출처 바 줄바꿈 정상
+  - **독립 상위 사후 검증** (`eb6215a9-1c18-4c90-b2bb-920e129da9ee`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, 차단 결함 `0`건, `dist/sitemap.xml` 10/10 등록 확인)
+- **Git 상태**: Phase 3 + Phase 4 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · Phase 2 B-2 후속 완료: 에디토리얼 지식 인포그래픽 샘플 이미지(`example-1.webp`) 추가
+- **요청**: 나노 바나나(`image-generator`)로 오컴의 면도날 3:4 에디토리얼 지식 인포그래픽 샘플 이미지 생성 및 페이지 `preview:` 연결.
+- **변경 파일**:
+  - `assets/images/image-ai/knowledge-card-infographic/example-1.webp` (신규, `864×1152`, `55.9KB`, WebP quality 85)
+  - `pages/sections/image-ai/knowledge-card-infographic.md` (`preview: /assets/images/image-ai/knowledge-card-infographic/example-1.webp` 추가)
+  - `docs/plans/mental-models-expansion-checklist.md` (Phase 2 B-2 `[x]` 완료 갱신)
+- **검증 결과**:
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 248`, `Assets: 131`, `Routes: 248`)
+  - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 248 markdown pages and 121 image assets`)
+  - `dist/image-ai/knowledge-card-infographic/index.html` 내 `example-1.webp` 렌더링 확인
+- **참고**: 작은 도식 라벨 3곳(`단순 실수`→`딘순 실수`, `중복 승인` 미세 뭉침, `핵심 추림`→`핵심 추힘`)에 경미한 한글 획 뭉침이 있음. 추후 교체 원할 시 동일 경로 파일만 덮어쓰면 됨.
+
+
+---
+
+### 2026-12-25 · Phase 2 고도화 (방법 A): 에디토리얼 지식 인포그래픽 프롬프트·샘플 이미지 업그레이드
+- **요청**: 중국어 원본의 고급 인쇄 매거진 톤(신문형 오픈 그리드, 명조/고딕 서체 대비, 이중선 마스트헤드, 이중 링 스탬프, 진한 색 띠 1줄 절제, 9:16 롱 여백)을 방법 A로 반영하고, 새 옵션을 기본값(1순위) + 선택 옵션으로 제공하며 나노 바나나 샘플(`example-1.webp`) 교체.
+- **변경 파일**:
+  - `pages/sections/image-ai/knowledge-card-infographic.md`: 인라인 칩 7개(자유 입력 2 + 콤보 5) 확장, `편집 레이아웃` 기본값(`신문형 오픈 그리드`)·`타이포그래피 무드` 기본값(`명조 제목 + 얇은 고딕 본문`)·`화면 비율` 기본값(`9:16`) 및 고급 매거진 지침·금지 사항 강화
+  - `assets/images/image-ai/knowledge-card-infographic/example-1.webp`: 9:16 신문형 오픈 그리드 샘플로 교체 (`756×1344`, `57.7KB`, WebP quality 85)
+- **검증 결과**:
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 248`, `Assets: 131`, `Routes: 248`)
+  - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 248 markdown pages and 121 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+- **참고**: 작은 도식/푸터 글자 3곳(`북잡한 추측`, `한 문장 요막`, `사고 모텔 가이드`)은 HTTP 503으로 2차 부분 수정을 진행하지 못함. 추후 이미지 생성기 복구 시 교체 가능.
+
+
+---
+
+### 2026-12-25 · Phase 2 샘플 이미지 추가 (`example-2.webp` · ChatGPT 안티프래질 & 바벨 전략)
+- **요청**: 사용자가 업로드한 ChatGPT 생성 9:16 에디토리얼 인포그래픽(모던 차콜·세이지 그린)을 `example-2.webp`로 추가 연결.
+- **변경 파일**:
+  - `assets/images/image-ai/knowledge-card-infographic/example-2.webp` (신규, `900×1600`, `121.5KB`, WebP quality 85)
+  - `pages/sections/image-ai/knowledge-card-infographic.md` (`preview:`에 `example-1.webp, example-2.webp` 연결)
+  - `docs/plans/mental-models-expansion-checklist.md` (B-2 샘플 이미지 2장 기록)
+- **검증 결과**:
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 248`, `Assets: 132`, `Routes: 248`)
+  - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 248 markdown pages and 122 image assets`)
+  - `dist/image-ai/knowledge-card-infographic/index.html` 내 `example-1.webp`, `example-2.webp` 모두 출력 확인

@@ -118,11 +118,11 @@
     - 한글 타이포그래피 가독성 및 오탈자 방지 지침 포함
 
 ### B-2. 예시 이미지 및 동기화·검증
-- [ ] *(후속 보류 - 2026-12-25 이미지 생성 모델 HTTP 503으로 추후 추가)* 샘플 인포그래픽 예시 이미지 1~2장 제작 후 `assets/images/image-ai/knowledge-card-infographic/` 저장
-- [ ] *(후속 보류)* `python3 scripts/optimize_images.py --replace` 실행 (신규 파일만 WebP 변환, 파일당 1MB 이하 확인)
-- [ ] *(후속 보류)* Frontmatter `preview:` 경로 연결 및 실존 확인
+- [x] 샘플 인포그래픽 예시 이미지 2장 제작 및 `assets/images/image-ai/knowledge-card-infographic/` 저장 (`example-1.webp` 나노 바나나 · 오컴의 면도날, `example-2.webp` ChatGPT · 안티프래질 & 바벨 전략)
+- [x] WebP 변환 완료 (품질 85, 최대 1600px 이하, 1MB 미만)
+- [x] Frontmatter `preview:` 경로 연결 및 실존 확인
 - [x] `data/navigation.json`, `data/page-registry.json` 동기화 (`pages/sections/image-ai.md`는 개요 허브로 무변경 확인)
-- [x] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `pytest`, 브라우저 렌더링 점검 완료
+- [x] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `unittest`, 브라우저 렌더링 점검 완료
 
 ---
 
@@ -131,54 +131,51 @@
 > **목적**: 사이트 내 수십 개 사고 모델(기존 1~5코스 + Phase 1 신규 5종) 중 사용자의 현재 고민에 가장 적합한 렌즈 2~3개를 AI가 골라 교차 진단하고, 관련 심화 페이지로 연결하는 허브 프롬프트 제공
 
 ### D-1. 배치 및 유형 확정
-- [ ] **배치 섹션 결정**:
-  - 옵션 1: `ai-assistant` (나만의 AI 만들기 · 프로젝트/스킬 지침서, `markdown-prompt` 또는 `static-prompt`)
-  - 옵션 2: `ready-to-use` (바로 써보기 · 1회용 고민 진단기, `static-prompt` 또는 `prompt-builder`)
-  - 옵션 3: `ready-to-use` 1회용 버전 + `ai-assistant` 상시 파트너 버전 2종 연계
+- [x] **배치 섹션 결정**: 옵션 3 확정 (`ready-to-use` 1회용 교차 진단기 + `ai-assistant` 상시 파트너 지침서 2종 연계)
 
 ### D-2. 콘텐츠 작성 및 동기화·검증
-- [ ] **페이지 작성**: (확정 경로 예: `pages/sections/ai-assistant/mental-model-advisor.md` 또는 `pages/sections/ready-to-use/mental-model-diagnosis.md`)
+- [x] **페이지 작성**: `pages/sections/ready-to-use/mental-model-diagnosis.md` (`order: 221`) 및 `pages/sections/ai-assistant/mental-model-advisor.md` (`order: 222`)
   - **핵심 구성**:
     - 10대 핵심 사고 모델 라우팅 기준표 (상황 유형별 적합 렌즈 매핑: 제1원리, 역방향, 2차적 사고, 오컴의 면도날, 능력 범위, 시스템 사고, 베이즈·기댓값, 안티프래질·바벨, 메타인지·자기 거리두기, 멱법칙)
-    - 1단계 상황 파악(역질문 2~3개) → 2단계 최적 렌즈 2~3개 선정 및 이유 설명 → 3단계 렌즈별 교차 진단 → 4단계 오늘 실행할 작은 검증 행동 1가지 제안
+    - 1단계 상황 파악(핵심 질문 2개) → 2단계 최적 렌즈 2~3개 선정 및 이유 설명 → 3단계 렌즈별 교차 진단 → 4단계 오늘 실행할 작은 검증 행동 1가지 제안
     - 환각 방지 및 AI 동조 경계 지침 포함
     - 사이트 내 관련 `prompt-snippets` 및 `thinking-with-ai` 페이지 링크 안내
-- [ ] `data/navigation.json`, `data/page-registry.json`, 해당 섹션 허브(`.md`) 동기화
-- [ ] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `pytest`, 브라우저 렌더링 점검
+- [x] `data/navigation.json`, `data/page-registry.json` 동기화 (`ready-to-use.md`·`ai-assistant.md`는 개요 허브로 무변경 확인)
+- [x] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `unittest`, 브라우저 렌더링 점검 완료
 
 ---
 
 ## Phase 4 · Track C: `thinking-with-ai` 6코스 신설 (허브 1 + 9강)
 
-> **가칭**: `6코스 · 불확실성 시대의 판단과 전략`  
+> **코스명**: `6코스 · 불확실성 시대의 판단과 전략`  
 > **참고 패턴**: `thinking-with-ai` 2코스(`mental-models`), 4코스(`systems-thinking`), 5코스(`thinking-fast-slow`) 구조와 톤 통일
 
 ### C-1. 코스 설계 및 허브
-- [ ] **코스 구조·슬러그·학습 흐름 확정**: 1~5코스와의 중복 최소화 및 연결 지도 설계
-- [ ] **6코스 허브 작성**: `pages/sections/thinking-with-ai/uncertainty-strategy.md` (`/thinking-with-ai/uncertainty-strategy/`)
+- [x] **코스 구조·슬러그·학습 흐름 확정**: 1~5코스와의 중복 최소화 및 연결 지도 설계
+- [x] **6코스 허브 작성**: `pages/sections/thinking-with-ai/uncertainty-strategy.md` (`/thinking-with-ai/uncertainty-strategy/`)
   - 코스 개요, 3부 로드맵 표, 1~5코스와의 차이, 각 강별 학습 목표 및 연계 한 스푼 매핑
 
 ### C-2. 1부 · 덜어내고 본질만 남기기 (01~02강)
-- [ ] **01강**: `uncertainty-strategy-occams-razor.md` - 복잡한 계획이 무너지는 이유와 오컴의 면도날
-- [ ] **02강**: `uncertainty-strategy-simple-causes.md` - 음모 대신 실수와 구조부터 보기 (한론의 면도날과 감산 점검)
+- [x] **01강**: `uncertainty-strategy-occams-razor.md` - 복잡한 계획이 무너지는 이유와 오컴의 면도날
+- [x] **02강**: `uncertainty-strategy-simple-causes.md` - 음모보다 실수와 구조부터 보기 (한론의 면도날과 감산 점검)
 
 ### C-3. 2부 · 확률로 생각하고 증거로 고치기 (03~05강)
-- [ ] **03강**: `uncertainty-strategy-probabilistic.md` - 된다·안 된다 대신 확률로 말하기
-- [ ] **04강**: `uncertainty-strategy-bayesian.md` - 새 증거가 들어올 때 판단 고치기 (베이즈 업데이트)
-- [ ] **05강**: `uncertainty-strategy-expected-value.md` - 승률×손익비(기댓값)와 운·과정 분리하기 (결과 편향)
+- [x] **03강**: `uncertainty-strategy-probabilistic.md` - 된다·안 된다 대신 확률로 말하기
+- [x] **04강**: `uncertainty-strategy-bayesian.md` - 새 증거가 들어올 때 판단 고치기 (베이즈 업데이트)
+- [x] **05강**: `uncertainty-strategy-expected-value.md` - 승률×손익비(기댓값)와 운·과정 분리하기 (결과 편향)
 
 ### C-4. 3부 · 흔들림을 기회로 바꾸는 전략 (06~09강)
-- [ ] **06강**: `uncertainty-strategy-antifragile.md` - 버티는 것(강건함)을 넘어 흔들릴수록 강해지기 (안티프래질)
-- [ ] **07강**: `uncertainty-strategy-barbell.md` - 90/10 바벨 전략과 손실 제한·상방 무한 실험 설계
-- [ ] **08강**: `uncertainty-strategy-power-law.md` - 평균의 세계 vs 멱법칙의 세계, 약점 보완 대신 강점 집중
-- [ ] **09강**: `uncertainty-strategy-playbook.md` - 내 일·학습의 불확실성 전략 지도 한 장 완성 (종합 워크시트 + AI 코치)
+- [x] **06강**: `uncertainty-strategy-antifragile.md` - 버티는 것(강건함)을 넘어 흔들릴수록 강해지기 (안티프래질)
+- [x] **07강**: `uncertainty-strategy-barbell.md` - 90/10 바벨 전략과 손실 제한·상방 무한 실험 설계
+- [x] **08강**: `uncertainty-strategy-power-law.md` - 평균의 세계 vs 멱법칙의 세계, 약점 보완 대신 강점 집중
+- [x] **09강**: `uncertainty-strategy-playbook.md` - 내 일·학습의 불확실성 전략 지도 한 장 완성 (종합 워크시트 + AI 코치)
 
 ### C-5. 부록·허브 동기화 및 전체 검증
-- [ ] `pages/sections/thinking-with-ai/references.md`에 6코스 1차 참고 문헌 추가 및 총 건수 갱신
-- [ ] `pages/sections/thinking-with-ai.md` 메인 섹션 허브에 6코스 카드·설명 추가
-- [ ] `data/navigation.json`, `data/page-registry.json` 전체 10개 페이지 동기화
-- [ ] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `pytest` 통과
-- [ ] 브라우저로 6코스 허브·사이드바 코스 아코디언·표/카드 레이아웃 전수 점검
+- [x] `pages/sections/thinking-with-ai/references.md`에 6코스 1차 참고 문헌 추가 및 총 건수 갱신 (`60건` → `68건`)
+- [x] `pages/sections/thinking-with-ai.md` 메인 섹션 허브에 6코스 카드·설명 추가
+- [x] `data/navigation.json`, `data/page-registry.json` 전체 10개 페이지 동기화 (`order: 223`~`232`)
+- [x] `python3 scripts/audit_prompts.py`, `python3 scripts/build.py`, `unittest` 통과
+- [x] 브라우저로 6코스 허브·사이드바 코스 아코디언·표/카드 레이아웃 전수 점검
 
 ---
 
@@ -188,5 +185,5 @@
 
 - [x] **Phase 1 완료 게이트**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `progress-log.md` 기록
 - [x] **Phase 2 완료 게이트 (페이지 완성·샘플 이미지 추후 추가)**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `progress-log.md` 기록 *(샘플 WebP 이미지는 B-2 후속 항목으로 추적)*
-- [ ] **Phase 3 완료 게이트**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `progress-log.md` 기록
-- [ ] **Phase 4 완료 게이트**: `audit_prompts.py` + `build.py` + `pytest` + 브라우저 점검 + `references.md` 갱신 + `progress-log.md` 기록
+- [x] **Phase 3 완료 게이트**: `audit_prompts.py` + `build.py` + `unittest` + 브라우저 점검 + `progress-log.md` 기록
+- [x] **Phase 4 완료 게이트**: `audit_prompts.py` + `build.py` + `unittest` + 브라우저 점검 + `references.md` 갱신 + `progress-log.md` 기록

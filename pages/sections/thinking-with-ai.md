@@ -233,6 +233,26 @@ MIT 시스템 다이내믹스 연구자 도넬라 메도스(Donella H. Meadows)�
 
 ---
 
+# 여섯 번째 학습 주제
+
+## 불확실성 시대의 판단과 전략 · 덜어내고 확률로 버티는 법
+
+복잡한 가정을 덜어내고 확률로 판단하며 흔들림을 기회로 바꾸는 실전 사고 전략
+
+오컴의 면도날, 베이즈 업데이트, 기댓값, 안티프래질과 바벨 전략, 멱법칙을 일상과 업무, AI 대화에 바로 적용할 수 있게 3부 9강으로 엮었습니다.
+
+- 전제가 늘어날수록 계획은 왜 예상보다 쉽게 무너질까요?
+- 흑백 단정 대신 확률과 손익비로 생각하면 선택이 어떻게 달라질까요?
+- 안전판을 지키면서 작은 비대칭 실험과 강점 집중으로 돌파하는 법은 무엇일까요?
+
+한국어 개념도와 AI 실습 프롬프트, 마지막 한 장 전략 지도 워크시트로 불확실한 선택을 차분하게 정리합니다.
+
+[불확실성 시대의 판단과 전략 학습 시작하기 →](/thinking-with-ai/uncertainty-strategy/)
+
+**미래를 맞히라고 AI를 다그치지 마세요. 덜어낼 가정과 버틸 수 있는 실험부터 함께 설계하세요.**
+
+---
+
 # 필요한 질문만 바로 골라 쓰려면
 
 - [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/)로 뒤섞인 생각을 정리하세요.
@@ -240,7 +260,8 @@ MIT 시스템 다이내믹스 연구자 도넬라 메도스(Donella H. Meadows)�
 - [계획의 안전마진 점검하기 · 안전마진](/prompt-snippets/margin-of-safety/)으로 계획과 AI 답변의 오류에 대비하세요.
 - [여러 편향이 겹쳤는지 멈춰 보기 · 롤라팔루자 점검](/prompt-snippets/lollapalooza-check/)으로 성급한 결정을 멈추세요.
 - [앵커링 걷어내기](/prompt-snippets/anchoring-reset/), [외부 관점과 기준율](/prompt-snippets/outside-view-baserate/), [프레이밍 뒤집기](/prompt-snippets/framing-flip/)로 숫자·일정·표현의 착시를 걸러 내세요.
+- [오컴의 면도날](/prompt-snippets/occams-razor/), [베이즈 업데이트 & 기댓값](/prompt-snippets/bayesian-expected-value/), [안티프래질 & 바벨 전략](/prompt-snippets/antifragile-barbell/), [멱법칙 & 강점 집중 전략](/prompt-snippets/power-law-focus/)으로 불확실한 선택을 점검하세요.
 
 ---
 
-[이 학습 공간의 제작 배경과 참고 문헌 60건 보기](/thinking-with-ai/references/)
+[이 학습 공간의 제작 배경과 참고 문헌 68건 보기](/thinking-with-ai/references/)

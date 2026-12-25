@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 60건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 68건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -54,6 +54,13 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 - **1차 저서·논문 중심 구성**: 대니얼 카너먼의 《Thinking, Fast and Slow》(2011)와 아모스 트버스키와의 공동 논문(1974·1979·1981·1983), 프레더릭(2005)·애쉬(1946)·슈트락 외(1988)·엥글리히 외(2006)·리히텐슈타인 외(1978)·쿠란·선스타인(1999)·슈바르츠 외(1991)·피쇼프·베이스(1975)·카너먼·크네치·탈러(1990)·맥닐 외(1982)·카너먼 외(1993)·레델마이어·카너먼(1996)·슈케이드·카너먼(1998) 원전을 바탕으로 3부 10강(1부 빠른 생각의 작동 원리, 2부 숫자·확률·계획의 착시, 3부 선택과 기억을 흔드는 틀)으로 체계화했습니다.
 - **실험 개념도와 AI 점검 프롬프트 연계**: 배트와 공, 애쉬 6단어 순서, 질문 대체, 룰렛·주사위 앵커링, 린다 벤다이어그램, 평균 회귀·산점도, 교과서 계획 오류, 전망 이론 가치 곡선, 폐암 프레이밍, 찬물 피크-엔드·초점 착각을 한국어 개념도로 제작하고, 바로 복사해 쓰는 연계 프롬프트 한 스푼 4종과 기존 편향·사전 부검·의사결정 일지 페이지를 상호 연결했습니다.
+
+## 여섯 번째 수업 ‘불확실성 시대의 판단과 전략’ 제작 과정
+
+여섯 번째 수업은 정보가 부족하고 앞날을 단정하기 어려운 현실에서 덜어내기, 확률로 고치기, 흔들림을 기회로 바꾸는 전략을 일상 눈높이로 익히기 위해 1차 문헌을 교육용으로 재구성했습니다.
+
+- 1차 원전 중심 구성: 윌리엄 오컴의 검약 원리, 로버트 한론(1980)의 한론의 면도날, 필립 테틀록·댄 가드너의 《Superforecasting》(2015), 토머스 베이즈(1763)의 확률 갱신 논문, 애니 듀크의 《Thinking in Bets》(2018), 나심 니콜라스 탈레브의 《The Black Swan》(2007)·《Antifragile》(2012), 빌프레도 파레토(1896)와 크리스 앤더슨의 《The Long Tail》(2006)을 바탕으로 3부 9강으로 구성했습니다.
+- 개념도와 한 장 전략 지도: 각 강마다 한국어 개념도 WebP(1200×900)를 제작하고, 09강에는 1~8강 핵심 원리를 바로 채워 쓰는 5칸 워크시트와 AI 프롬프트를 담았습니다.
 
 ## 콘텐츠 재구성 안내
 
@@ -206,6 +213,24 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 [60] David A. Schkade & Daniel Kahneman (1998). Does Living in California Make People Happy? A Focusing Illusion in Judgments of Life Satisfaction. Psychological Science, 9(5), 340-346. 캘리포니아 vs 중서부 초점 착각(Focusing Illusion) 실험 원전.
 
+## 여섯 번째 수업 ‘불확실성 시대의 판단과 전략’ 참고 자료
+
+[61] William of Ockham (14세기). Summa Logicae · Ordinatio. 꼭 필요하지 않다면 가정을 늘리지 않는 검약 원리(오컴의 면도날).
+
+[62] Robert J. Hanlon · Arthur Bloch (1980). Murphy's Law Book Two. 실수나 부주의로 설명되는 일에 악의를 덧씌우지 않는 한론의 면도날.
+
+[63] Philip E. Tetlock & Dan Gardner (2015). Superforecasting: The Art and Science of Prediction. Crown. 흑백 단정 대신 확률 범위로 예측하고 조금씩 수정하는 슈퍼예측 연구.
+
+[64] Thomas Bayes (1763). An Essay towards solving a Problem in the Doctrine of Chances. Philosophical Transactions of the Royal Society, 53, 370-418. 새 증거로 기존 확률을 수정하는 베이즈 업데이트 원전.
+
+[65] Annie Duke (2018). Thinking in Bets: Making Smarter Decisions When You Don't Have All the Facts. Portfolio. 기댓값 사고와 결과 편향(Resulting) 구분.
+
+[66] Nassim Nicholas Taleb (2012). Antifragile: Things That Gain from Disorder. Random House. 취약함·강건함·안티프래질 구분과 90/10 바벨 전략 원전.
+
+[67] Nassim Nicholas Taleb (2007). The Black Swan: The Impact of the Highly Improbable. Random House. 평균의 세계(Mediocristan)와 극값의 세계(Extremistan) 구분.
+
+[68] Vilfredo Pareto (1896). Cours d'économie politique. · Chris Anderson (2006). The Long Tail. Hyperion. 편중 분포와 롱테일·멱법칙 탐색 원전.
+
 ---
 
-[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/) · [메타인지 전체 목차](/thinking-with-ai/metacognition/) · [시스템 사고 전체 목차](/thinking-with-ai/systems-thinking/) · [빠른 생각, 느린 생각 전체 목차](/thinking-with-ai/thinking-fast-slow/)
+[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/) · [메타인지 전체 목차](/thinking-with-ai/metacognition/) · [시스템 사고 전체 목차](/thinking-with-ai/systems-thinking/) · [빠른 생각, 느린 생각 전체 목차](/thinking-with-ai/thinking-fast-slow/) · [불확실성 시대의 판단과 전략 전체 목차](/thinking-with-ai/uncertainty-strategy/)
