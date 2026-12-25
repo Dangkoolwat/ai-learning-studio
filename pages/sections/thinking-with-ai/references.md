@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 68건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 75건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -230,6 +230,22 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 [67] Nassim Nicholas Taleb (2007). The Black Swan: The Impact of the Highly Improbable. Random House. 평균의 세계(Mediocristan)와 극값의 세계(Extremistan) 구분.
 
 [68] Vilfredo Pareto (1896). Cours d'économie politique. · Chris Anderson (2006). The Long Tail. Hyperion. 편중 분포와 롱테일·멱법칙 탐색 원전.
+
+## AI 활용·학습·동조 편향 최신 실증 연구 (메타인지 보강 참고 자료)
+
+[69] Sharon Bertsch, Bryan J. Pesta, Richard Wiscott & Mark A. McDaniel (2007). The Generation Effect: A Meta-Analytic Review. Memory & Cognition, 35(2), 201-210. 생성 효과 86편 메타분석(d=0.40).
+
+[70] Hamsa Bastani, Osbert Bastani, Alp Sungu et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122. 일반 챗봇(+48% 연습, -17% 무AI 시험) vs 가이드형 AI 튜터(+127% 연습) 현장 실험.
+
+[71] Nataliya Kosmyna et al. (2025). Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task. MIT Media Lab. arXiv:2506.08872 (프리프린트). 54명 에세이 작성 실험 및 인지 부채 분석(동료 심사 전 프리프린트).
+
+[72] Hao-Ping (Hank) Lee, Advait Sarkar, Lev Tankelevitch et al. (2025). The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers. CHI '25, Article 1121. Microsoft Research · CMU 지식노동자 319명·936건 설문 분석.
+
+[73] Judy Hanwen Shen & Alex Tamkin (2026). How AI Impacts Skill Formation. Anthropic. arXiv:2601.20245. 소프트웨어 엔지니어 52명 무작위 대조 실험(AI 상호작용 패턴별 학습 보존 차이).
+
+[74] Myra Cheng, Cinoo Lee, Pranav Khadpe et al. (2026). Sycophantic AI decreases prosocial intentions and promotes dependence. Science. 11개 모델의 동조 편향(사람 대비 약 49~50% 더 빈번한 긍정)과 사용자 의존 연구.
+
+[75] OECD (2026). OECD Digital Education Outlook 2026. OECD Publishing. 교육적 설계 없는 AI 위임의 단기 성과 착시와 학습자 주도성 유지 지침.
 
 ---
 
