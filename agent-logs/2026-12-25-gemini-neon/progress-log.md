@@ -548,3 +548,39 @@
   - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
   - 브라우저 검증 (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8782`, 검증 후 서버 종료): 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 3열×3행 표 및 스타일 A 볼드 강조 3곳·`✦` 정상 렌더링, `.prompt-item__source` 카드 외부 독립 렌더링 확인
+
+
+---
+
+### 2026-12-25 · 프롬프트 한 스푼 (`🧭 아이디어 & 판단`) 미보유 4개 사고법 보강
+- **요청 배경 및 승인**: X 게시물(`https://x.com/blockbelle/status/2136155228785283115`, "10 highest forms of intelligence") 분석 결과 기존 보유 6종을 제외한 미보유 4개 사고법만 선별 보강 결정. 사전 보고 후 사용자 명시적 승인 및 `humanize-korean` 윤문 적용 지시 확인하여 실행.
+- **위험도**: 중간 (Medium) - 공통 템플릿·CSS·JS·빌드 코드 무변경
+- **변경 파일 (신규 4개 + 수정 3개 + 로그 1개)**:
+  - 신규 `pages/sections/prompt-snippets/` 4종 (1차 문헌 출처 기재 · `humanize-korean` 도입부 윤문 · 1번 정적 한 줄 + 2·3번 인라인 칩 · `source:` 독립 띠 박스):
+    - `janusian-thinking.md` (`야누스적 사고: 상반된 두 생각을 동시에 품기`, Albert Rothenberg 1971·1979)
+    - `negative-capability.md` (`부정적 수용력: 성급히 결론 내리지 않고 버티기`, John Keats 1817)
+    - `lateral-thinking.md` (`수평적 사고: 정면 대신 옆길로 문제 풀기`, Edward de Bono 1967·1970)
+    - `beginners-mind.md` (`초심으로 다시 보기: 익숙한 것을 처음 보듯 살피기`, Shunryu Suzuki 1970)
+  - 메타데이터·허브 동기화: `data/navigation.json` (`+28`), `data/page-registry.json` (`+52`, `order` `211`~`214`), `pages/sections/prompt-snippets.md` (`+1/-1`, `🧭 아이디어 & 판단` 가이드맵 링크 추가)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 브라우저 데스크톱·모바일 교차 검증)**
+  - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 230`, `Assets: 120`, `Routes: 230`)
+  - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 230 markdown pages and 110 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`55f625da-474b-4217-a67d-66d39bb7c5e2`, `http://127.0.0.1:4179`, 검증 후 서버 종료):
+    - 5개 페이지(`/prompt-snippets/` + 신규 4종) 데스크톱(`1280×800`)·모바일(`390×844` 스팟 체크) 모두 앱 콘솔 오류 `0`건, 가로 오버플로 `0px`, 내부 링크 전원 HTTP `200`
+    - 1번 정적 프롬프트 미리보기 미노출, 2·3번 콤보/텍스트 칩 실시간 미리보기 반영, 드롭다운 내 `자유 입력`/`직접 입력` 0건, `.prompt-item__source` 카드 외부(`DIV.page-body`) 독립 렌더링, 잔여 리터럴 마크다운 `0`건 확인
+  - **독립 상위 사후 검증** (`a3288555-b8df-409f-9c64-6c2bcb78efa0`, Independent Higher-Tier): **PASS** (요구사항 구현 `Yes`, 회귀/빌드 무결성 `Yes`, Scope Lock `Yes`, 도입부 S1 AI 티 패턴 0건)
+- **[차기 참고 메모] (비차단)**:
+  - `pages/sections/prompt-snippets/beginners-mind.md` 61행 추가 프롬프트 소개 문구의 "5가지 질문"을 실제 본문 항목 수(3가지)에 맞춰 조정 가능.
+  - `pages/sections/prompt-snippets/lateral-thinking.md` 40행 대표 프롬프트 소개 문구의 "세 가지 옆길"을 실제 드롭다운 옵션 수(4가지)에 맞춰 조정 가능.
+  - 프롬프트 코드블록 내부 `~에 대해` 표현 2건(`negative-capability.md` 47행, `lateral-thinking.md` 68행) 추후 다듬기 참고.
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+- **후속 보강 (2026-12-25 · 사용자 승인 "추가해줘.")**:
+  - `pages/sections/prompt-snippets/janusian-thinking.md`: 도입부에 정(正)·반(反)·합(合) 변증법과 야누스적 사고의 출발점 차이(순차적 반박·통합 vs 동시 유지·제3의 길) 3문장 반영 (`humanize-korean` S1 0건)
+  - `pages/sections/prompt-snippets/lateral-thinking.md` (40행), `pages/sections/prompt-snippets/beginners-mind.md` (61행): 비차단 참고 메모의 개수 표기 2건(네 가지 옆길, 3단계 질문) 일치 보정
+  - 재검증: `python3 scripts/build.py` / `--check` (`Pages: 230`, Exit `0`), `python3 scripts/audit_prompts.py` (Exit `0`), `python3 -m unittest discover -s tests` (`Ran 97 tests`, `OK`), 독립 상위 사후 검증 (`22b76f46-1a67-4b8a-babe-58a5323a26e0`): **PASS** (`dist/` 정적 HTML 3건 일치 확인)
+- **추가 문구 정리 (2026-12-25 · 사용자 승인 "진행")**:
+  - `pages/sections/prompt-snippets/negative-capability.md` (48행): `아래 고민에 대해` → `아래 고민은`
+  - `pages/sections/prompt-snippets/lateral-thinking.md` (70행): `아래 주제에 대해` → `아래 주제를 놓고`
+  - 재검증: `python3 scripts/build.py` (`Pages: 230`, Exit `0`), `python3 scripts/audit_prompts.py` (Exit `0`), `python3 -m unittest discover -s tests` (`Ran 97 tests`, `OK (skipped=3)`) — `[차기 참고 메모]` 3건 모두 반영 완료

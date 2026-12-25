@@ -668,6 +668,34 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-janusian-thinking",
+          "label": "야누스적 사고: 상반된 두 생각을 동시에 품기",
+          "description": "서로 반대되는 두 생각 중 하나를 성급히 고르지 않고 둘 다 참이라고 놓고, 양쪽을 함께 만족시키는 제3의 해결책을 찾습니다. (야누스적 사고 / Janusian Thinking)",
+          "route": "/prompt-snippets/janusian-thinking/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-negative-capability",
+          "label": "부정적 수용력: 성급히 결론 내리지 않고 버티기",
+          "description": "답이 확실하지 않은 상황에서 조급하게 결론을 정하지 않고, 아직 모르는 빈칸과 열린 가설을 유지한 채 더 나은 판단 근거를 모읍니다. (부정적 수용력 / Negative Capability)",
+          "route": "/prompt-snippets/negative-capability/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-lateral-thinking",
+          "label": "수평적 사고: 정면 대신 옆길로 문제 풀기",
+          "description": "익숙한 정면 해결법이 막혔을 때 당연하게 깔린 전제를 비틀어, 예상치 못한 우회로와 새로운 진입구를 찾습니다. (수평적 사고 / Lateral Thinking)",
+          "route": "/prompt-snippets/lateral-thinking/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-beginners-mind",
+          "label": "초심으로 다시 보기: 익숙한 것을 처음 보듯 살피기",
+          "description": "원래 그렇다는 습관과 익숙함 때문에 놓친 불편·비효율·기회를, 이 일을 난생처음 접하는 초보자의 눈으로 다시 발견합니다. (초심 / Beginner's Mind · Shoshin)",
+          "route": "/prompt-snippets/beginners-mind/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
           "id": "prompt-snippets-pareto-priority",
           "label": "파레토 80/20: 가장 중요한 일부터 추리기",
           "description": "할 일과 아이디어 중 가장 중요한 핵심 20%부터 먼저 추려내기 (파레토 법칙 / Pareto Principle)",
