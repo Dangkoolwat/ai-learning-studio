@@ -7,6 +7,7 @@ from core.navigation import load_navigation
 from core.page_registry import load_page_registry
 from core.template_engine import (
     build_body_class,
+    build_navigation_items_html,
     load_approved_templates,
     render_placeholder_template,
     route_href_for_output,
@@ -53,6 +54,36 @@ class TemplateEngineTests(unittest.TestCase):
             replacements={"title": "World"},
         )
         self.assertEqual(rendered, "Hello World!")
+
+    def test_course_navigation_renders_nested_courses_and_preserves_other_sections(self) -> None:
+        """Verify thinking-with-ai renders nested course groups while non-course sections stay flat."""
+        dist_root = self.repo_root / "dist"
+        active_page = next(p for p in self.registry.pages if p.id == "thinking-with-ai-metacognition-overview")
+        output_path = dist_root / "thinking-with-ai" / "metacognition-overview" / "index.html"
+        html = build_navigation_items_html(
+            current_page=active_page,
+            registry=self.registry,
+            navigation=self.nav_data,
+            current_output_path=output_path,
+            dist_root=dist_root,
+        )
+        self.assertIn('<li class="sub-nav-course-item is-course-active">', html)
+        self.assertIn('<span class="sub-nav-course-title">1코스 · 제1원리 사고법</span>', html)
+        self.assertIn('<span class="sub-nav-course-title">2코스 · 멘탈 모델</span>', html)
+        self.assertIn('<span class="sub-nav-course-title">3코스 · 메타인지</span>', html)
+        self.assertIn('<span class="sub-nav-course-title">4코스 · 시스템 사고</span>', html)
+        self.assertIn('<ul class="sub-nav-course-list">', html)
+        self.assertIn("sub-nav-course-overview", html)
+        self.assertIn('<li class="sub-nav-standalone-item">', html)
+        thinking_section = next(s for s in self.nav_data.sections if s.id == "thinking-with-ai")
+        expected_course_count = len({item.course for item in thinking_section.items if item.course})
+        self.assertEqual(html.count('<li class="sub-nav-course-item is-course-active">'), 1)
+        self.assertEqual(html.count('<li class="sub-nav-course-item">'), expected_course_count - 1)
+
+        # Verify non-course sections do not render course containers or data-lesson-groups.
+        image_section_start = html.index("이미지 만들기")
+        self.assertNotIn("sub-nav-course-item", html[image_section_start:])
+        self.assertNotIn("data-lesson-groups", html[image_section_start:])
 
 
 if __name__ == "__main__":

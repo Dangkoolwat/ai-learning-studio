@@ -60,9 +60,40 @@ function highlightText(element, query) {
   if (after) element.appendChild(document.createTextNode(after));
 }
 
-// Keep all lesson links in the static HTML. Only multi-lesson groups need a toggle.
+// Keep all lesson links in the static HTML. Support nested course toggles and multi-lesson part toggles.
 function initLessonGroups(navigation) {
   const groups = [];
+
+  navigation.querySelectorAll("[data-lesson-groups] .sub-nav-course-item").forEach((courseItem, cIndex) => {
+    const header = courseItem.querySelector(".sub-nav-course-header");
+    const title = header?.querySelector(".sub-nav-course-title");
+    const list = courseItem.querySelector(".sub-nav-course-list");
+    if (!header || !title || !list) return;
+
+    const listId = `course-group-${cIndex}-list`;
+    list.id = listId;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "course-group-toggle";
+    button.setAttribute("aria-controls", listId);
+    button.append(title);
+    header.append(button);
+
+    let expanded = courseItem.classList.contains("is-course-active");
+    const update = (searching) => {
+      const open = searching || expanded;
+      button.disabled = searching;
+      button.setAttribute("aria-expanded", String(open));
+      list.hidden = !open;
+    };
+    button.addEventListener("click", () => {
+      expanded = !expanded;
+      update(false);
+    });
+    update(false);
+    groups.push(update);
+  });
+
   navigation.querySelectorAll("[data-lesson-groups] .sub-nav-group-header").forEach((header, index) => {
     const lessons = [];
     for (let el = header.nextElementSibling; el?.matches(".sub-navigation-item"); el = el.nextElementSibling) {
@@ -186,21 +217,32 @@ export function initNavigation() {
       navigation.classList.toggle("is-searching", isSearching);
       updateGroups(isSearching);
 
-      navItems.forEach((item) => {
-        const mainLink = item.querySelector(".navigation-link");
-        const mainMatches = mainLink.textContent.toLowerCase().includes(query);
-        mainLink.querySelectorAll(".nav-label, .nav-description").forEach((label) => highlightText(label, query));
-
-        let anyMatch = false;
+      const filterRows = (rows, forceMatch) => {
+        let matchedAny = false;
         let group = null;
         let groupMatches = false;
-        const list = item.querySelector(".sub-navigation-list");
-        for (const row of list?.children ?? []) {
+        for (const row of rows) {
+          if (row.classList.contains("sub-nav-course-item")) {
+            group = null;
+            groupMatches = false;
+            const courseTitle = row.querySelector(".sub-nav-course-title");
+            const courseList = row.querySelector(".sub-nav-course-list");
+            const courseTextMatches = Boolean(courseTitle && courseTitle.textContent.toLowerCase().includes(query));
+            highlightText(courseTitle, isSearching && courseTextMatches ? query : "");
+            const childMatched = filterRows(courseList?.children ?? [], isSearching && courseTextMatches);
+            const courseVisible = !isSearching || courseTextMatches || childMatched;
+            row.classList.toggle("nav-item--hidden", !courseVisible);
+            if (courseVisible) {
+              matchedAny = true;
+            }
+            continue;
+          }
           if (row.classList.contains("sub-nav-group-header")) {
             group = row;
-            groupMatches = group.textContent.toLowerCase().includes(query);
-            highlightText(group.querySelector(".sub-nav-group-title"), groupMatches ? query : "");
-            group.classList.toggle("nav-item--hidden", isSearching);
+            const groupTextMatches = group.textContent.toLowerCase().includes(query);
+            groupMatches = forceMatch || groupTextMatches;
+            highlightText(group.querySelector(".sub-nav-group-title"), isSearching && groupTextMatches ? query : "");
+            group.classList.toggle("nav-item--hidden", isSearching && !forceMatch);
             continue;
           }
           if (row.classList.contains("sub-nav-standalone-item")) {
@@ -208,14 +250,25 @@ export function initNavigation() {
             groupMatches = false;
           }
           const label = row.querySelector(".sub-nav-label");
-          const matches = groupMatches || row.textContent.toLowerCase().includes(query);
+          const rowTextMatches = row.textContent.toLowerCase().includes(query);
+          const matches = forceMatch || groupMatches || rowTextMatches;
           row.classList.toggle("nav-item--hidden", !matches);
-          highlightText(label, matches ? query : "");
+          highlightText(label, isSearching && rowTextMatches ? query : "");
           if (matches) {
             group?.classList.remove("nav-item--hidden");
-            anyMatch = true;
+            matchedAny = true;
           }
         }
+        return matchedAny;
+      };
+
+      navItems.forEach((item) => {
+        const mainLink = item.querySelector(".navigation-link");
+        const mainMatches = mainLink.textContent.toLowerCase().includes(query);
+        mainLink.querySelectorAll(".nav-label, .nav-description").forEach((label) => highlightText(label, query));
+
+        const list = item.querySelector(".sub-navigation-list");
+        const anyMatch = filterRows(list?.children ?? [], false);
         item.classList.toggle("nav-item--hidden", !mainMatches && !anyMatch);
       });
 

@@ -20,6 +20,7 @@ class NavigationSubItem:
     label: str
     description: str
     route: str
+    course: str | None = None
     group: str | None = None
     featured: bool = False
 
@@ -30,6 +31,8 @@ class NavigationSubItem:
             "description": self.description,
             "route": self.route,
         }
+        if self.course is not None:
+            payload["course"] = self.course
         if self.group is not None:
             payload["group"] = self.group
         if self.featured:
@@ -241,7 +244,7 @@ def load_navigation(data_dir: Path) -> NavigationData:
                     data_file=navigation_path,
                 )
 
-            item_allowed_keys = {"id", "label", "description", "route", "group", "featured"}
+            item_allowed_keys = {"id", "label", "description", "route", "course", "group", "featured"}
             item_unexpected = set(item_data) - item_allowed_keys
             required_keys = {"id", "label", "description", "route"}
             item_missing = required_keys - set(item_data)
@@ -288,6 +291,15 @@ def load_navigation(data_dir: Path) -> NavigationData:
                 field="description",
             )
 
+            course_val = item_data.get("course")
+            if course_val is not None:
+                _require_section_text(
+                    course_val,
+                    message=f"navigation sub-item course must be a non-empty string for item: {item_id}",
+                    navigation_path=navigation_path,
+                    field="course",
+                )
+
             group_val = item_data.get("group")
             if group_val is not None:
                 _require_section_text(
@@ -328,6 +340,7 @@ def load_navigation(data_dir: Path) -> NavigationData:
                     label=item_data["label"],
                     description=item_data["description"],
                     route=route,
+                    course=course_val,
                     group=group_val,
                     featured=featured_val,
                 )

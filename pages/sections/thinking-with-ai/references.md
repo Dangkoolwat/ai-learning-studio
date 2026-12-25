@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 16건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 32건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -33,6 +33,20 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 - **1차 원전 중심 구성**: 멍거의 1994년 USC 경영대학원 강연, 1995년 하버드 로스쿨 강연(2005년 개정), 워런 버핏의 1996년 주주서한, 벤저민 그레이엄의 《현명한 투자자》를 바탕으로 핵심 9가지 사고 틀을 정리했습니다.
 - **일상·AI 시대 사례 적용**: 투자 전문 용어를 걷어내고 홈쇼핑 생방송, 온라인 고가 강의 결제, 프로젝트 일정·예산 관리, AI 답변 오류 대비 등 한국 독자가 바로 공감할 사례와 실습 프롬프트를 새로 작성했습니다.
 - **프롬프트 한 스푼 상호 연결**: 각 강의에서 배운 개념을 단발성으로 바로 써먹을 수 있도록 `프롬프트 한 스푼`의 관련 페이지와 연결했습니다.
+
+## 세 번째 수업 ‘메타인지 · 내 생각을 바라보는 힘’ 제작 과정
+
+세 번째 수업은 AI의 매끄러운 요약과 답변 앞에서 생기는 ‘안다는 착각’을 점검하기 위해, 인지심리학 1차 논문을 AI 입문자 눈높이로 재구성했습니다.
+
+- **1차 논문 중심 구성**: 존 플라벨(1979)의 메타인지 모니터링·조절 모형, 로버트 비요크(1994)의 바람직한 어려움, 코리아트·비요크(2005)의 유창성 착각, 크루거·더닝(1999)의 초입 과신 연구(1부), 로젠블리트·카일(2002)의 설명 깊이의 착각, 오수벨(1968)의 유의미 학습, 리히텐슈타인·피쇼프·필립스(1982)의 확신도 보정 연구(2부), 그리고 AI 동조 편향([10])·인지 위임(2016)·자기조절학습(2002) 연구(3부)를 3부 9강으로 체계화했습니다.
+- **개념도 인포그래픽 및 AI 점검 실습**: 추상적인 심리학 개념을 한눈에 파악할 수 있도록 각 강의마다 한국어 개념도를 직접 제작하고, 바로 복사해 쓰는 AI 점검 프롬프트를 붙였습니다.
+
+## 네 번째 수업 ‘시스템 사고 · 얽힌 구조 읽기’ 제작 과정
+
+네 번째 수업은 눈앞의 증상만 덮다가 문제가 되풀이되는 구조를 이해하기 위해, 시스템 사고 분야의 고전 1차 저서를 AI 입문자 눈높이로 재구성했습니다.
+
+- **1차 저서 중심 구성**: 도넬라 메도스의 《Thinking in Systems: A Primer》(2008)와 《Leverage Points》(1999), 피터 센게의 《The Fifth Discipline》(1990), 마이클 굿맨의 빙산 모델(2002), 개릿 하딘의 《The Tragedy of the Commons》(1968) 원전을 바탕으로 3부 9강(1부 연결·흐름, 2부 지연·함정, 3부 지렛대·파급효과·시스템 지도)으로 체계화했습니다.
+- **시각 개념도와 구조 진단 실습**: 빙산 4계층, 욕조(저량·유량), 눈덩이·온도조절기 루프, 샤워기 시간 지연, 임시방편 함정, 공유지의 비극, 레버리지 포인트 4층위, 정책 저항과 한 장 시스템 지도를 한국어 개념도로 제작하고, 바로 복사해 쓰는 AI 진단 프롬프트와 프롬프트 한 스푼 연계 페이지를 함께 구성했습니다.
 
 ## 콘텐츠 재구성 안내
 
@@ -89,6 +103,42 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 [16] Benjamin Graham (1949). 《The Intelligent Investor》(한국어판 《현명한 투자자》), 제20장. 안전마진(Margin of Safety) 개념 원전.
 
+## 세 번째 수업 ‘메타인지’ 참고 자료
+
+[17] John H. Flavell (1979). Metacognition and Cognitive Monitoring: A New Area of Cognitive-Developmental Inquiry. American Psychologist, 34(10), 906-911. 메타인지 점검(모니터링)과 조절 개념 원전.
+
+[18] Robert A. Bjork (1994). Memory and Metamemory Considerations in the Training of Human Beings. In J. Metcalfe & A. P. Shimamura (Eds.), 《Metacognition: Knowing about Knowing》 (pp. 185-205). MIT Press. 바람직한 어려움(Desirable Difficulties) 원전.
+
+[19] Asher Koriat & Robert A. Bjork (2005). Illusions of Competence in Monitoring One's Knowledge During Study. Journal of Experimental Psychology: Learning, Memory, and Cognition, 31(2), 187-194. 유창성·역량 착각 연구.
+
+[20] Justin Kruger & David Dunning (1999). Unskilled and Unaware of It: How Difficulties in Recognizing One's Own Incompetence Lead to Inflated Self-Assessments. Journal of Personality and Social Psychology, 77(6), 1121-1134. 더닝-크루거 효과 원전.
+
+[21] Leonid Rozenblit & Frank Keil (2002). The Misunderstood Limits of Folk Science: An Illusion of Explanatory Depth. Cognitive Science, 26(5), 521-562. 설명 깊이의 착각 원전.
+
+[22] David P. Ausubel (1968). 《Educational Psychology: A Cognitive View》. Holt, Rinehart and Winston. 유의미 학습과 선행 조직자 이론 원전.
+
+[23] Elon Musk (2015). Reddit AMA (Ask Me Anything), January 2015. 지식을 의미 나무(Semantic Tree · 줄기·가지·잎사귀)로 이해하는 비유 원전.
+
+[24] Sarah Lichtenstein, Baruch Fischhoff & Lawrence D. Phillips (1982). Calibration of Probabilities: The State of the Art to 1980. In D. Kahneman, P. Slovic & A. Tversky (Eds.), 《Judgment under Uncertainty: Heuristics and Biases》 (pp. 306-334). Cambridge University Press. 확신도 보정 연구 종합.
+
+[25] Evan F. Risko & Sam J. Gilbert (2016). Cognitive Offloading. Trends in Cognitive Sciences, 20(9), 676-688. 인지 위임 개념 원전 (AI 동조 편향 원전은 위 [10] Sharma et al. 2023 참고).
+
+[26] Barry J. Zimmerman (2002). Becoming a Self-Regulated Learner: An Overview. Theory Into Practice, 41(2), 64-70. 자기조절학습 3단계 순환 모형 원전.
+
+[27] Gregory Schraw & David Moshman (1995). Metacognitive Theories. Educational Psychology Review, 7(4), 351-371. 메타인지 계획·점검·평가 조절 체계 연구.
+
+## 네 번째 수업 ‘시스템 사고’ 참고 자료
+
+[28] Donella H. Meadows (2008), edited by Diana Wright. 《Thinking in Systems: A Primer》. Chelsea Green Publishing. 저량(Stock)·유량(Flow), 강화·균형 피드백 루프, 시간 지연, 시스템 함정과 지렛대 원전.
+
+[29] Peter M. Senge (1990). 《The Fifth Discipline: The Art and Practice of the Learning Organization》. Doubleday/Currency. 사건·패턴·구조·생각의 틀 계층 및 시스템 원형(System Archetypes) 원전.
+
+[30] Michael Goodman (2002). The Iceberg Model. Innovation Associates Organizational Learning. 빙산 모델 4계층 진단 프레임워크 원전.
+
+[31] Garrett Hardin (1968). The Tragedy of the Commons. Science, 162(3859), 1243-1248. 공유지의 비극 원전.
+
+[32] Donella H. Meadows (1999). Leverage Points: Places to Intervene in a System. The Sustainability Institute. 시스템 개입 지렛대 12단계 원전.
+
 ---
 
-[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/)
+[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/) · [메타인지 전체 목차](/thinking-with-ai/metacognition/) · [시스템 사고 전체 목차](/thinking-with-ai/systems-thinking/)

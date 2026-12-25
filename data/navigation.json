@@ -279,6 +279,14 @@
           "group": "✍️ 정리 & 표현"
         },
         {
+          "id": "prompt-snippets-semantic-tree",
+          "label": "의미 나무 (Semantic Tree): 줄기부터 세우기",
+          "description": "흩어진 세부 정보와 메모를 핵심 원리(줄기), 큰 구조(가지), 세부 내용(잎사귀)으로 정리해 오래 남는 지식 뼈대를 세웁니다. (의미 나무 / Semantic Tree)",
+          "route": "/prompt-snippets/semantic-tree/",
+          "group": "✍️ 정리 & 표현",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-elevator-pitch",
           "label": "30초 엘리베이터 피치로 압축하기",
           "description": "긴 내용을 30초 안에 전달할 핵심 메시지와 첫 문장으로 압축",
@@ -427,6 +435,44 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-explanatory-depth-check",
+          "label": "설명 깊이 점검: 내 말로 빈틈 찾기",
+          "description": "익숙해서 안다고 믿지만 막상 설명하면 막히는 구간을 내 말로 단계별 서술하고 AI와 대조해 이해의 빈틈을 찾습니다. (설명 깊이의 착각 / IOED)",
+          "route": "/prompt-snippets/explanatory-depth-check/",
+          "group": "🔍 검토 & 문제 찾기",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-confidence-calibration",
+          "label": "확신도 보정: 내 확신 점검하기",
+          "description": "내 판단이나 예측에 붙인 확신도(%)가 실제 근거에 비해 지나치게 높거나 낮지 않은지 반례와 실패 시나리오로 점검합니다. (확신도 보정 / Calibration)",
+          "route": "/prompt-snippets/confidence-calibration/",
+          "group": "🔍 검토 & 문제 찾기"
+        },
+        {
+          "id": "prompt-snippets-ai-sycophancy-check",
+          "label": "AI 동조 경계: 내 편 드는 답 걷어내기",
+          "description": "내 의견에 기분 좋게 맞장구치는 AI의 동조 편향을 걷어내고 약점, 숨은 전제, 정반대 대안부터 먼저 끌어냅니다. (AI 동조 편향 / Sycophancy)",
+          "route": "/prompt-snippets/ai-sycophancy-check/",
+          "group": "🔍 검토 & 문제 찾기",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-iceberg-model",
+          "label": "빙산 모델: 사건 아래 구조 찾기",
+          "description": "눈앞에 터진 사건에서 반복 패턴, 원인 구조, 숨은 생각의 틀까지 4층으로 내려가 반복 문제를 끊을 개입점을 찾습니다. (빙산 모델 / Iceberg Model)",
+          "route": "/prompt-snippets/iceberg-model/",
+          "group": "🔍 검토 & 문제 찾기",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-fixes-that-fail",
+          "label": "응급처치의 역설: 임시방편 부작용 점검",
+          "description": "당장 편한 빠른 처방이 시간 지연 뒤 부를 부작용과 약해질 근본 해결력을 미리 점검하고 병행 해결책을 설계합니다. (응급처치의 역설 / Fixes that Fail)",
+          "route": "/prompt-snippets/fixes-that-fail/",
+          "group": "🔍 검토 & 문제 찾기"
+        },
+        {
           "id": "prompt-snippets-get-ideas",
           "label": "다양한 아이디어 얻기",
           "description": "막막할 때 창의적인 영감과 브레인스토밍",
@@ -568,6 +614,21 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-feedback-loops",
+          "label": "강화·균형 루프: 악순환 끊고 선순환 만들기",
+          "description": "문제를 키우는 강화 루프(눈덩이)와 원래대로 되돌리는 균형 루프(온도조절기)를 그려 악순환을 끊고 선순환을 설계합니다. (피드백 루프 / Feedback Loops)",
+          "route": "/prompt-snippets/feedback-loops/",
+          "group": "🧭 아이디어 & 판단"
+        },
+        {
+          "id": "prompt-snippets-leverage-points",
+          "label": "레버리지 포인트: 적은 힘으로 구조 바꾸기",
+          "description": "숫자만 조정하는 약한 개입 대신 정보 흐름·규칙·목표처럼 적은 힘으로 전체 구조를 바꾸는 높은 지렛대를 찾습니다. (레버리지 포인트 / Leverage Points)",
+          "route": "/prompt-snippets/leverage-points/",
+          "group": "🧭 아이디어 & 판단",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-pareto-priority",
           "label": "파레토 80/20: 가장 중요한 일부터 추리기",
           "description": "할 일과 아이디어 중 가장 중요한 핵심 20%부터 먼저 추려내기 (파레토 법칙 / Pareto Principle)",
@@ -672,6 +733,14 @@
           "label": "의사결정 일지: 판단 근거와 예상 결과 남기기",
           "description": "결정을 내리는 순간의 근거, 예상 결과, 확신도, 감정 상태를 기록해 사후 합리화를 막고 판단력을 키웁니다. (의사결정 일지 / Decision Journal)",
           "route": "/prompt-snippets/decision-journal/",
+          "group": "🪞 회고 & 자산화",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-metacognitive-loop",
+          "label": "계획·점검·회고: 3단계 메타인지 체크",
+          "description": "작업 시작 전 계획, 진행 중 중간 점검, 완료 후 회고와 조정 3단계 질문으로 일과 학습의 방향을 바로잡습니다. (자기조절 학습 / Self-Regulation)",
+          "route": "/prompt-snippets/metacognitive-loop/",
           "group": "🪞 회고 & 자산화",
           "featured": true
         }
@@ -884,14 +953,14 @@
           "label": "제1원리 사고법 · 당연한 것을 의심하기",
           "description": "취업 준비부터 업무 자동화까지, 사실과 가정을 나눠 해결책을 찾고 작은 실험으로 확인합니다.",
           "route": "/thinking-with-ai/first-principles/",
-          "featured": true,
-          "group": "제1원리 사고법"
+          "course": "1코스 · 제1원리 사고법"
         },
         {
           "id": "thinking-with-ai-first-principles-analogy",
           "label": "01. 우리는 왜 남의 방법을 따라 할까요?",
           "description": "선배의 취업 준비 방법이 내게도 맞을지 따져 보세요.",
           "route": "/thinking-with-ai/first-principles-analogy/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "1부 · 생각의 출발점 이해하기"
         },
         {
@@ -899,6 +968,7 @@
           "label": "02. 제1원리 사고법이란 무엇일까요?",
           "description": "레고 자동차로 다리를 만들며 유추와 제1원리 사고법의 차이를 익힙니다.",
           "route": "/thinking-with-ai/first-principles-foundations/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "1부 · 생각의 출발점 이해하기"
         },
         {
@@ -906,6 +976,7 @@
           "label": "03. 어디까지가 사실일까요?",
           "description": "사실·가정·추론·미확인 정보를 네 칸으로 나눠 근거 있는 판단 기준을 세웁니다.",
           "route": "/thinking-with-ai/first-principles-facts/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "1부 · 생각의 출발점 이해하기"
         },
         {
@@ -913,6 +984,7 @@
           "label": "04. 당연한 일에 질문하기가 왜 불편할까요?",
           "description": "아르바이트 첫날, 같은 숫자를 두 번 적는 이유를 어떻게 물어볼까요?",
           "route": "/thinking-with-ai/first-principles-questions/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "1부 · 생각의 출발점 이해하기"
         },
         {
@@ -920,6 +992,7 @@
           "label": "05. 내가 정말 원하는 것은 무엇일까요?",
           "description": "드릴을 사려는 이유부터 자기소개서에 쓸 AI를 고르는 기준까지 살펴봅니다.",
           "route": "/thinking-with-ai/first-principles-goals/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "2부 · 문제를 근본부터 살펴보기"
         },
         {
@@ -927,6 +1000,7 @@
           "label": "06. 큰 문제를 어떻게 나눌까요?",
           "description": "로켓 재료비와 자기소개서 사례로 큰 문제를 나누는 법을 익힙니다.",
           "route": "/thinking-with-ai/first-principles-decompose/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "2부 · 문제를 근본부터 살펴보기"
         },
         {
@@ -934,6 +1008,7 @@
           "label": "07. ‘왜?’를 몇 번 물어야 할까요?",
           "description": "과제를 늦게 내는 학생과 지원 마감을 놓친 수진 씨의 사정을 따라가 봅니다.",
           "route": "/thinking-with-ai/first-principles-five-whys/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "2부 · 문제를 근본부터 살펴보기"
         },
         {
@@ -941,6 +1016,7 @@
           "label": "08. 실제 한계일까요, 예전부터 해 오던 방식일까요?",
           "description": "할머니의 햄 일화와 주간 보고서로 과거의 관습과 지금도 필요한 조건을 구분합니다.",
           "route": "/thinking-with-ai/first-principles-constraints/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "2부 · 문제를 근본부터 살펴보기"
         },
         {
@@ -948,6 +1024,7 @@
           "label": "09. 어디까지 줄여도 제 역할을 할까요?",
           "description": "기존 방식과 최소치(핵심 수치 3개)를 비교해 꼭 필요한 요소만 남기는 법을 익힙니다.",
           "route": "/thinking-with-ai/first-principles-minimum/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "2부 · 문제를 근본부터 살펴보기"
         },
         {
@@ -955,6 +1032,7 @@
           "label": "10. 사실에서 출발해 다시 조립하기",
           "description": "확인한 사실과 필수 조건만으로 관습을 빼고 새로운 해법을 조립합니다.",
           "route": "/thinking-with-ai/first-principles-rebuild/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "3부 · 새로운 해결책 만들기"
         },
         {
@@ -962,6 +1040,7 @@
           "label": "11. 처음 듣는 사람에게 설명해 보기",
           "description": "파인만 기법으로 어려운 개념을 쉬운 말로 설명하며 이해의 빈틈을 찾아냅니다.",
           "route": "/thinking-with-ai/first-principles-explain/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "3부 · 새로운 해결책 만들기"
         },
         {
@@ -969,6 +1048,7 @@
           "label": "12. 계획을 믿기 전에 작게 시험하기",
           "description": "친구 두 명에게 길 안내문을 보여 주기 전에 판단 기준부터 정합니다.",
           "route": "/thinking-with-ai/first-principles-experiment/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "3부 · 새로운 해결책 만들기"
         },
         {
@@ -976,6 +1056,7 @@
           "label": "13. 언제 기존 방법을 쓰는 편이 좋을까요?",
           "description": "다시 따져 볼 때와 익숙한 방법을 그대로 써도 좋을 때를 비교합니다.",
           "route": "/thinking-with-ai/first-principles-when-to-use/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "3부 · 새로운 해결책 만들기"
         },
         {
@@ -983,6 +1064,7 @@
           "label": "14. 운동할 시간이 없어요",
           "description": "퇴근 후 20분이 비는 날에 할 수 있는 일을 찾아봅니다.",
           "route": "/thinking-with-ai/first-principles-exercise/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "4부 · 생활 속에서 써 보기"
         },
         {
@@ -990,6 +1072,7 @@
           "label": "15. 자격증이 없어서 취업할 수 없어요",
           "description": "자격증 취득에 시간과 비용을 쓰기 전, 채용공고의 실제 조건부터 6단계로 검토합니다.",
           "route": "/thinking-with-ai/first-principles-job-search/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "4부 · 생활 속에서 써 보기"
         },
         {
@@ -997,6 +1080,7 @@
           "label": "16. 주간 보고서 작성을 자동화하고 싶어요",
           "description": "주간 보고서를 만드는 데 어디서 시간이 가장 많이 드는지 확인합니다.",
           "route": "/thinking-with-ai/first-principles-automate/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "4부 · 생활 속에서 써 보기"
         },
         {
@@ -1004,6 +1088,7 @@
           "label": "17. 코딩을 몰라서 AI를 활용할 수 없어요",
           "description": "가상 업무 메모로 AI를 시험하고 계산과 표현을 직접 확인합니다.",
           "route": "/thinking-with-ai/first-principles-no-code/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "4부 · 생활 속에서 써 보기"
         },
         {
@@ -1011,6 +1096,7 @@
           "label": "18. 가정을 발견하는 다섯 가지 질문",
           "description": "중요한 결정을 앞두고 내 판단을 바꿀 만한 증거를 찾아봅니다.",
           "route": "/thinking-with-ai/first-principles-assumptions/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "5부 · 내 문제로 AI와 함께 실습하기"
         },
         {
@@ -1018,6 +1104,7 @@
           "label": "19. 종이 한 장에 내 생각 펼치기",
           "description": "한 페이지 5단계 분해법과 9칸 워크시트로 내 생각을 정리하고 AI 분석과 비교합니다.",
           "route": "/thinking-with-ai/first-principles-worksheet/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "5부 · 내 문제로 AI와 함께 실습하기"
         },
         {
@@ -1026,6 +1113,7 @@
           "description": "빠른 가정 점검, 여섯 단계 실습, 반론과 검증 중 지금 필요한 대화를 골라 보세요.",
           "route": "/thinking-with-ai/first-principles-coach/",
           "featured": true,
+          "course": "1코스 · 제1원리 사고법",
           "group": "5부 · 내 문제로 AI와 함께 실습하기"
         },
         {
@@ -1033,6 +1121,7 @@
           "label": "21. 대화 중에 판단이 달라진다면",
           "description": "엑셀 보고서와 취업 상담에서 질문 하나가 계획을 어떻게 바꾸는지 살펴봅니다.",
           "route": "/thinking-with-ai/first-principles-dialogue/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "5부 · 내 문제로 AI와 함께 실습하기"
         },
         {
@@ -1040,6 +1129,7 @@
           "label": "22. 실행한 뒤 무엇을 바꿀까요?",
           "description": "내 예상과 실제 결과를 비교하고 다음에 해 볼 일을 정합니다.",
           "route": "/thinking-with-ai/first-principles-reflect/",
+          "course": "1코스 · 제1원리 사고법",
           "group": "5부 · 내 문제로 AI와 함께 실습하기"
         },
         {
@@ -1047,14 +1137,14 @@
           "label": "멘탈 모델 · 9가지 사고 틀",
           "description": "찰리 멍거의 9가지 생각의 틀을 일상·업무 사례와 AI 질문으로 익혀 치명적인 오판을 줄입니다.",
           "route": "/thinking-with-ai/mental-models/",
-          "featured": true,
-          "group": "멘탈 모델"
+          "course": "2코스 · 멘탈 모델"
         },
         {
           "id": "thinking-with-ai-mental-models-hammer",
           "label": "01. 왜 전문가도 같은 실수를 할까요?",
           "description": "익숙한 해법만 먼저 떠올리는 ‘망치를 든 사람’ 편향을 일상 사례로 이해하고 다른 분야의 시선을 빌립니다.",
           "route": "/thinking-with-ai/mental-models-hammer/",
+          "course": "2코스 · 멘탈 모델",
           "group": "1부 · 시야 넓히기"
         },
         {
@@ -1062,6 +1152,7 @@
           "label": "02. 여섯 가지 렌즈로 문제 보기",
           "description": "여러 분야의 핵심 원리를 엮어 문제를 입체적으로 바라보는 ‘사고의 격자 틀’을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-latticework/",
+          "course": "2코스 · 멘탈 모델",
           "group": "1부 · 시야 넓히기"
         },
         {
@@ -1069,6 +1160,7 @@
           "label": "03. 아는 것과 착각하는 것 가르기",
           "description": "능력의 크기보다 경계선을 아는 ‘능력 범위’와 실행·포기·보류 3개 바구니 기준을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-competence/",
+          "course": "2코스 · 멘탈 모델",
           "group": "1부 · 시야 넓히기"
         },
         {
@@ -1076,6 +1168,7 @@
           "label": "04. 성공보다 망하는 법부터 찾기",
           "description": "‘항상 거꾸로 생각하라(Invert)’ 원칙으로 확실한 실패 요인을 먼저 걷어내는 방법을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-invert/",
+          "course": "2코스 · 멘탈 모델",
           "group": "2부 · 구조와 대가 따지기"
         },
         {
@@ -1083,6 +1176,7 @@
           "label": "05. 사람 대신 보상 구조부터 보기",
           "description": "반복되는 문제를 개인의 성향 탓으로 돌리지 않고 인센티브(보상 구조)로 읽어내는 법을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-incentives/",
+          "course": "2코스 · 멘탈 모델",
           "group": "2부 · 구조와 대가 따지기"
         },
         {
@@ -1090,6 +1184,7 @@
           "label": "06. 최선의 대안과 비교하기",
           "description": "모든 선택을 내 최선의 대안과 비교해 거절 기준을 세우는 ‘기회비용’ 사고법을 익힙니다.",
           "route": "/thinking-with-ai/mental-models-opportunity-cost/",
+          "course": "2코스 · 멘탈 모델",
           "group": "2부 · 구조와 대가 따지기"
         },
         {
@@ -1098,6 +1193,7 @@
           "description": "일정·예산·AI 답변이 한 번 어긋나도 계획이 무너지지 않도록 ‘안전마진’을 설계합니다.",
           "route": "/thinking-with-ai/mental-models-safety-margin/",
           "featured": true,
+          "course": "2코스 · 멘탈 모델",
           "group": "3부 · 오판 막고 안전장치 두기"
         },
         {
@@ -1105,6 +1201,7 @@
           "label": "08. 25가지 오판 체크리스트",
           "description": "찰리 멍거가 정리한 25가지 인간 오판 경향을 쉬운 일상 말로 살펴보고 체크리스트로 점검합니다.",
           "route": "/thinking-with-ai/mental-models-misjudgment/",
+          "course": "2코스 · 멘탈 모델",
           "group": "3부 · 오판 막고 안전장치 두기"
         },
         {
@@ -1113,12 +1210,181 @@
           "description": "여러 편향이 동시에 겹치는 ‘롤라팔루자 효과’를 홈쇼핑·고가 강의 사례로 익히고 주간 점검 루틴을 완성합니다.",
           "route": "/thinking-with-ai/mental-models-lollapalooza/",
           "featured": true,
+          "course": "2코스 · 멘탈 모델",
           "group": "3부 · 오판 막고 안전장치 두기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition",
+          "label": "메타인지 · 내 생각을 바라보는 힘",
+          "description": "AI의 매끄러운 답변 앞에서 안다는 착각을 깨고 내가 진짜 이해했는지 점검하는 메타인지 사고법을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition/",
+          "course": "3코스 · 메타인지"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-overview",
+          "label": "01. 내 생각을 밖에서 바라보기",
+          "description": "생각하는 나와 생각을 살피는 나를 나누어 이해 상태를 점검하고 방식을 바꾸는 메타인지의 두 축을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-overview/",
+          "course": "3코스 · 메타인지",
+          "group": "1부 · 안다는 착각 깨기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-fluency",
+          "label": "02. 쉽게 읽힌다고 다 아는 걸까요?",
+          "description": "AI의 매끄러운 요약을 읽고 다 알았다고 믿는 유창성 착각을 살펴보고 기억에 남기는 바람직한 어려움을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-fluency/",
+          "featured": true,
+          "course": "3코스 · 메타인지",
+          "group": "1부 · 안다는 착각 깨기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-dunning-kruger",
+          "label": "03. 모를수록 더 자신만만한 이유",
+          "description": "실력이 부족할수록 자기 실수를 알아보는 눈도 함께 부족해지는 더닝-크루거 효과와 초입 과신을 점검하는 법을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-dunning-kruger/",
+          "course": "3코스 · 메타인지",
+          "group": "1부 · 안다는 착각 깨기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-explanatory-depth",
+          "label": "04. 설명해 보기 전엔 모릅니다",
+          "description": "매일 써서 안다고 믿지만 단계별로 설명하면 막히는 설명 깊이의 착각을 살펴보고 말로 풀어 빈틈을 찾는 법을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-explanatory-depth/",
+          "featured": true,
+          "course": "3코스 · 메타인지",
+          "group": "2부 · 이해의 빈틈 찾기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-semantic-tree",
+          "label": "05. 잎사귀보다 줄기부터 세우기",
+          "description": "세부 정보만 모으다 흩어지는 이유를 살피고 핵심 원리(줄기)와 큰 구조(가지)부터 세우는 의미 나무 사고법을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-semantic-tree/",
+          "featured": true,
+          "course": "3코스 · 메타인지",
+          "group": "2부 · 이해의 빈틈 찾기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-calibration",
+          "label": "06. 내 확신은 몇 점짜리일까요?",
+          "description": "90% 확실하다는 느낌이 실제로 얼마나 맞는지 점검하는 확신도 보정(Calibration) 원리와 과신을 줄이는 습관을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-calibration/",
+          "course": "3코스 · 메타인지",
+          "group": "2부 · 이해의 빈틈 찾기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-sycophancy",
+          "label": "07. AI가 내 편만 들 때 경계하기",
+          "description": "내 의견에 기분 좋게 맞장구치는 AI 동조 편향(Sycophancy)과 생각을 통째로 넘기는 인지 위임을 경계하는 대화법을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-sycophancy/",
+          "featured": true,
+          "course": "3코스 · 메타인지",
+          "group": "3부 · 점검 루틴 만들기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-self-regulation",
+          "label": "08. 계획하고, 멈춰 보고, 돌아보기",
+          "description": "작업 전(계획)·진행 중(점검)·완료 후(회고와 조정) 3단계 자기조절 사이클로 일과 학습의 방향을 잡는 법을 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-self-regulation/",
+          "course": "3코스 · 메타인지",
+          "group": "3부 · 점검 루틴 만들기"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-routine",
+          "label": "09. 나만의 주간 메타인지 점검표",
+          "description": "1~8강의 핵심 원리를 일주일에 한 번 10분 만에 점검하는 한 장 체크리스트와 주간 AI 회고 루틴으로 완성합니다.",
+          "route": "/thinking-with-ai/metacognition-routine/",
+          "featured": true,
+          "course": "3코스 · 메타인지",
+          "group": "3부 · 점검 루틴 만들기"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking",
+          "label": "시스템 사고 · 얽힌 구조 읽기",
+          "description": "눈앞의 사건만 덮다 문제가 되풀이되는 이유를 찾고, 연결·흐름·피드백 구조로 전체를 읽는 시스템 사고를 익힙니다.",
+          "route": "/thinking-with-ai/systems-thinking/",
+          "course": "4코스 · 시스템 사고"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-iceberg",
+          "label": "01. 고친 줄 알았는데 왜 또 터질까요?",
+          "description": "눈에 보이는 사건 아래 숨은 반복 패턴, 구조, 생각의 틀을 4층으로 파고드는 빙산 모델을 익힙니다.",
+          "route": "/thinking-with-ai/systems-thinking-iceberg/",
+          "featured": true,
+          "course": "4코스 · 시스템 사고",
+          "group": "1부 · 점 대신 연결 보기"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-stocks-flows",
+          "label": "02. 쌓이는 것과 흐르는 것",
+          "description": "욕조 비유로 저량(쌓여 있는 양)과 유량(들어오고 나가는 흐름)을 구분해 체력·예산·업무 적체를 읽는 법을 익힙니다.",
+          "route": "/thinking-with-ai/systems-thinking-stocks-flows/",
+          "course": "4코스 · 시스템 사고",
+          "group": "1부 · 점 대신 연결 보기"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-feedback-loops",
+          "label": "03. 눈덩이와 온도조절기",
+          "description": "커질수록 더 커지는 강화 루프(선순환·악순환)와 목표치로 되돌리는 균형 루프를 구분해 구조의 방향을 읽습니다.",
+          "route": "/thinking-with-ai/systems-thinking-feedback-loops/",
+          "featured": true,
+          "course": "4코스 · 시스템 사고",
+          "group": "1부 · 점 대신 연결 보기"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-delays",
+          "label": "04. 오늘 한 일이 왜 석 달 뒤에 나타날까요?",
+          "description": "샤워기 물 온도 비유로 원인과 결과 사이의 시간 지연(Delay)을 이해하고 성급한 과잉 대응을 줄이는 법을 익힙니다.",
+          "route": "/thinking-with-ai/systems-thinking-delays/",
+          "course": "4코스 · 시스템 사고",
+          "group": "2부 · 시스템이 우리를 속이는 이유"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-archetypes",
+          "label": "05. 임시방편이 병을 키우는 구조",
+          "description": "당장 급한 불만 끄다가 근본 해결 능력을 잃는 응급처치의 역설과 부담 전가 구조를 사례로 읽습니다.",
+          "route": "/thinking-with-ai/systems-thinking-archetypes/",
+          "featured": true,
+          "course": "4코스 · 시스템 사고",
+          "group": "2부 · 시스템이 우리를 속이는 이유"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-traps",
+          "label": "06. 모두에게 합리적인데 다 같이 망하는 이유",
+          "description": "개인과 부서의 부분 최적화가 전체를 무너뜨리는 공유지의 비극과 목표 침식 구조를 읽고 규칙의 빈틈을 점검합니다.",
+          "route": "/thinking-with-ai/systems-thinking-traps/",
+          "course": "4코스 · 시스템 사고",
+          "group": "2부 · 시스템이 우리를 속이는 이유"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-leverage",
+          "label": "07. 숫자만 고쳐서는 바뀌지 않습니다",
+          "description": "수치 조정(약한 지렛대)보다 정보 흐름·규칙·목표(강한 지렛대)를 바꿔 적은 힘으로 전체를 움직이는 레버리지 포인트를 익힙니다.",
+          "route": "/thinking-with-ai/systems-thinking-leverage/",
+          "featured": true,
+          "course": "4코스 · 시스템 사고",
+          "group": "3부 · 구조를 바꾸는 지렛대 찾기"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-unintended",
+          "label": "08. 2차·3차 파급효과와 정책 저항",
+          "description": "좋은 의도의 규칙이 왜 반발과 우회 행동을 부르는지 정책 저항 구조를 살피고 2차·3차 파급효과를 미리 점검합니다.",
+          "route": "/thinking-with-ai/systems-thinking-unintended/",
+          "course": "4코스 · 시스템 사고",
+          "group": "3부 · 구조를 바꾸는 지렛대 찾기"
+        },
+        {
+          "id": "thinking-with-ai-systems-thinking-map",
+          "label": "09. 내 문제의 시스템 지도 한 장 그리기",
+          "description": "1~8강 핵심 원리(빙산·저량과 유량·루프·지연·지렛대)를 한 장 워크시트로 묶어 반복 문제를 진단하고 작은 개입점을 고릅니다.",
+          "route": "/thinking-with-ai/systems-thinking-map/",
+          "featured": true,
+          "course": "4코스 · 시스템 사고",
+          "group": "3부 · 구조를 바꾸는 지렛대 찾기"
         },
         {
           "id": "thinking-with-ai-references",
           "label": "부록 · 제작 안내 및 출처",
-          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 16건을 모았습니다.",
+          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 32건을 모았습니다.",
           "route": "/thinking-with-ai/references/"
         }
       ]

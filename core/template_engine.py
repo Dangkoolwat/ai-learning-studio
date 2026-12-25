@@ -157,43 +157,105 @@ def build_navigation_items_html(
         aria_current = ' aria-current="page"' if is_current_page else ""
         sub_html = ""
         if section.items:
-            sub_items_list = []
-            current_group: str | None = None
-            for sub in section.items:
-                if sub.group and sub.group != current_group:
-                    current_group = sub.group
-                    sub_items_list.append(
-                        "      <li class=\"sub-nav-group-header\" role=\"presentation\">\n"
-                        "        <span class=\"sub-nav-group-title\">{group_title}</span>\n"
-                        "      </li>".format(
-                            group_title=escape_html(sub.group),
-                        )
-                    )
-                sub_href = route_href_for_output(current_output_path, sub.route, dist_root)
-                sub_is_current = current_page.id == sub.id or current_route == _normalize_route(sub.route)
-                if not sub.group and current_group is not None:
-                    sub_classes = ["sub-nav-standalone-item"]
-                else:
-                    sub_classes = ["sub-navigation-item"]
+            sub_items_list: list[str] = []
+            has_courses = any(sub.course is not None for sub in section.items)
+
+            def _render_sub_link(sub_item: object, item_classes: list[str], indent: str) -> str:
+                sub_href = route_href_for_output(current_output_path, sub_item.route, dist_root)
+                sub_is_current = current_page.id == sub_item.id or current_route == _normalize_route(sub_item.route)
+                classes = list(item_classes)
                 if sub_is_current:
-                    sub_classes.append("is-current")
-                sub_item_class = " ".join(sub_classes)
+                    classes.append("is-current")
                 sub_aria = ' aria-current="page"' if sub_is_current else ""
-                sub_badge_html = ' <span class="sub-nav-badge--featured" aria-label="추천">추천</span>' if sub.featured else ""
-                sub_items_list.append(
-                    "      <li class=\"{sub_item_class}\">\n"
-                    "        <a class=\"sub-navigation-link\" href=\"{sub_href}\"{sub_aria}>\n"
-                    "          <span class=\"sub-nav-label\">{sub_label}</span>{sub_badge_html}\n"
-                    "        </a>\n"
-                    "      </li>".format(
-                        sub_item_class=sub_item_class,
+                sub_badge_html = (
+                    ' <span class="sub-nav-badge--featured" aria-label="추천">추천</span>'
+                    if sub_item.featured
+                    else ""
+                )
+                return (
+                    "{indent}<li class=\"{sub_item_class}\">\n"
+                    "{indent}  <a class=\"sub-navigation-link\" href=\"{sub_href}\"{sub_aria}>\n"
+                    "{indent}    <span class=\"sub-nav-label\">{sub_label}</span>{sub_badge_html}\n"
+                    "{indent}  </a>\n"
+                    "{indent}</li>".format(
+                        indent=indent,
+                        sub_item_class=" ".join(classes),
                         sub_href=escape_html(sub_href),
                         sub_aria=sub_aria,
-                        sub_label=escape_html(sub.label),
+                        sub_label=escape_html(sub_item.label),
                         sub_badge_html=sub_badge_html,
                     )
                 )
-            groups_attr = " data-lesson-groups" if section.id == "thinking-with-ai" else ""
+
+            if has_courses:
+                idx = 0
+                total_items = len(section.items)
+                while idx < total_items:
+                    sub = section.items[idx]
+                    if sub.course is None:
+                        sub_items_list.append(_render_sub_link(sub, ["sub-nav-standalone-item"], "      "))
+                        idx += 1
+                        continue
+
+                    course_name = sub.course
+                    course_items = []
+                    while idx < total_items and section.items[idx].course == course_name:
+                        course_items.append(section.items[idx])
+                        idx += 1
+
+                    course_is_active = any(
+                        current_page.id == c_sub.id or current_route == _normalize_route(c_sub.route)
+                        for c_sub in course_items
+                    )
+                    course_class = "sub-nav-course-item is-course-active" if course_is_active else "sub-nav-course-item"
+                    course_children_html: list[str] = []
+                    current_group: str | None = None
+                    for c_sub in course_items:
+                        if c_sub.group and c_sub.group != current_group:
+                            current_group = c_sub.group
+                            course_children_html.append(
+                                "          <li class=\"sub-nav-group-header\" role=\"presentation\">\n"
+                                "            <span class=\"sub-nav-group-title\">{group_title}</span>\n"
+                                "          </li>".format(group_title=escape_html(c_sub.group))
+                            )
+                        c_classes = ["sub-navigation-item"]
+                        if c_sub.group is None:
+                            c_classes.append("sub-nav-course-overview")
+                        course_children_html.append(_render_sub_link(c_sub, c_classes, "          "))
+
+                    sub_items_list.append(
+                        "      <li class=\"{course_class}\">\n"
+                        "        <div class=\"sub-nav-course-header\">\n"
+                        "          <span class=\"sub-nav-course-title\">{course_title}</span>\n"
+                        "        </div>\n"
+                        "        <ul class=\"sub-nav-course-list\">\n"
+                        "{course_children}\n"
+                        "        </ul>\n"
+                        "      </li>".format(
+                            course_class=course_class,
+                            course_title=escape_html(course_name),
+                            course_children="\n".join(course_children_html),
+                        )
+                    )
+            else:
+                current_group = None
+                for sub in section.items:
+                    if sub.group and sub.group != current_group:
+                        current_group = sub.group
+                        sub_items_list.append(
+                            "      <li class=\"sub-nav-group-header\" role=\"presentation\">\n"
+                            "        <span class=\"sub-nav-group-title\">{group_title}</span>\n"
+                            "      </li>".format(
+                                group_title=escape_html(sub.group),
+                            )
+                        )
+                    if not sub.group and current_group is not None:
+                        sub_classes = ["sub-nav-standalone-item"]
+                    else:
+                        sub_classes = ["sub-navigation-item"]
+                    sub_items_list.append(_render_sub_link(sub, sub_classes, "      "))
+
+            groups_attr = " data-lesson-groups" if (section.id == "thinking-with-ai" or has_courses) else ""
             sub_html = f'\n    <ul class="sub-navigation-list"{groups_attr}>\n' + "\n".join(sub_items_list) + "\n    </ul>"
 
         items.append(

@@ -44,3 +44,283 @@
   - `python3 scripts/audit_prompts.py`: Exit code `0`
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
   - 독립 상위 사후 검증 (`943c026f-3bf1-4541-a99f-d4842a81f833`): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, 잔여 원문자 0건 및 `dist/` 반영·출처 독립 박스 확인)
+
+
+---
+
+## 작업 · 「AI와 함께 생각하기」 3코스(메타인지) 배치 1 제작 (허브 + 1부 01~03강 + 개념도 4종)
+- **요청 배경**: X 게시물 검토 후 2차 창작을 배제하고 1차 인지심리학 원전 기반으로 「AI와 함께 생각하기」 3코스(메타인지) 및 4코스(시스템 사고) 확장 마스터 체크리스트(`agent-logs/thinking-with-ai-expansion-checklist.md`)를 수립하고, 1단계로 3코스 배치 1(허브 + 1부 01~03강 + 한국어 개념도 4종)을 제작.
+- **위험도**: 높음 (High) - 신규 페이지 4종, WebP 개념도 4종, `data/navigation.json` · `data/page-registry.json` · 섹션 허브 · 참고 문헌 동기화
+- **승인 상태**: 사전 모델 적합성 점검, 수정 범위, 검증 계획 보고 후 사용자 명시적 승인("진행") 획득하여 실행 완료
+- **변경 내역**:
+  - 신규 마크다운 4종 (`humanize-korean` 윤문 및 `prompt-page-guidelines.md` 준수):
+    - `pages/sections/thinking-with-ai/metacognition.md` (3코스 허브)
+    - `pages/sections/thinking-with-ai/metacognition-overview.md` (`01. 내 생각을 밖에서 바라보기`)
+    - `pages/sections/thinking-with-ai/metacognition-fluency.md` (`02. 쉽게 읽힌다고 다 아는 걸까요?`)
+    - `pages/sections/thinking-with-ai/metacognition-dunning-kruger.md` (`03. 모를수록 더 자신만만한 이유`)
+  - 신규 한국어 개념도 4종 (`1200×900`, WebP 48~56KB):
+    - `assets/images/thinking-with-ai/metacognition/concept.webp`
+    - `assets/images/thinking-with-ai/metacognition-overview/concept.webp`
+    - `assets/images/thinking-with-ai/metacognition-fluency/concept.webp`
+    - `assets/images/thinking-with-ai/metacognition-dunning-kruger/concept.webp`
+  - 메타데이터·문서 동기화:
+    - `data/navigation.json`, `data/page-registry.json` (신규 4페이지 등록 `order` 162~165 및 `references` 문헌 수 16건 → 20건 동기화)
+    - `pages/sections/thinking-with-ai.md` (세 번째 학습 주제 블록 추가)
+    - `pages/sections/thinking-with-ai/references.md` (3코스 1부 제작 과정 및 1차 문헌 `[17]`~`[20]` 추가)
+    - `agent-logs/thinking-with-ai-expansion-checklist.md` (`3-0`~`3-3` 완료 `[x]` 갱신)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 181`, `Assets: 90`, `Routes: 181`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 181 markdown pages and 80 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`9f953e79-8adc-4587-b399-50ee4214c531`, `http://127.0.0.1:8767`, 검증 후 로컬 서버 종료):
+    - 6개 URL(`/thinking-with-ai/`, `metacognition/`, `metacognition-overview/`, `metacognition-fluency/`, `metacognition-dunning-kruger/`, `references/`) 데스크톱(`1280×800`)·모바일(`390×844`) 모두 가로 오버플로 0건, 페이지 콘솔 오류 0건
+    - 개념도 WebP 5종 모두 `1200×900` 정상 로드, 인라인 칩 실시간 미리보기 반영 확인, `.prompt-item__source` 독립 띠 박스 분리 확인
+    - 1차 점검에서 발견된 원문 마크업 표기 2건(`references.md` `[17]`~`[20]` 이탤릭 `*` 및 `03강` 하단 백틱) 수정 후 재빌드·재검증 `PASS`
+  - **독립 상위 사후 검증** (`5ca466f3-8536-4055-b804-89fdbdf3539d`, Independent Higher-Tier): **PASS** (요구사항 구현 `Yes`, 회귀/빌드 무결성 `Yes`, Scope Lock `Yes`, 차단 결함 0건)
+- **차기 참고 메모 (비차단)**:
+  - `pages/sections/thinking-with-ai/references.md` 35행의 기존 백틱(`` `프롬프트 한 스푼` ``)은 배치 1 범위 밖이므로 미수정 유지. 추후 `references.md` 정비 시 정리 참고.
+
+
+---
+
+## 후속 작업 · `01강 (metacognition-overview.md)` 자기 객관화 비교 카드 추가
+- **요청**: 메타인지와 일상어 ‘자기 객관화’의 차이를 [metacognition-overview.md](pages/sections/thinking-with-ai/metacognition-overview.md)에 독립 카드로 추가
+- **승인 상태**: 위치·구성 제안 후 사용자 명시적 승인("승인") 획득하여 반영 완료
+- **변경 내역 (`+19 -0`)**:
+  - `pages/sections/thinking-with-ai/metacognition-overview.md`: `# 혹시 ‘자기 객관화’와 같은 말인가요?` 독립 카드 추가 (거울 vs 계기판·운전대 비유, 3행 비교표, 발표 준비 사례, 심리학 원어 `Self-objectification` 용어 보충, `humanize-korean` 운율 준수)
+- **검증 결과**: **PASS**
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 181`, `Assets: 90`, `Routes: 181`)
+  - `python3 scripts/build.py --check`: Exit code `0`
+  - `python3 scripts/audit_prompts.py`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - 독립 상위 사후 검증 (`4ab755dc-f031-4425-a145-a679cb3040e2`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, HTML 정적 렌더링 및 `humanize-korean` C-11/S1 0건 확인)
+
+
+---
+
+## 작업 · 「AI와 함께 생각하기」 3코스(메타인지) 배치 2 제작 (2부 04~06강 + 개념도 3종)
+- **요청 배경**: [thinking-with-ai-expansion-checklist.md](thinking-with-ai-expansion-checklist.md)의 배치 2(2부 `이해의 빈틈 찾기`: 04~06강 + 한국어 개념도 3종 + 허브/03강/JSON/참고문헌 동기화) 진행.
+- **위험도**: 높음 (High) - 신규 페이지 3종, WebP 개념도 3종, `data/navigation.json` · `data/page-registry.json` · 허브 · `03강` · 참고 문헌 동기화
+- **승인 상태**: 사전 모델 적합성 점검, 수정 범위, 검증 계획 보고 후 사용자 명시적 승인("승인") 획득하여 실행 완료
+- **변경 내역**:
+  - 신규 마크다운 3종 (`humanize-korean` 윤문 및 `prompt-page-guidelines.md` 준수, SNS 2차 창작 배제):
+    - `pages/sections/thinking-with-ai/metacognition-explanatory-depth.md` (`04. 설명해 보기 전엔 모릅니다`)
+    - `pages/sections/thinking-with-ai/metacognition-semantic-tree.md` (`05. 잎사귀보다 줄기부터 세우기`)
+    - `pages/sections/thinking-with-ai/metacognition-calibration.md` (`06. 내 확신은 몇 점짜리일까요?`)
+  - 신규 한국어 개념도 3종 (`1200×900`, WebP 50~60KB, 신규 파일만 개별 WebP 변환하여 기존 이미지 무변경):
+    - `assets/images/thinking-with-ai/metacognition-explanatory-depth/concept.webp` (59.8KB)
+    - `assets/images/thinking-with-ai/metacognition-semantic-tree/concept.webp` (54.3KB)
+    - `assets/images/thinking-with-ai/metacognition-calibration/concept.webp` (50.3KB)
+  - 메타데이터·문서 동기화:
+    - `pages/sections/thinking-with-ai/metacognition.md` (2부 04~06강 링크 활성화)
+    - `pages/sections/thinking-with-ai/metacognition-dunning-kruger.md` (하단 `04강` 다음 링크 연결)
+    - `data/navigation.json`, `data/page-registry.json` (`2부 · 이해의 빈틈 찾기` 3강 등록 `order` 166~168 및 `references` 문헌 수 20건 → 24건 동기화)
+    - `pages/sections/thinking-with-ai.md`, `pages/sections/thinking-with-ai/references.md` (2부 1차 문헌 `[21]`~`[24]` 추가 및 `24건` 반영)
+    - `agent-logs/thinking-with-ai-expansion-checklist.md` (`3-4`~`3-6` 완료 `[x]` 갱신)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 184`, `Assets: 93`, `Routes: 184`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 184 markdown pages and 83 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`9f953e79-8adc-4587-b399-50ee4214c531`, `http://127.0.0.1:8768`, 검증 후 로컬 서버 종료):
+    - 6개 URL(`metacognition/`, `metacognition-dunning-kruger/`, `metacognition-explanatory-depth/`, `metacognition-semantic-tree/`, `metacognition-calibration/`, `references/`) 데스크톱(`1280×800`)·모바일(`390×844`) 전 항목 1차 통과
+    - 개념도 5종 `1200×900` 정상 로드, 가로 오버플로 0건, 모바일 H1 모두 1줄 깔끔 렌더링, `05강` 인라인 칩 실시간 미리보기 반영 확인, `.prompt-item__source` 독립 띠 박스 확인
+    - 브라우저 참고 메모에 따라 `06강` 확신도 콤보 칩을 `[ 90% / 80% / 70% / 60% / 50% ]`로 다듬고 재빌드 완료
+  - **독립 상위 사후 검증** (`ee123995-1587-4088-a580-6fdd4c8d7d35`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `06강` 콤보 칩 파싱 및 `dist/` 정적 HTML·이미지 무결성 확인)
+
+
+---
+
+## 작업 · 「AI와 함께 생각하기」 3코스(메타인지) 배치 3 제작 및 3코스 본편 완결 (3부 07~09강 + 개념도 3종)
+- **요청 배경**: [thinking-with-ai-expansion-checklist.md](thinking-with-ai-expansion-checklist.md)의 배치 3(3부 `점검 루틴 만들기`: 07~09강 + 한국어 개념도 3종 + 3코스 본편 전체 완결 동기화) 진행 및 4코스 진입 전 선결 마일스톤(`안 B` 왼쪽 사이드바 코스 아코디언 개편) 등록.
+- **위험도**: 높음 (High) - 신규 페이지 3종, WebP 개념도 3종, `data/navigation.json` · `data/page-registry.json` · 허브 · `06강` · 참고 문헌 동기화
+- **승인 상태**: 사전 모델 적합성 점검, 수정 범위, 검증 계획 보고 후 사용자 명시적 승인("진행") 획득하여 실행 완료
+- **변경 내역**:
+  - 신규 마크다운 3종 (`humanize-korean` 윤문 및 `prompt-page-guidelines.md` 준수):
+    - `pages/sections/thinking-with-ai/metacognition-sycophancy.md` (`07. AI가 내 편만 들 때 경계하기`)
+    - `pages/sections/thinking-with-ai/metacognition-self-regulation.md` (`08. 계획하고, 멈춰 보고, 돌아보기`)
+    - `pages/sections/thinking-with-ai/metacognition-routine.md` (`09. 나만의 주간 메타인지 점검표`)
+  - 신규 한국어 개념도 3종 (`1200×900`, WebP 52~65KB):
+    - `assets/images/thinking-with-ai/metacognition-sycophancy/concept.webp` (52.0KB)
+    - `assets/images/thinking-with-ai/metacognition-self-regulation/concept.webp` (56.2KB)
+    - `assets/images/thinking-with-ai/metacognition-routine/concept.webp` (64.7KB)
+  - 메타데이터·문서 완결 동기화:
+    - `pages/sections/thinking-with-ai/metacognition.md` (3부 07~09강 링크 활성, 9강 전체 완결)
+    - `pages/sections/thinking-with-ai/metacognition-calibration.md` (하단 `07강` 다음 링크 연결)
+    - `data/navigation.json`, `data/page-registry.json` (`3부 · 점검 루틴 만들기` 3강 등록 `order` 169~171 및 `references` 문헌 수 24건 → 27건 동기화)
+    - `pages/sections/thinking-with-ai.md`, `pages/sections/thinking-with-ai/references.md` (3부 1차 문헌 `[25]`~`[27]` 추가, Sharma et al. 2023은 `[10]` 교차 참조, `27건` 반영)
+    - `agent-logs/thinking-with-ai-expansion-checklist.md` (`3-7`~`3-10` 완료 `[x]` 갱신 및 4.5절 `안 B` 왼쪽 사이드바 코스 아코디언 개편 마일스톤 등록)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 187`, `Assets: 96`, `Routes: 187`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 187 markdown pages and 86 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 93 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`9f953e79-8adc-4587-b399-50ee4214c531`, `http://127.0.0.1:8769`, 검증 후 로컬 서버 종료):
+    - 6개 URL(`metacognition/`, `metacognition-calibration/`, `metacognition-sycophancy/`, `metacognition-self-regulation/`, `metacognition-routine/`, `references/`) 데스크톱(`1280×800`)·모바일(`390×844`) 전 항목 1차 통과
+    - 개념도 5종 `1200×900` 정상 로드, 가로 오버플로 0건, 모바일 H1 모두 1줄 렌더링, `08강` 콤보 칩 선택 시 실시간 미리보기 반영 확인, `.prompt-item__source` 독립 띠 박스 확인
+  - **독립 상위 사후 검증** (`5b1e2969-d21a-4f1e-9839-bfaa995eca5c`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `dist/` 정적 HTML·이미지 SHA-256 일치 확인)
+
+---
+
+### 2026-12-25 · 4.5절 선결 마일스톤: 안 B 왼쪽 사이드바 코스 아코디언 개편 (`NAV-1`~`NAV-3`)
+- **위험도 및 승인**: 고위험(High) · `[모델 적합성 점검]` 선보고 후 사용자 명시적 승인(`진행`) 확인
+- **변경 파일 (7개 코드/데이터/테스트 + 2개 로그)**:
+  - `core/navigation.py`: `NavigationSubItem.course: str | None = None` 선택 필드 및 비어 있지 않은 문자열 검증 추가
+  - `data/navigation.json`: `thinking-with-ai` 3개 코스(`1코스 · 제1원리 사고법`, `2코스 · 멘탈 모델`, `3코스 · 메타인지`) 43개 항목에 `course` 부여, 코스 허브 임시 `group` 제거, `부록` 단독 항목 유지 (타 6개 섹션 무변경)
+  - `core/template_engine.py`: `has_courses` 분기 기반 중첩 `.sub-nav-course-item` / `.sub-nav-course-list` / `.is-course-active` / `.sub-nav-course-overview` / `.sub-nav-standalone-item` 정적 HTML 렌더링 (SEO 정적 링크 100% 보존, 비코스 6개 섹션 출력 바이트 단위 무변경)
+  - `assets/js/navigation.js`: 코스 아코디언 토글(`.course-group-toggle`, `aria-expanded`, `aria-controls`), 활성 코스·부 자동 펼침, 재귀 `filterRows` 기반 실시간 검색 자동 전개·하이라이트·초기화 원복 구현
+  - `assets/css/site.css`: 모든 신규 코스 아코디언 스타일을 `[data-lesson-groups]` 하위 스코프로 엄격 격리하여 3단 위계(`코스 > 부 > 강`) 적용
+  - `tests/test_navigation.py`, `tests/test_template_engine.py`: `course` 스키마 및 중첩 렌더링/비코스 섹션 무변경 단위 테스트 3건 추가
+  - `agent-logs/thinking-with-ai-expansion-checklist.md`: `NAV-1`~`NAV-3` 완료(`[x]`) 반영
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 187`, `Assets: 96`, `Routes: 187`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 187 markdown pages and 86 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - **브라우저 UI 동작 및 전 섹션 사이드 이펙트 교차 검증** (`eee87f4d-7339-4a33-bb2b-86a7c0c8452c`, `http://127.0.0.1:4173`, 검증 후 서버 종료, 콘솔 오류 `0`건):
+    - Desktop `1280×800` Part A (`thinking-with-ai` 5개 URL): 기본 접힘 4줄, 활성 코스·부 자동 펼침, 클릭·키보드(`Enter`/`Space`) 토글, 실시간 검색 6개 시나리오(`멘탈 모델`, `잎사귀`, `출처`, `손그림`, 0건, 초기화 원복) 전원 **PASS**
+    - Desktop `1280×800` Part B (비코스 6개 섹션 전체: `ai-practice`, `prompt-patterns`, `prompt-snippets`, `ready-to-use`, `ai-assistant`, `image-ai`): `.sub-nav-course-item` 0건, 오버플로 0px, 그룹 헤더/활성 강조 정상 **PASS (6/6)**
+    - Mobile `390×844` Part C.1 (`thinking-with-ai/metacognition-overview/`): 드로어 열기, 내부 코스 토글 시 드로어 유지, `"2부"` 검색/초기화, `Escape` 닫기 및 포커스 복원 **PASS** (`0px` 오버플로)
+  - **독립 상위 사후 검증** (`8d139bc2-9eff-46e8-8ebc-15a51567e53d`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
+- **[차기 참고 메모] (비차단 · Scope Lock으로 이번 작업 미수정)**:
+  - 브라우저 모바일 검증(`390×844`) 중 `/prompt-snippets/`에서 `.site-navigation`이 `.site-layout` CSS Grid 안에서 `min-width: auto` 기본값 때문에 긴 `nowrap` 메뉴 제목에 밀려 `9px` 가로 오버플로가 발생하는 **기존 이슈** 관찰 (이번 `안 B` 변경과 무관). 필요 시 별도 승인을 거쳐 `.site-navigation { min-width: 0; }` 1줄 수정으로 해소 가능.
+  - `core/template_engine.py` 내부 `_render_sub_link`의 `sub_item` 타입 힌트는 추후 정리 시 `NavigationSubItem`으로 구체화 가능.
+
+---
+
+### 2026-12-25 · 3코스 허브 ‘자기 객관화’ 카드 승격 및 코스 허브 추천 배지 제거 (후속 반영)
+- **위험도 및 승인**: 중간(Medium) · `[모델 적합성 점검]` 선보고 후 사용자 명시적 승인(`승인`) 확인
+- **변경 파일 (3개 콘텐츠/데이터 + 1개 로그)**:
+  - `pages/sections/thinking-with-ai/metacognition.md`: `# 메타인지란 무엇인가요?` 직후에 `# 혹시 ‘자기 객관화’와 같은 말인가요?` 카드 전진 배치
+  - `pages/sections/thinking-with-ai/metacognition-overview.md`: 중복 카드 제거 후 첫 카드 말미에 `[3코스 안내 페이지](/thinking-with-ai/metacognition/)` 1줄 링크 배치
+  - `data/navigation.json`: `thinking-with-ai` 1·2·3코스 최상단 허브 3건(`first-principles`, `mental-models`, `metacognition`)의 `"featured": true` 제거 (개별 강의 8건의 추천 배지는 유지, 타 6개 섹션 무변경)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**: `python3 scripts/build.py` (Exit `0`, `Pages: 187`, `Assets: 96`, `Routes: 187`), `python3 scripts/build.py --check` (Exit `0`), `python3 scripts/audit_prompts.py` (Exit `0`), `python3 -m unittest discover -s tests` (Exit `0`, `Ran 96 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/기능 검증** (`eee87f4d-7339-4a33-bb2b-86a7c0c8452c`, `http://127.0.0.1:4174`, 검증 후 서버 종료, 콘솔 오류 `0`건):
+    - 1·2·3코스 허브 3건 모두 추천 배지 0건 및 1줄 표시(`Range.getClientRects().length === 1`), 개별 강의 추천 배지 8건 유지 확인
+    - `metacognition/` 승격 카드 데스크톱(`1280×800`)·모바일(`390×844`) 0px 오버플로 및 리터럴 기호 0건 확인
+    - `metacognition-overview/` 중복 카드 제거 및 `3코스 안내 페이지` 링크 정상 동작 확인
+  - **독립 상위 사후 검증** (`0ea2c7e0-44f0-4499-ad11-4762cb5ae8b5`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
+
+---
+
+### 2026-12-25 · 3코스 연계 `프롬프트 한 스푼` 확장 (`3-S1`~`3-S5`)
+- **위험도 및 승인**: 중간(Medium) · `[모델 적합성 점검]` 선보고 후 사용자 명시적 승인(`승인`) 확인
+- **변경 파일 (신규 5개 + 수정 10개)**:
+  - 신규 `pages/sections/prompt-snippets/` 5종 (1차 원전 인용 · `humanize-korean` 윤문 · 정적 한 줄 + 인라인 칩 2종 · `source:` 독립 띠 박스):
+    - `semantic-tree.md` (`✍️ 정리 & 표현`, Ausubel 1968 · Musk 2015 AMA)
+    - `explanatory-depth-check.md` (`🔍 검토 & 문제 찾기`, Rozenblit & Keil 2002)
+    - `confidence-calibration.md` (`🔍 검토 & 문제 찾기`, Lichtenstein, Fischhoff & Phillips 1977/1982)
+    - `ai-sycophancy-check.md` (`🔍 검토 & 문제 찾기`, Sharma et al. 2023/ICLR 2024)
+    - `metacognitive-loop.md` (`🪞 회고 & 자산화`, Zimmerman 2002 · Schraw & Moshman 1995)
+  - 메타데이터·허브 3종: `data/navigation.json` (5건 등록), `data/page-registry.json` (`order` `172`~`176`), `pages/sections/prompt-snippets.md` (목적별 가이드맵 5건 링크 추가)
+  - 3코스 양방향 상호 링크 5종: `metacognition-explanatory-depth.md`, `metacognition-semantic-tree.md`, `metacognition-calibration.md`, `metacognition-sycophancy.md`, `metacognition-self-regulation.md`
+  - 체크리스트: `agent-logs/thinking-with-ai-expansion-checklist.md` (`3-S1`~`3-S5` 완료 `[x]` 반영)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 192`, `Assets: 96`, `Routes: 192`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 192 markdown pages and 86 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`52ca1fa8-bf5d-4b7a-b337-7abeb41714f4`, `http://127.0.0.1:4175`, 검증 후 서버 종료, 콘솔 오류 `0`건):
+    - 신규 5종 데스크톱(`1280×800`)·모바일(`390×844` 스팟 체크) 전원 **PASS** (`0px` 오버플로, 리터럴 `*`·백틱 `0`건, `.prompt-item__source` 카드 외부 독립 렌더링)
+    - 1번 정적 한 줄 프롬프트(미리보기 없음) vs 2·3번 인라인 칩 프롬프트(콤보 선택 및 텍스트 적용 시 실시간 미리보기 즉시 갱신, `자유 입력` 프리셋 0건) 확인
+    - `/prompt-snippets/` 허브·사이드바 및 3코스 본편 양방향 링크 HTTP `200` 확인
+  - **독립 상위 사후 검증** (`de90a3f4-d52c-457a-a990-512e9779c9df`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
+
+---
+
+### 2026-12-25 · 4코스(시스템 사고) 1차 배치 (`4-0` 허브 + `1부` 01~03강 + 개념도 4종)
+- **위험도 및 승인**: 중간(Medium) · `[모델 적합성 점검]` 선보고 후 사용자 명시적 승인(`진행`) 확인
+- **변경 파일 (신규 4개 마크다운 + 4개 WebP 개념도 + 수정 6개)**:
+  - 신규 `pages/sections/thinking-with-ai/` 4종 (1차 원전 인용 · `humanize-korean` 윤문 · 인라인 칩 프롬프트 · `source:` 독립 띠 박스):
+    - `systems-thinking.md` (`시스템 사고 · 얽힌 구조 읽기`, 4코스 허브)
+    - `systems-thinking-iceberg.md` (`01. 고친 줄 알았는데 왜 또 터질까요?`, Senge 1990 · Goodman 2002)
+    - `systems-thinking-stocks-flows.md` (`02. 쌓이는 것과 흐르는 것`, Meadows 2008)
+    - `systems-thinking-feedback-loops.md` (`03. 눈덩이와 온도조절기`, Meadows 2008)
+  - 신규 `1200×900` 한국어 개념도 WebP 4종 (각 56~61KB, 잔여 PNG 0건, `og-cover.png` 무결):
+    - `assets/images/thinking-with-ai/{systems-thinking,systems-thinking-iceberg,systems-thinking-stocks-flows,systems-thinking-feedback-loops}/concept.webp`
+  - 메타데이터·문서·테스트 동기화:
+    - `data/navigation.json` (`4코스 · 시스템 사고` 4항목 등록, 허브 무배지, `references` 30건 동기화)
+    - `data/page-registry.json` (`order` `177`~`180`, `references` 30건 동기화)
+    - `pages/sections/thinking-with-ai.md` (`네 번째 학습 주제` 추가 및 `참고 문헌 30건 보기`)
+    - `pages/sections/thinking-with-ai/references.md` (4코스 제작 과정 + `[28]` Meadows 2008, `[29]` Senge 1990, `[30]` Goodman 2002 추가 + 하단 4코스 목차 링크)
+    - `tests/test_template_engine.py` (`4코스 · 시스템 사고` 검증 및 `nav_data` 기반 동적 코스 수 단언 반영)
+    - `agent-logs/thinking-with-ai-expansion-checklist.md` (`4-0`~`4-3` 완료 `[x]` 반영)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 196`, `Assets: 100`, `Routes: 196`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 196 markdown pages and 90 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`f3c076f7-2499-482f-9426-7e6b1e5a7381`, `http://127.0.0.1:4176`, 검증 후 서버 종료, 콘솔 오류 `0`건):
+    - `/thinking-with-ai/` 사이드바 5줄 접힘(`1~4코스` + `부록`), `4코스` 자동 펼침 및 허브 1줄 무배지(`Range.getClientRects().length = 1`) 확인
+    - 신규 4개 페이지 모두 `1200×900` WebP 정상 로드, 콤보 칩 실시간 미리보기 반영, `.prompt-item__source` 카드 외부 독립 렌더링, 데스크톱(`1280×800`)·모바일(`390×844`) `0px` 오버플로 확인
+  - **독립 상위 사후 검증** (`525ebdb8-9d1f-4551-a4fe-a2ce0068066c`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
+
+---
+
+### 2026-12-25 · 4코스(시스템 사고) 2차 배치 (`2부` 04~06강 + 개념도 3종)
+- **위험도 및 승인**: 중간(Medium) · `[모델 적합성 점검]` 선보고 후 사용자 명시적 승인(`진행`) 확인
+- **변경 파일 (신규 3개 마크다운 + 3개 WebP 개념도 + 수정 7개)**:
+  - 신규 `pages/sections/thinking-with-ai/` 3종 (1차 원전 인용 · `humanize-korean` 윤문 · 인라인 칩 프롬프트 · `source:` 독립 띠 박스):
+    - `systems-thinking-delays.md` (`04. 오늘 한 일이 왜 석 달 뒤에 나타날까요?`, Meadows 2008 Ch.2)
+    - `systems-thinking-archetypes.md` (`05. 임시방편이 병을 키우는 구조`, Senge 1990 Ch.6 · Meadows 2008 Ch.5)
+    - `systems-thinking-traps.md` (`06. 모두에게 합리적인데 다 같이 망하는 이유`, Hardin 1968 · Meadows 2008 Ch.5)
+  - 신규 `1200×900` 한국어 개념도 WebP 3종 (각 63~71KB, 잔여 PNG 0건):
+    - `assets/images/thinking-with-ai/{systems-thinking-delays,systems-thinking-archetypes,systems-thinking-traps}/concept.webp`
+  - 메타데이터·문서 동기화:
+    - `pages/sections/thinking-with-ai/systems-thinking.md` (2부 04~06강 링크 활성)
+    - `pages/sections/thinking-with-ai/systems-thinking-feedback-loops.md` (하단 `04강` 다음 링크 추가)
+    - `data/navigation.json`, `data/page-registry.json` (`2부 · 시스템이 우리를 속이는 이유` 3강 등록 `order` `181`~`183` 및 `references` 31건 동기화)
+    - `pages/sections/thinking-with-ai.md`, `pages/sections/thinking-with-ai/references.md` (2부 제작 과정 반영 및 `[31]` Garrett Hardin 1968 추가, `31건` 반영)
+    - `agent-logs/thinking-with-ai-expansion-checklist.md` (`4-4`~`4-6` 완료 `[x]` 반영)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 199`, `Assets: 103`, `Routes: 199`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 199 markdown pages and 93 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`f3c076f7-2499-482f-9426-7e6b1e5a7381`, `http://127.0.0.1:4177`, 검증 후 서버 종료, 콘솔 오류 `0`건):
+    - `4코스` + `2부` 자동 펼침, 3종 `1200×900` WebP 정상 로드, 콤보 칩 실시간 미리보기 반영, 외부 링크(`second-order-effect`, `follow-incentives`) HTTP 200, `.prompt-item__source` 카드 외부 독립 렌더링, 데스크톱(`1280×800`)·모바일(`390×844`) `0px` 오버플로 확인
+  - **독립 상위 사후 검증** (`d1bbb3eb-7a14-4153-a44d-9acffe2013dd`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
+- **[차기 참고 메모] (비차단)**: Batch 3(3부 완결) 시점에 `references.md` 48행의 4코스 개념도 설명에 2·3부 대표 개념도 예시도 함께 통합 정리 권장.
+
+---
+
+### 2026-12-25 · 최종 배치: 4코스(시스템 사고) 3부 완결 (`07~09강` + 개념도 3종) 및 연계 `프롬프트 한 스푼` 4종 (`4-S1`~`4-S4`)
+- **위험도 및 승인**: 중간(Medium) · `[모델 적합성 점검]` 선보고 후 사용자 명시적 승인(`진행`) 확인
+- **변경 파일 (신규 7개 마크다운 + 3개 WebP 개념도 + 수정 11개)**:
+  - 4코스 3부 신규 3종 (`pages/sections/thinking-with-ai/`):
+    - `systems-thinking-leverage.md` (`07. 숫자만 고쳐서는 바뀌지 않습니다`, Meadows 1999 · 2008)
+    - `systems-thinking-unintended.md` (`08. 2차·3차 파급효과와 정책 저항`, Meadows 2008)
+    - `systems-thinking-map.md` (`09. 내 문제의 시스템 지도 한 장 그리기`, 1~8강 종합 워크시트 & AI 진단)
+  - 신규 `1200×900` 한국어 개념도 WebP 3종 (53~64KB, 잔여 PNG 0건):
+    - `assets/images/thinking-with-ai/{systems-thinking-leverage,systems-thinking-unintended,systems-thinking-map}/concept.webp`
+  - 4코스 연계 `프롬프트 한 스푼` 신규 4종 (`pages/sections/prompt-snippets/`):
+    - `iceberg-model.md` (`🔍 검토 & 문제 찾기`, 01강 양방향 연결)
+    - `feedback-loops.md` (`🧭 아이디어 & 판단`, 03강 양방향 연결)
+    - `fixes-that-fail.md` (`🔍 검토 & 문제 찾기`, 05강 양방향 연결)
+    - `leverage-points.md` (`🧭 아이디어 & 판단`, 07강 양방향 연결)
+  - 메타데이터·허브·양방향 링크·참고문헌 완결 동기화:
+    - `pages/sections/thinking-with-ai/systems-thinking.md` (3부 07~09강 활성, `(예정)` 0건, 4코스 9강 완결)
+    - `systems-thinking-traps.md` (`07강` 다음 링크), `systems-thinking-iceberg.md` / `systems-thinking-feedback-loops.md` / `systems-thinking-archetypes.md` (각 `4-S1`~`4-S3` 상호 링크)
+    - `pages/sections/prompt-snippets.md` (가이드맵 4건 추가), `pages/sections/thinking-with-ai.md` (`참고 문헌 32건 보기`)
+    - `pages/sections/thinking-with-ai/references.md` (4코스 1~3부 제작 과정·개념도 요약 통합 + `[32]` Donella H. Meadows 1999 추가, `32건`)
+    - `data/navigation.json`, `data/page-registry.json` (`order` `184`~`190`, `references` `32건`)
+    - `agent-logs/thinking-with-ai-expansion-checklist.md` (`4-7`~`4-10`, `4-S1`~`4-S4` 전 항목 완료 `[x]` 마감)
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 206`, `Assets: 106`, `Routes: 206`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 206 markdown pages and 96 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`f3c076f7-2499-482f-9426-7e6b1e5a7381`, `http://127.0.0.1:4178`, 검증 후 서버 종료, 콘솔 오류 `0`건):
+    - 4코스 9/9강 활성, `3부` 아코디언 자동 펼침, 최종 3종 `1200×900` WebP 정상 로드, `09강` 워크시트 및 1~4코스 요약표 확인
+    - 연계 스니펫 4종 정적 한 줄(미리보기 없음) vs 칩 프롬프트(실시간 미리보기) 분리, 콤보 칩 실시간 갱신, 양방향 링크 HTTP 200, `.prompt-item__source` 카드 외부 독립 렌더링, 데스크톱(`1280×800`)·모바일(`390×844`) `0px` 오버플로 확인
+  - **독립 상위 사후 검증** (`e2947880-0269-4e12-a725-ed8abdcb2776`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)

@@ -118,6 +118,21 @@ class LoadNavigationValidationTests(unittest.TestCase):
         section = _minimal_section(items=[_minimal_item(route="no-slash-path")])
         self._assert_load_error({"version": 1, "sections": [section]}, "directory path")
 
+    def test_item_valid_course_loads(self) -> None:
+        section = _minimal_section(items=[_minimal_item(course="1코스 · 테스트")])
+        data_dir, tmp = _write_nav_dir({"version": 1, "sections": [section]})
+        try:
+            navigation = load_navigation(data_dir)
+        finally:
+            tmp.cleanup()
+        item = navigation.sections[0].items[0]
+        self.assertEqual(item.course, "1코스 · 테스트")
+        self.assertEqual(item.to_public_dict()["course"], "1코스 · 테스트")
+
+    def test_item_empty_course_raises(self) -> None:
+        section = _minimal_section(items=[_minimal_item(course="   ")])
+        self._assert_load_error({"version": 1, "sections": [section]}, "course must be a non-empty string")
+
 
 if __name__ == "__main__":
     unittest.main()
