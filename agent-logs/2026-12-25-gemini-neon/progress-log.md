@@ -584,3 +584,16 @@
   - `pages/sections/prompt-snippets/negative-capability.md` (48행): `아래 고민에 대해` → `아래 고민은`
   - `pages/sections/prompt-snippets/lateral-thinking.md` (70행): `아래 주제에 대해` → `아래 주제를 놓고`
   - 재검증: `python3 scripts/build.py` (`Pages: 230`, Exit `0`), `python3 scripts/audit_prompts.py` (Exit `0`), `python3 -m unittest discover -s tests` (`Ran 97 tests`, `OK (skipped=3)`) — `[차기 참고 메모]` 3건 모두 반영 완료
+
+
+---
+
+### 2026-12-25 · 5코스 09강 (`thinking-fast-slow-framing.md`) 도입부 보강 및 전체 문장 다듬기
+- **요청 및 승인**: 도입부에 “‘아’ 다르고 ‘어’ 다르다” 속담과 프레이밍 효과의 차이 반영 후 전체 페이지 검토 → 추가 개선안 3건(전염병 실험 대책 B 조건 보충, 25행 표 중복 전환 문장화, 생각의 원칙 윤문) 사용자 명시적 승인("개선해줘") 확인하여 반영.
+- **변경 파일**: `pages/sections/thinking-with-ai/thinking-fast-slow-framing.md` (`+4/-4`, 11·21·25·65행 수정, `humanize-korean` S1 0건)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS)**
+  - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 230`, `Assets: 120`, `Routes: 230`)
+  - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 230 markdown pages and 110 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **독립 상위 사후 검증** (`e77cc278-0df2-432d-abac-db5bec19640c`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `dist/` 정적 HTML 4개 문단 및 `.prompt-item__source` 카드 외부 분리 확인)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
