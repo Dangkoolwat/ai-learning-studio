@@ -1824,7 +1824,7 @@
     {
       "id": "thinking-with-ai-references",
       "title": "부록 · 제작 안내 및 출처",
-      "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 32건을 모았습니다.",
+      "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 34건을 모았습니다.",
       "route": "/thinking-with-ai/references/",
       "source": "pages/sections/thinking-with-ai/references.md",
       "type": "static-prompt",

@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 32건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 34건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -138,6 +138,10 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 [31] Garrett Hardin (1968). The Tragedy of the Commons. Science, 162(3859), 1243-1248. 공유지의 비극 원전.
 
 [32] Donella H. Meadows (1999). Leverage Points: Places to Intervene in a System. The Sustainability Institute. 시스템 개입 지렛대 12단계 원전.
+
+[33] Barbara L. Fredrickson & Tomi-Ann Roberts (1997). Objectification Theory: Toward Understanding Women's Lived Experiences and Mental Health Risks. Psychology of Women Quarterly, 21(2), 173-206. 자기 대상화(Self-objectification) 개념 원전.
+
+[34] Ethan Kross, Özlem Ayduk & Walter Mischel (2005). When Asking "Why" Does Not Hurt: Distinguishing Rumination From Reflective Processing of Negative Emotions. Psychological Science, 16(9), 709-715. 자기 거리 두기(Self-distancing) 개념 원전.
 
 ---
 

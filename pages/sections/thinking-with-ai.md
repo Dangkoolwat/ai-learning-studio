@@ -222,4 +222,4 @@ MIT 시스템 다이내믹스 연구자 도넬라 메도스(Donella H. Meadows)�
 
 ---
 
-[이 학습 공간의 제작 배경과 참고 문헌 32건 보기](/thinking-with-ai/references/)
+[이 학습 공간의 제작 배경과 참고 문헌 34건 보기](/thinking-with-ai/references/)

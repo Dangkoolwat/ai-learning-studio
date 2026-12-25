@@ -301,6 +301,7 @@ html[data-theme-mode="dark"] .site-theme-toggle__icon--moon {
   position: sticky;
   top: var(--als-space-4);
   align-self: start;
+  min-width: 0;
   padding: 1.25rem 0.85rem;
   border: 1px solid var(--site-border);
   border-radius: var(--site-radius);

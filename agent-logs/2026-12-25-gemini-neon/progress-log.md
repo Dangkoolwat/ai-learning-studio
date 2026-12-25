@@ -324,3 +324,20 @@
     - 4코스 9/9강 활성, `3부` 아코디언 자동 펼침, 최종 3종 `1200×900` WebP 정상 로드, `09강` 워크시트 및 1~4코스 요약표 확인
     - 연계 스니펫 4종 정적 한 줄(미리보기 없음) vs 칩 프롬프트(실시간 미리보기) 분리, 콤보 칩 실시간 갱신, 양방향 링크 HTTP 200, `.prompt-item__source` 카드 외부 독립 렌더링, 데스크톱(`1280×800`)·모바일(`390×844`) `0px` 오버플로 확인
   - **독립 상위 사후 검증** (`e2947880-0269-4e12-a725-ed8abdcb2776`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
+- **Git 커밋 및 푸시**: `1907ef4` (`origin/main`, 62개 파일 반영, `.env*` 및 민감 정보 스캔 0건)
+
+---
+
+### 2026-12-25 · ‘자기 대상화(Self-objectification)’ 보강 및 모바일 `.site-navigation` `9px` 오버플로 보완
+- **위험도 및 승인**: 높음(High — 공통 CSS `assets/css/site.css` 1줄 수정 포함) · `[모델 적합성 점검]` 선보고 후 사용자 명시적 승인 및 커밋·푸시 지시 확인
+- **변경 파일 (6개 코드/콘텐츠/데이터 + 1개 로그)**:
+  - `assets/css/site.css`: `.site-navigation`에 `min-width: 0;` 1줄 추가 (모바일 CSS Grid `1fr` 트랙에서 긴 `nowrap` 메뉴 항목이 유발하던 `9px` 가로 오버플로 해소)
+  - `pages/sections/thinking-with-ai/metacognition.md`: `# 혹시 ‘자기 객관화’와 같은 말인가요?` 카드 하단에 `Self-objectification`(Fredrickson & Roberts 1997) vs `자기 거리 두기(Self-distancing, Kross et al. 2005)` · `자기 인식(Self-awareness)` · `메타인지 점검·조절` 구분 보강
+  - `pages/sections/thinking-with-ai/references.md`, `thinking-with-ai.md`, `data/navigation.json`, `data/page-registry.json`: `[33]` Fredrickson & Roberts (1997), `[34]` Kross, Ayduk & Mischel (2005) 추가 및 `34건` 동기화
+- **검증 결과**: **PASS**
+  - **빌드·감사·테스트**: `python3 scripts/build.py` (Exit `0`, `Pages: 206`, `Assets: 106`, `Routes: 206`), `build.py --check` (Exit `0`), `audit_prompts.py` (Exit `0`), `unittest` (`Ran 96 tests`, `OK (skipped=3)`, Exit `0`)
+  - **브라우저 검증** (`f3c076f7-2499-482f-9426-7e6b1e5a7381`, `http://127.0.0.1:4179`, 검증 후 서버 종료, 콘솔 오류 `0`건):
+    - 모바일 `390×844` & `320×568` `/prompt-snippets/` 드로어 열림 `docOverflowX = 0` (`9px → 0px` 완전 해소, 말줄임표 정상), 데스크톱 `1280×800` 사이드바 `290px` 무회귀 확인
+    - `metacognition/` 보강 문단 및 `references/` `[33]`·`[34]` (`34건`) 정상 렌더링 확인
+  - **독립 상위 사후 검증** (`2b73a943-3dd8-49c8-aa5d-9e231bdfe9d4`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
+- **[차기 참고 메모] (비차단)**: `metacognition.md` 소제목 `###`→`##` 헤딩 단계 정돈 및 `references.md` `[33]`·`[34]` 3코스 섹션 배치는 추후 정리 시 검토 가능.
