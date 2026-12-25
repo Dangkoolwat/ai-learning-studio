@@ -536,3 +536,15 @@
   - **독립 상위 사후 검증** (`dc5881b4-9a5b-4f19-979e-b3e69de5be98`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `dist/` 7개 HTML 표 DOM 일치 확인)
   - **브라우저 검증** (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8781`, 검증 후 서버 종료): 7개 페이지 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 코스 비교표 모바일 열 폭 `54px → 81px` (+50%)·높이 `801px → 725px` 개선 및 표 내 `strong` 하이라이트 미번짐(`backgroundImage: none`) 확인
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · 5코스 허브에 ‘AI 빠른 모드 vs 깊은 사고 모드’ 부연 설명 카드 추가
+- **요청 및 승인**: 5코스 개요 페이지(`pages/sections/thinking-with-ai/thinking-fast-slow.md`)에 시스템 1·2와 AI 모델(Fast/Flash vs Thinking/Reasoning)의 비교 및 주의점 부연 설명 카드 추가 제안 → 사용자 명시적 승인("반영하고 커밋 푸쉬") 확인 후 실행.
+- **변경 파일**: `pages/sections/thinking-with-ai/thinking-fast-slow.md` (`+22 -0`, 첫 카드 직후 독립 카드 추가: 3열×3행 비교표, 일상 활용 예시, `다만, 여기서부터는 다릅니다 (주의할 점)` 2가지)
+- **검증 결과**: **PASS (단일 세션 보상 검증 + 브라우저 데스크톱·모바일 교차 검증)**
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 226`, `Assets: 120`, `Routes: 226`)
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - 브라우저 검증 (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8782`, 검증 후 서버 종료): 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 3열×3행 표 및 스타일 A 볼드 강조 3곳·`✦` 정상 렌더링, `.prompt-item__source` 카드 외부 독립 렌더링 확인
