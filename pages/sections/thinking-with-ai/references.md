@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 34건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 44건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -38,7 +38,7 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 세 번째 수업은 AI의 매끄러운 요약과 답변 앞에서 생기는 ‘안다는 착각’을 점검하기 위해, 인지심리학 1차 논문을 AI 입문자 눈높이로 재구성했습니다.
 
-- **1차 논문 중심 구성**: 존 플라벨(1979)의 메타인지 모니터링·조절 모형, 로버트 비요크(1994)의 바람직한 어려움, 코리아트·비요크(2005)의 유창성 착각, 크루거·더닝(1999)의 초입 과신 연구(1부), 로젠블리트·카일(2002)의 설명 깊이의 착각, 오수벨(1968)의 유의미 학습, 리히텐슈타인·피쇼프·필립스(1982)의 확신도 보정 연구(2부), 그리고 AI 동조 편향([10])·인지 위임(2016)·자기조절학습(2002) 연구(3부)를 3부 9강으로 체계화했습니다.
+- **1차 논문 중심 구성**: 존 플라벨(1979)의 메타인지 모니터링·조절 모형, 로버트 비요크(1994)의 바람직한 어려움, 코리아트·비요크(2005)의 유창성 착각, 크루거·더닝(1999)의 초입 과신 연구(1부), 로젠블리트·카일(2002)의 설명 깊이의 착각, 오수벨(1968)의 유의미 학습, 리히텐슈타인·피쇼프·필립스(1982)의 확신도 보정 연구(2부), 그리고 AI 동조 편향([10])·인지 위임(2016)·자기조절학습(2002) 연구(3부)와 실전 훈련 연구([35]~[44], 4부)를 4부 12강으로 체계화했습니다.
 - **개념도 인포그래픽 및 AI 점검 실습**: 추상적인 심리학 개념을 한눈에 파악할 수 있도록 각 강의마다 한국어 개념도를 직접 제작하고, 바로 복사해 쓰는 AI 점검 프롬프트를 붙였습니다.
 
 ## 네 번째 수업 ‘시스템 사고 · 얽힌 구조 읽기’ 제작 과정
@@ -142,6 +142,28 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 [33] Barbara L. Fredrickson & Tomi-Ann Roberts (1997). Objectification Theory: Toward Understanding Women's Lived Experiences and Mental Health Risks. Psychology of Women Quarterly, 21(2), 173-206. 자기 대상화(Self-objectification) 개념 원전.
 
 [34] Ethan Kross, Özlem Ayduk & Walter Mischel (2005). When Asking "Why" Does Not Hurt: Distinguishing Rumination From Reflective Processing of Negative Emotions. Psychological Science, 16(9), 709-715. 자기 거리 두기(Self-distancing) 개념 원전.
+
+## 메타인지 ‘4부 · 실전 훈련’ 참고 자료
+
+[35] Education Endowment Foundation (2025 확인). Teaching and Learning Toolkit: Metacognition and Self-Regulation. 메타인지·자기조절 전략의 학습 효과(약 7~8개월 추가 진전) 종합.
+
+[36] Maria Theobald (2021). Self-Regulated Learning Training Programs Enhance University Students' Academic Performance, Self-Regulated Learning Strategies, and Motivation: A Meta-Analysis. Contemporary Educational Psychology, 66, 101976. 대학생 자기조절 학습 훈련 메타분석.
+
+[37] John L. Nietfeld, Li Cao & Jason W. Osborne (2006). The Effect of Distributed Monitoring Exercises and Feedback on Performance, Monitoring Accuracy, and Self-Efficacy. Metacognition and Learning, 1(2), 159-179. 점검 연습과 피드백의 보정 효과 연구.
+
+[38] Tyler M. Miller & Lisa Geraci (2011). Training Metacognition in the Classroom: The Influence of Incentives and Feedback on Exam Predictions. Metacognition and Learning, 6(3), 303-314. 시험 점수 예측 훈련과 그 한계 연구.
+
+[39] Giada Di Stefano, Francesca Gino, Gary P. Pisano & Bradley R. Staats (2016). Making Experience Count: The Role of Reflection in Individual Learning. Harvard Business School Working Paper, No. 14-093. 하루 15분 성찰 회고 실험.
+
+[40] John Hattie & Helen Timperley (2007). The Power of Feedback. Review of Educational Research, 77(1), 81-112. 피드백 4수준(과제·과정·자기조절·자기) 모형 원전.
+
+[41] Benedikt Wisniewski, Klaus Zierer & John Hattie (2020). The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research. Frontiers in Psychology, 10, 3087. 435개 연구 피드백 메타분석.
+
+[42] Benjamin Harkin et al. (2016). Does Monitoring Goal Progress Promote Goal Attainment? A Meta-Analysis of the Experimental Evidence. Psychological Bulletin, 142(2), 198-229. 목표 진행 점검과 기록의 효과 메타분석.
+
+[43] Benjamin Baird, Michael D. Mrazek, Dawa T. Phillips & Jonathan W. Schooler (2014). Domain-Specific Enhancement of Metacognitive Ability Following Meditation Training. Journal of Experimental Psychology: General, 143(5), 1972-1979. 명상 훈련 뒤 메타인지의 영역별 변화 연구.
+
+[44] Michael D. Mrazek, Michael S. Franklin, Dawa T. Phillips, Benjamin Baird & Jonathan W. Schooler (2013). Mindfulness Training Improves Working Memory Capacity and GRE Performance While Reducing Mind Wandering. Psychological Science, 24(5), 776-781. 마음챙김 훈련과 딴생각 감소 연구.
 
 ---
 

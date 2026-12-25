@@ -58,6 +58,4 @@ description: 이번 주에 배운 주제, 확신했던 판단, AI와 나눈 결�
 
 [전체 목차](/thinking-with-ai/metacognition/) · [참고 자료 및 출처](/thinking-with-ai/references/)
 
-[이전 · 08. 계획하고, 멈춰 보고, 돌아보기](/thinking-with-ai/metacognition-self-regulation/)
-
-[AI와 함께 생각하기 처음으로](/thinking-with-ai/)
+[이전 · 08. 계획하고, 멈춰 보고, 돌아보기](/thinking-with-ai/metacognition-self-regulation/) · [다음 · 10. 예측하고 글로 돌아보기](/thinking-with-ai/metacognition-practice-reflect/)

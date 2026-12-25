@@ -458,6 +458,13 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-effective-feedback",
+          "label": "피드백 제대로 요청하기: 칭찬 대신 고칠 지점 받기",
+          "description": "“괜찮아?” 대신 과제·과정·자기조절 수준으로 질문을 바꿔, 칭찬만 돌아오는 피드백을 바로 고칠 수 있는 구체적 지점으로 바꿉니다. (피드백 4수준 / Feedback Levels)",
+          "route": "/prompt-snippets/effective-feedback/",
+          "group": "🔍 검토 & 문제 찾기"
+        },
+        {
           "id": "prompt-snippets-iceberg-model",
           "label": "빙산 모델: 사건 아래 구조 찾기",
           "description": "눈앞에 터진 사건에서 반복 패턴, 원인 구조, 숨은 생각의 틀까지 4층으로 내려가 반복 문제를 끊을 개입점을 찾습니다. (빙산 모델 / Iceberg Model)",
@@ -743,6 +750,13 @@
           "route": "/prompt-snippets/metacognitive-loop/",
           "group": "🪞 회고 & 자산화",
           "featured": true
+        },
+        {
+          "id": "prompt-snippets-prediction-gap-review",
+          "label": "예측-결과 차이 회고: 3줄로 다음 행동 정하기",
+          "description": "시작 전에 결과를 숫자로 예측하고 끝난 뒤 실제와 비교해, 빗나간 이유와 잘된 것·안 된 것·다음 행동 3줄 회고로 내 감각을 보정합니다. (예측 보정 · 성찰 회고 / Prediction & Reflection)",
+          "route": "/prompt-snippets/prediction-gap-review/",
+          "group": "🪞 회고 & 자산화"
         }
       ]
     },
@@ -1298,6 +1312,31 @@
           "group": "3부 · 점검 루틴 만들기"
         },
         {
+          "id": "thinking-with-ai-metacognition-practice-reflect",
+          "label": "10. 예측하고 글로 돌아보기",
+          "description": "시작 전 숫자 예측과 결과 비교, 네 가지 전략 질문, 하루 15분 3줄 회고로 “이해한 느낌”을 확인 가능한 기록으로 바꿉니다.",
+          "route": "/thinking-with-ai/metacognition-practice-reflect/",
+          "course": "3코스 · 메타인지",
+          "group": "4부 · 메타인지 실전 훈련"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-practice-feedback",
+          "label": "11. 구체적 피드백과 중간 점검",
+          "description": "칭찬 대신 고칠 지점을 얻는 피드백 4수준, 결과·과정 목표와 기록 체크포인트, 주의 되돌리기 습관과 그 한계를 익힙니다.",
+          "route": "/thinking-with-ai/metacognition-practice-feedback/",
+          "course": "3코스 · 메타인지",
+          "group": "4부 · 메타인지 실전 훈련"
+        },
+        {
+          "id": "thinking-with-ai-metacognition-training",
+          "label": "12. 4주 메타인지 훈련표와 AI 코치",
+          "description": "10~11강에서 익힌 여섯 가지 습관을 4주 동안 한 주에 하나씩 쌓아 올리는 누적 훈련표, 연구 효과와 한계, AI 주간 코치 프롬프트로 마무리합니다.",
+          "route": "/thinking-with-ai/metacognition-training/",
+          "featured": true,
+          "course": "3코스 · 메타인지",
+          "group": "4부 · 메타인지 실전 훈련"
+        },
+        {
           "id": "thinking-with-ai-systems-thinking",
           "label": "시스템 사고 · 얽힌 구조 읽기",
           "description": "눈앞의 사건만 덮다 문제가 되풀이되는 이유를 찾고, 연결·흐름·피드백 구조로 전체를 읽는 시스템 사고를 익힙니다.",
@@ -1384,7 +1423,7 @@
         {
           "id": "thinking-with-ai-references",
           "label": "부록 · 제작 안내 및 출처",
-          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 34건을 모았습니다.",
+          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 44건을 모았습니다.",
           "route": "/thinking-with-ai/references/"
         }
       ]

@@ -342,3 +342,58 @@
   - **독립 상위 사후 검증** (`2b73a943-3dd8-49c8-aa5d-9e231bdfe9d4`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
 - **Git 커밋 및 푸시**: `118e713` (`origin/main`, 7개 파일 반영, `.env*` 및 민감 정보 스캔 0건)
 - **후속 문장·헤딩 정돈 (미커밋)**: 사용자 승인 후 `pages/sections/thinking-with-ai/metacognition.md` 소제목 `###`→`##` 정돈 및 마무리 문장을 `메타인지 방식` 표현으로 다듬고 빌드·감사·테스트 통과 확인.
+
+
+---
+
+### 2026-12-25 · 메타인지 ‘실전 · 4주 훈련’ 페이지 및 연계 프롬프트 한 스푼 2종 추가 (방안 B)
+- **위험도 및 승인**: 중간(Medium) · 수정 범위, 개념도 제작, 검증 계획 사전 보고 후 사용자 명시적 승인("1. 권장사항으로 굳이 넘버링 필요없음 / 2. 개념 사진은 당연히 있어야 함 / 3. 작업하시오") 확인 후 실행
+- **신규 파일 (4개)**:
+  - `pages/sections/thinking-with-ai/metacognition-training.md` (`실전 · 4주 메타인지 훈련`, `static-prompt`, 6가지 습관·4주 누적 훈련표·AI 주간 코치 프롬프트·연구 한계 명시)
+  - `assets/images/thinking-with-ai/metacognition-training/concept.webp` (`1200×900`, 42.5KB, 4주 메타인지 훈련 계단 개념도, 신규 파일만 개별 WebP 변환하여 기존 이미지 무변경)
+  - `pages/sections/prompt-snippets/effective-feedback.md` (`피드백 제대로 요청하기: 칭찬 대신 고칠 지점 받기`, `🔍 검토 & 문제 찾기`)
+  - `pages/sections/prompt-snippets/prediction-gap-review.md` (`예측-결과 차이 회고: 3줄로 다음 행동 정하기`, `🪞 회고 & 자산화`)
+- **수정 파일 (7개)**:
+  - `data/navigation.json`, `data/page-registry.json` (`order` 191~193 등록, 3코스 `실전 훈련` 그룹을 `3부 · 점검 루틴 만들기` 바로 아래 배치, 참고 문헌 `34건 → 44건` 동기화)
+  - `pages/sections/thinking-with-ai/metacognition.md` (한눈에 보는 표 및 3부 아래 `# 실전 훈련` 섹션 추가, 도입부 `3부 9강과 실전 4주 훈련` 반영)
+  - `pages/sections/thinking-with-ai/metacognition-routine.md` (하단 `다음 · 실전 · 4주 메타인지 훈련` 링크 연결)
+  - `pages/sections/thinking-with-ai/references.md`, `pages/sections/thinking-with-ai.md` (`[35]`~`[44]` 신규 1차 문헌 10건 추가 및 `44건` 동기화)
+  - `pages/sections/prompt-snippets.md` (`🔍 검토 & 문제 찾기`, `🪞 회고 & 자산화` 가이드맵에 신규 스니펫 2종 링크 추가)
+- **검증 결과**: **PASS**
+  - **독립 콘텐츠 리뷰** (`86adf9d6-85d0-4102-ac68-32860577a1ac`): 1차 FAIL(저자명 `Benjamin → Benedikt Wisniewski` 3곳, Theobald 2021 `g=0.38` 전체 평균 vs `g=0.37` 학업 성과 구분 지적 + 권고 3건) → 5개 파일 수정 반영 → 2차 재검증 **PASS**
+  - **브라우저 시각/상호작용 검증** (`be816245-b4ac-4330-ac95-2a11c2b94248`, `http://localhost:8771`, 검증 후 로컬 서버 종료):
+    - 6개 URL(`metacognition-training/`, `metacognition/`, `effective-feedback/`, `prediction-gap-review/`, `metacognition-routine/`, `prompt-snippets/`) 데스크톱(`1280×800`)·모바일(`390×844`) 전 항목 PASS
+    - 개념도 `1200×900` 정상 로드, 본문·표 가로 오버플로 `0px`, 콤보박스 칩 실시간 미리보기 갱신 확인, `.prompt-item__source` 독립 라운딩 띠 박스 확인, 데스크톱·모바일 사이드바 `실전 훈련` 그룹 및 한 스푼 2종 배치 확인
+  - **최종 재빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 209`, `Assets: 107`, `Routes: 209`)
+    - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 209 markdown pages and 97 image assets`)
+    - `python3 -m unittest discover -s tests` (`--check` 포함): Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · 메타인지 ‘4부 · 메타인지 실전 훈련’ 3편(10~12강) 분할 및 개념도 2종 추가
+- **위험도 및 승인**: 중간(Medium) · 152줄 단일 페이지를 01~09강 호흡에 맞춰 3편(`10~12강`, 각 78~83줄)으로 분할하는 수정 범위, 제목 표기(`10~12` 권장안), 검증 계획 사전 보고 후 사용자 명시적 승인("승인") 확인 후 실행
+- **신규 파일 (4개)**:
+  - `pages/sections/thinking-with-ai/metacognition-practice-reflect.md` (`10. 예측하고 글로 돌아보기`, 83줄)
+  - `pages/sections/thinking-with-ai/metacognition-practice-feedback.md` (`11. 구체적 피드백과 중간 점검`, 81줄)
+  - `assets/images/thinking-with-ai/metacognition-practice-reflect/concept.webp` (`1200×900`, 61.4KB, 예측·전략 질문·3줄 회고 순환 개념도)
+  - `assets/images/thinking-with-ai/metacognition-practice-feedback/concept.webp` (`1200×900`, 56.3KB, 피드백 4수준·목표 기록·주의 되돌리기 개념도)
+- **수정 파일 (8개)**:
+  - `pages/sections/thinking-with-ai/metacognition-training.md` (`12. 4주 메타인지 훈련표와 AI 코치`, 152줄 → 78줄 정돈, 기존 4주 계단 개념도 재사용)
+  - `data/navigation.json`, `data/page-registry.json` (`4부 · 메타인지 실전 훈련` 그룹에 10~12강 등록 및 `order` 191~195 순차 정렬)
+  - `pages/sections/thinking-with-ai/metacognition.md` (`# 한눈에 보는 4부 12강` 요약표 및 `# 4부 · 메타인지 실전 훈련` 3편 링크 반영)
+  - `pages/sections/thinking-with-ai/metacognition-routine.md` (`다음 · 10. 예측하고 글로 돌아보기` 연결 및 중간 강의 기준 하단 링크 정리)
+  - `pages/sections/thinking-with-ai/references.md` (3코스 제작 과정 `4부 12강` 및 `4부 · 실전 훈련` 소제목 동기화, 문헌 44건 유지)
+  - `pages/sections/prompt-snippets/effective-feedback.md`, `prediction-gap-review.md` (각 11강·10강 및 12강 4주 훈련표로 연계 링크 정밀 연결)
+- **검증 결과**: **PASS**
+  - **독립 리뷰** (`de6df24b-49f5-42fa-8ce1-0a095c30f284`): **PASS** (차단 결함 0건; 비차단 제안 3건인 12강 문구 다듬기, 09강 하단 링크 정리, `page-registry.json` `order` 순차 정렬까지 추가 반영)
+  - **브라우저 시각/상호작용 검증** (`be816245-b4ac-4330-ac95-2a11c2b94248`, `http://localhost:8772`, 검증 후 서버 종료):
+    - 5개 URL(`metacognition/`, `metacognition-practice-reflect/`, `metacognition-practice-feedback/`, `metacognition-training/`, `metacognition-routine/`) 데스크톱(`1280×800`)·모바일(`390×844`) 전 항목 PASS
+    - 개념도 3종 `1200×900` 정상 로드, 본문·표 가로 오버플로 `0px`, 10~12강 콤보박스 칩 실시간 미리보기 갱신 확인, `.prompt-item__source` 독립 띠 박스, 데스크톱·모바일 사이드바 `4부 · 메타인지 실전 훈련`(10~12강) 및 순차 이전·다음 링크 확인
+  - **최종 재빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 211`, `Assets: 109`, `Routes: 211`)
+    - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 211 markdown pages and 99 image assets`)
+    - `python3 -m unittest discover -s tests` (`--check` 포함): Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
