@@ -340,4 +340,5 @@
     - 모바일 `390×844` & `320×568` `/prompt-snippets/` 드로어 열림 `docOverflowX = 0` (`9px → 0px` 완전 해소, 말줄임표 정상), 데스크톱 `1280×800` 사이드바 `290px` 무회귀 확인
     - `metacognition/` 보강 문단 및 `references/` `[33]`·`[34]` (`34건`) 정상 렌더링 확인
   - **독립 상위 사후 검증** (`2b73a943-3dd8-49c8-aa5d-9e231bdfe9d4`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`)
-- **[차기 참고 메모] (비차단)**: `metacognition.md` 소제목 `###`→`##` 헤딩 단계 정돈 및 `references.md` `[33]`·`[34]` 3코스 섹션 배치는 추후 정리 시 검토 가능.
+- **Git 커밋 및 푸시**: `118e713` (`origin/main`, 7개 파일 반영, `.env*` 및 민감 정보 스캔 0건)
+- **후속 문장·헤딩 정돈 (미커밋)**: 사용자 승인 후 `pages/sections/thinking-with-ai/metacognition.md` 소제목 `###`→`##` 정돈 및 마무리 문장을 `메타인지 방식` 표현으로 다듬고 빌드·감사·테스트 통과 확인.
