@@ -450,3 +450,26 @@
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
   - 브라우저 검증 (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8776`, 검증 후 서버 종료): 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 두 연결 강의 URL HTTP `200` 확인. (참고: 4열 균등 고정폭 표 특성상 데스크톱 `196px` 열에서 10강 링크 2줄째 `기` 1글자 줄바꿈, 모바일 `81px` 열에서 3~4줄 줄바꿈 발생 — 잘림·오버플로 없음)
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · 4코스·5코스 전체 18편 설명 보강 및 서사 호흡 윤문 (안 1)
+- **요청 및 승인**: 5코스 허브 도입부(`대니얼 카너먼은 왜 ‘빠른 생각’을 파고들었을까요?`) 보강 및 최근 작성한 4·5코스 전체 점검 후, 안 1(5코스 11편 전체 + 4코스 7편) 일괄 윤문 승인("1안으로 가고 향후에도 뭔가 내용을 설명할때는 쉬운 설명 매끄러운 문장 연결, 학자 혹은 이론은 이렇다고 한다 예를 들어 이런식의 전개가 좋아") 확인 후 실행.
+- **변경 파일 (`18 files changed, +108 -76`, frontmatter 및 프롬프트 블록 무변경)**:
+  - **5코스 11편 전체 (`pages/sections/thinking-with-ai/thinking-fast-slow*.md`)**:
+    - `thinking-fast-slow.md` (허브): 합리적 인간 가정 → 카너먼·트버스키 노벨상 배경 → 시스템 1·2 일상 비유 → 게으른 시스템 2 → AI 대화 연결까지 6문단 서사형 도입부로 전면 보강
+    - `01~04강`, `07~09강`: “학자·이론 설명 → 예를 들어 …” 흐름과 일상·금액 예시 보강 (04강 중고차 앵커링, 07강 내부 관점 보고서 변수, 08강 50만 원 vs 100만 원 전망 이론 대비, 09강 600명 전염병 문제·생활 사례)
+    - `05강`, `06강`, `10강`: `---` 구분선으로 2개 핵심 주제를 독립 카드로 분리해 숨통을 틔우고 공통 주제 다리 문장 보강
+  - **4코스 7편 (`pages/sections/thinking-with-ai/systems-thinking*.md`)**:
+    - `systems-thinking.md` (허브): 교차로 신호등·몸 컨디션 비유 + 메도스·센게 배경 보강, 비교표에 5코스 열 추가
+    - `01강(iceberg)`, `04강(delays)`, `05강(archetypes)`, `07강(leverage)`, `08강(unintended)`: 불릿 끊김을 자연스러운 산문 연결로 풀고, 응급처치→부담 전가 흐름·네덜란드 계량기 일화·정책 저항 보완 사례 보강
+    - `09강(map)`: 하단 코스 요약표에 5코스 행 추가
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 브라우저 데스크톱·모바일 교차 검증)**
+  - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 226`, `Assets: 120`, `Routes: 226`)
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 226 markdown pages and 110 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - **독립 상위 사후 검증** (`09a24857-adcc-4bd9-9958-1dc8e25550e7`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, raw `**`/백틱 0건, frontmatter·프롬프트 블록 무변경)
+  - **브라우저 검증** (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8777`, 검증 후 서버 종료): 6개 핵심 URL 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 5코스 `05·06·10강` 5개 카드 분리 및 `.prompt-item__source` 외부 독립 렌더링 확인, `systems-thinking-map/` 5코스 링크 HTTP `200` 확인
+- **[차기 참고 메모] (비차단)**: `systems-thinking.md`·`thinking-fast-slow.md`의 6열(5개 코스 가로 배치) 비교표는 모바일 `390px`에서 오버플로는 없으나 열당 `54px`로 좁게 줄바꿈됨. 추후 코스를 행(row)으로 두고 `코스 | 핵심 목표 | 출발 질문 | 잘 맞는 상황` 4열 구조로 전치하면 모바일 가독성이 더 좋아짐.
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
