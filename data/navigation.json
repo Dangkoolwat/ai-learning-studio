@@ -1867,7 +1867,7 @@
         {
           "id": "image-ai-knowledge-card-infographic",
           "label": "지식·개념 요약 에디토리얼 인포그래픽 만들기",
-          "description": "책 요약, 사고 모델, 업무 원칙을 잡지 한 페이지처럼 정돈된 5단계 지식 포스터와 미니 도식 인포그래픽으로 만들어 보세요.",
+          "description": "책이나 강의의 핵심을 대표 삽화와 항목별 삽화가 어우러진 지식 인포그래픽 포스터로 만들어 보세요. 8가지 디자인 스타일, 컬러 팔레트, 항목 수, 화면 비율을 골라 바로 복사할 수 있습니다.",
           "route": "/image-ai/knowledge-card-infographic/",
           "group": "📊 인포그래픽·타이포·콜라주",
           "featured": true

@@ -795,3 +795,52 @@
   - `python3 scripts/build.py`: Exit code `0` (`Pages: 248`, `Assets: 132`, `Routes: 248`)
   - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 248 markdown pages and 122 image assets`)
   - `dist/image-ai/knowledge-card-infographic/index.html` 내 `example-1.webp`, `example-2.webp` 모두 출력 확인
+
+---
+
+### 2026-12-25 · 지식·개념 요약 에디토리얼 인포그래픽 페이지 업데이트 및 예시 이미지 교체
+- **위험도 및 승인**: 중간(Medium) · 사용자 명시 요청(프롬프트 업데이트 및 샘플 이미지 2종 교체)
+- **변경 파일 (5개)**:
+  - `pages/sections/image-ai/knowledge-card-infographic.md`: 업데이트된 클래식 에디토리얼(대형 대표 삽화 1점 + 항목별 미니 삽화 5점, 세로 9:16) 프롬프트 본문·설명·꿀팁 반영. 칩 오파싱 방지를 위해 가로 구조 예시를 `〈미니 삽화〉` / `〈번호〉` / `〈소제목〉` / `〈한 줄 설명〉`으로 표기, 편집 가능 `.itc` 칩은 `주제`·`내용 구성` 2개만 유지.
+  - `data/page-registry.json`, `data/navigation.json`: `image-ai-knowledge-card-infographic`의 `description` 3-way 동기화.
+  - `assets/images/image-ai/knowledge-card-infographic/example-1.webp` (`756×1344`, `107.1KB`, 나노 바나나 3 업로드본 교체)
+  - `assets/images/image-ai/knowledge-card-infographic/example-2.webp` (`992×1586`, `490.1KB JPG` → `405.3KB WebP` 변환 교체; `optimize_images.py --replace` 실행 중 함께 건드려진 `og-cover.png`는 즉시 복구 및 `og-cover.webp` 제거)
+- **검증 결과**: **PASS**
+  - `python3 scripts/audit_prompts.py --strict`: Exit `0` (`Audited 248 markdown pages and 122 image assets`)
+  - `python3 scripts/build.py` 및 `--check`: Exit `0` (`Pages: 248`, `Assets: 132`, `Routes: 248`)
+  - `python3 -m unittest discover -s tests`: Exit `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - `dist/` HTML 확인: `.itc` 칩 정확히 2개(`오컴의 면도날`, `주제의 원래 뜻과 적용 조건을 살려 핵심 5가지를 직접 정리하세요.`), `〈미니 삽화〉` 유지, `.prompt-item__source` 독립 렌더링
+  - 브라우저 시각 검증 (`4ba8f509-4313-438c-9a05-079ac5694c39`, `1280×800`, 임시 서버 종료 완료): 이미지 2종 정상 로드, 가로 오버플로 없음, 페이지 콘솔 오류 `0`건 (브라우저 확장 메시지 오류 1건 제외)
+  - 독립 상위 사후 검증 (`4c789ffe-0955-4f13-a1fa-ba09915895c1`, Independent Higher-Tier): **PASS** (요구사항 `PASS`, Scope Lock `PASS`, blocking defect 없음)
+
+---
+
+### 2026-12-25 · 지식·개념 요약 에디토리얼 인포그래픽 9개 옵션 범용화 고도화
+- **위험도 및 승인**: 중간(Medium) · 사용자 명시 승인(`승인`) 확인 후 진행
+- **변경 파일 (3개, 공통 JS/CSS/Python/템플릿/이미지 무변경)**:
+  - `pages/sections/image-ai/knowledge-card-infographic.md`: 9개 인라인 옵션(텍스트 2 + 콤보 7: 디자인 스타일 8, 대표 삽화 7, 항목별 삽화 5, 항목 수 6, 컬러 팔레트 8, 화면 비율 5, 언어 표기 4) 기반 범용 프롬프트 고도화 및 초보자용 가이드(활용 상황·자동 구성/메모·스타일 특징·삽화 차이·비율 기준·한글 수정/점검·예시 주제 6종) 개편
+  - `data/page-registry.json`, `data/navigation.json`: `image-ai-knowledge-card-infographic`의 `description` 3-way 동기화
+- **검증 결과**: **PASS**
+  - `python3 scripts/audit_prompts.py --strict`: Exit `0` (`Audited 248 markdown pages and 122 image assets`)
+  - `python3 scripts/build.py` 및 `--check`: Exit `0` (`Pages: 248`, `Assets: 132`, `Routes: 248`)
+  - `python3 -m unittest discover -s tests`: Exit `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - `git diff --check`: Exit `0`
+  - 브라우저 실동작 검증 (`c5e955d6-8929-4576-8cf1-7def224f6587`, 임시 서버 종료 완료): Desktop `1280×800` **PASS**, Mobile `390×844` **PASS** (가로 오버플로 0px, `컬러 팔레트` 드롭다운 클리핑 없음), 페이지 콘솔 오류 `0`건, 시나리오 A~F 전원 **PASS**
+  - 독립 상위 사후 검증 (`84035293-44be-4a1b-8234-f4f6296a38ad`, `research`, `pro`): **PASS** (3-way 일치, 9개 칩, 충돌 방지, Scope Lock 모두 통과, 차단 결함 0건)
+- **미확인 사항**: 외부 이미지 생성 서비스(ChatGPT, Gemini)에서 고도화된 9개 옵션 프롬프트의 실제 이미지 생성 결과는 `미확인(Unverified)` (이번 작업 범위에서 신규 이미지 생성 제외).
+
+---
+
+### 2026-12-25 · 8개 옵션 통합 및 `화면 비율`·`언어 표기` 칩 축소 반영 + 커밋/푸시
+- **위험도 및 승인**: 중간(Medium) · 사용자 명시 승인(`전부 반영하고 커밋 푸쉬하시오`) 확인 후 진행
+- **변경 파일**: `pages/sections/image-ai/knowledge-card-infographic.md` (단일 파일 추가 수정)
+  - `주제·개념명` + `핵심 내용` → `- 주제 또는 내용: "[오컴의 면도날]"` 1개로 통합 (총 8개 옵션: text 1 + combo 7)
+  - `화면 비율` 칩 축소 (`9:16 (스마트폰 세로형 지식 포스터)` 등 짧은 표기), 세로형 4단 비중 안내는 `3. 지면 구성` 본문으로 이동
+  - `언어 표기` 칩 축소 (`한국어만`, `한국어 + 영문 주제명`, `한국어 + 주요 개념 영문 병기`, `영어만`), 엄격 준수 문구는 `5. 출력 제한`으로 통합
+- **검증 결과**: **PASS**
+  - `python3 scripts/audit_prompts.py --strict`: Exit `0`
+  - `python3 scripts/build.py` 및 `--check`: Exit `0` (`Pages: 248`, `Assets: 132`, `Routes: 248`)
+  - `python3 -m unittest discover -s tests`: Exit `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - `git diff --check`: Exit `0`
+  - 브라우저 실동작 검증 (`49bd5891-c48c-4b62-b7f0-1d70c435c911`, 임시 서버 종료): Desktop `1280×800` / Mobile `390×844` 오버플로 0px, 페이지 콘솔 오류 0건, 8개 칩 및 3가지 입력 사례(주제만/주제+방향성/5줄 메모)·비율/언어 전환 **PASS**
+  - 커밋 전 독립 상위 검증 (`849ec517-35f3-4baf-b405-5617a7558511`, `research`, `pro`): **PASS**
