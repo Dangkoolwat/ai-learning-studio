@@ -112,7 +112,11 @@ function initLessonGroups(navigation) {
     header.removeAttribute("role");
     header.append(button);
 
-    let expanded = lessons.some((lesson) => lesson.classList.contains("is-current"));
+    const hasCurrent = lessons.some((lesson) => lesson.classList.contains("is-current"));
+    if (hasCurrent) {
+      header.classList.add("is-group-active");
+    }
+    let expanded = hasCurrent;
     const update = (searching) => {
       const open = searching || expanded;
       button.disabled = searching;

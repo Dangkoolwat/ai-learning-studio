@@ -84,10 +84,31 @@ class TemplateEngineTests(unittest.TestCase):
         self.assertEqual(html.count('<li class="sub-nav-course-item is-course-active">'), 1)
         self.assertEqual(html.count('<li class="sub-nav-course-item">'), expected_course_count - 1)
 
-        # Verify non-course sections do not render course containers or data-lesson-groups.
-        image_section_start = html.index("이미지 만들기")
-        self.assertNotIn("sub-nav-course-item", html[image_section_start:])
-        self.assertNotIn("data-lesson-groups", html[image_section_start:])
+        # Verify grouped non-course sections render collapsible group lists without course containers,
+        # while ungrouped sections stay flat without data-lesson-groups.
+        patterns_start = html.index("프롬프트 패턴 연습")
+        snippets_start = html.index("프롬프트 한 스푼")
+        ready_start = html.index("바로 써보기")
+        assistant_start = html.index("나만의 AI 만들기")
+        thinking_start = html.index("AI와 함께 생각하기")
+        image_start = html.index("이미지 만들기")
+
+        for section_slice in (
+            html[patterns_start:snippets_start],
+            html[snippets_start:ready_start],
+            html[image_start:],
+        ):
+            self.assertIn("data-lesson-groups", section_slice)
+            self.assertIn("sub-nav-group-header", section_slice)
+            self.assertNotIn("sub-nav-course-item", section_slice)
+
+        for flat_slice in (
+            html[:patterns_start],
+            html[ready_start:assistant_start],
+            html[assistant_start:thinking_start],
+        ):
+            self.assertNotIn("sub-nav-course-item", flat_slice)
+            self.assertNotIn("data-lesson-groups", flat_slice)
 
     def test_head_template_allows_pretendard_cdn_and_blocks_other_jsdelivr_urls(self) -> None:
         """Verify Pretendard CDN CSS is allowed while arbitrary external CDN URLs remain blocked."""

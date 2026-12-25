@@ -255,7 +255,12 @@ def build_navigation_items_html(
                         sub_classes = ["sub-navigation-item"]
                     sub_items_list.append(_render_sub_link(sub, sub_classes, "      "))
 
-            groups_attr = " data-lesson-groups" if (section.id == "thinking-with-ai" or has_courses) else ""
+            has_groups = any(sub.group is not None for sub in section.items)
+            groups_attr = (
+                " data-lesson-groups"
+                if (section.id == "thinking-with-ai" or has_courses or has_groups)
+                else ""
+            )
             sub_html = f'\n    <ul class="sub-navigation-list"{groups_attr}>\n' + "\n".join(sub_items_list) + "\n    </ul>"
 
         items.append(

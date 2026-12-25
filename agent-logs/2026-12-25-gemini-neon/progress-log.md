@@ -597,3 +597,24 @@
   - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
   - **독립 상위 사후 검증** (`e77cc278-0df2-432d-abac-db5bec19640c`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `dist/` 정적 HTML 4개 문단 및 `.prompt-item__source` 카드 외부 분리 확인)
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · 좌측 사이드바 2단 그룹 아코디언 확장 (`프롬프트 한 스푼`·`프롬프트 패턴 연습`·`이미지 만들기`)
+- **위험도 및 승인**: 고위험 (High) · `[모델 적합성 점검]` 및 수정 범위 선보고 후 사용자 명시적 승인("승인") 확인하여 실행.
+- **변경 파일 (5개 코드/데이터/테스트 + 1개 로그)**:
+  - `core/template_engine.py` (`+6/-1`): `has_groups` 판별 추가, 그룹 또는 코스 보유 섹션(`prompt-patterns`, `prompt-snippets`, `thinking-with-ai`, `image-ai`)에만 `data-lesson-groups` 부여 (비그룹 3개 섹션 평면 유지)
+  - `data/navigation.json` (`image-ai` 19개 항목 4그룹 연속 배치 · 타 6개 섹션 바이트 단위 무변경):
+    - `📸 인물·프로필·화보` (5), `✏️ 손그림·캐릭터·아트 변환` (5), `🖼️ 포스터·여행·감성 연출` (5), `📊 인포그래픽·타이포·콜라주` (4) — 기존 `id`, `label`, `description`, `route`, `featured` 100% 보존
+  - `assets/js/navigation.js` (`+5/-1`): `initLessonGroups()`에서 활성 페이지 포함 그룹 헤더에 `is-group-active` 클래스 부여
+  - `assets/css/site.css` (`+45/-0`): `[data-lesson-groups] > .sub-nav-group-header` 및 `[data-lesson-groups] > .sub-navigation-item` 직계 자식 선택자로 엄격 격리해 2단 그룹 구분선·hover·활성 강조·들여쓰기 적용 (`thinking-with-ai` 3단 `.sub-nav-course-list` 무영향)
+  - `tests/test_template_engine.py` (`+25/-4`): 3단 코스(`thinking-with-ai`), 2단 그룹(`prompt-patterns`, `prompt-snippets`, `image-ai`), 비그룹 평면(`ai-practice`, `ready-to-use`, `ai-assistant`) 계약 검증 보강
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 전 7개 섹션 데스크톱·모바일 브라우저 교차 점검)**
+  - **빌드·감사·테스트**: `python3 scripts/build.py` / `--check` (Exit `0`, `Pages: 230`, `Assets: 120`, `Routes: 230`), `python3 scripts/audit_prompts.py` (Exit `0`, `230 pages / 110 images`), `python3 -m unittest discover -s tests` (Exit `0`, `Ran 97 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`904b2ae1-4151-4992-9aee-4bafc315ea36`, `http://127.0.0.1:4180`, 검증 후 서버 종료, 앱 콘솔 오류 `0`건):
+    - Desktop `1280×800`: `prompt-snippets` (7그룹 기본 접힘·클릭/`Enter`/`Space` 토글·`"야누스"` 검색/복원), `prompt-patterns` (4그룹·`🌱 입문` 활성), `image-ai` (4그룹 `5/5/5/4=19`·`📊 인포그래픽·타이포·콜라주` 활성·`"손그림"` 검색/복원) 전원 **PASS**
+    - 사이드 이펙트 점검: `thinking-with-ai` 3단 코스 아코디언(`5코스`+`3부` 활성, 1~4코스 접힘) 정상, `ai-practice`(4)·`ready-to-use`(15)·`ai-assistant`(13) 토글 `0`건 평면 유지 확인
+    - Mobile `390×844` (`janusian-thinking`, `typography`): 가로 오버플로 `0px` (`390/390`), 드로어 내 그룹 토글 시 드로어 열림 유지, `Escape` 닫기 및 `BUTTON.site-nav-toggle` 포커스 복원 확인
+  - **독립 상위 사후 검증** (`db4f495c-fae9-4b18-b23b-ff2999b1a711`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `navigation.json` 19개 속성 100% 보존 및 타 6개 섹션 바이트 동일·`dist/` 5개 페이지 정적 마크업 계약 확인)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
