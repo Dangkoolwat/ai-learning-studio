@@ -2990,6 +2990,71 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-occams-razor",
+      "title": "오컴의 면도날: 복잡한 가정·절차 덜어내기",
+      "description": "불필요한 전제나 거창한 이유를 덧붙이지 않고 가장 적은 가정으로 설명되는 핵심 원인과 꼭 필요한 절차만 남깁니다. (오컴의 면도날 / Occam's Razor)",
+      "route": "/prompt-snippets/occams-razor/",
+      "source": "pages/sections/prompt-snippets/occams-razor.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 215,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-bayesian-expected-value",
+      "title": "베이즈 업데이트 & 기댓값: 새 증거로 확률 고치기",
+      "description": "흑백 단정 대신 초기 확률을 적고 새 증거가 들어올 때마다 가능성을 수정하고 승률·손익비(기댓값)와 운·과정을 나눠 판단합니다. (베이즈 업데이트 · 기댓값 / Bayesian Updating & Expected Value)",
+      "route": "/prompt-snippets/bayesian-expected-value/",
+      "source": "pages/sections/prompt-snippets/bayesian-expected-value.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 216,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-antifragile-barbell",
+      "title": "안티프래질 & 바벨 전략: 흔들릴수록 강해지는 90/10 설계",
+      "description": "변화에 약한 단일 의존 구조를 점검하고 90% 안전판과 10% 작은 비대칭 실험으로 불확실성을 기회로 바꿉니다. (안티프래질 · 바벨 전략 / Antifragility & Barbell Strategy)",
+      "route": "/prompt-snippets/antifragile-barbell/",
+      "source": "pages/sections/prompt-snippets/antifragile-barbell.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 217,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-self-distancing",
+      "title": "솔로몬의 역설 · 자기 거리두기: 친구에게 조언하듯 내 고민 보기",
+      "description": "내 고민 앞에서 감정에 휘말릴 때 가장 친한 친구의 상황으로 시선을 옮겨 체면과 매몰비용을 걷어낸 객관적 조언을 끌어냅니다. (솔로몬의 역설 · 자기 거리두기 / Solomon's Paradox & Self-Distancing)",
+      "route": "/prompt-snippets/self-distancing/",
+      "source": "pages/sections/prompt-snippets/self-distancing.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 218,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-power-law-focus",
+      "title": "멱법칙 & 강점 집중 전략: 평균 경쟁 벗어나 한 점 돌파하기",
+      "description": "평균이 중요한 영역과 소수의 극값이 결과를 좌우하는 영역을 구분하고 약점 메우기 대신 뾰족한 강점과 소규모 탐색 후 집중 전략을 세웁니다. (멱법칙 · 롱테일 / Power Law & Asymmetric Focus)",
+      "route": "/prompt-snippets/power-law-focus/",
+      "source": "pages/sections/prompt-snippets/power-law-focus.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 219,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

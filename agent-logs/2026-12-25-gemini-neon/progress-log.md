@@ -618,3 +618,49 @@
     - Mobile `390×844` (`janusian-thinking`, `typography`): 가로 오버플로 `0px` (`390/390`), 드로어 내 그룹 토글 시 드로어 열림 유지, `Escape` 닫기 및 `BUTTON.site-nav-toggle` 포커스 복원 확인
   - **독립 상위 사후 검증** (`db4f495c-fae9-4b18-b23b-ff2999b1a711`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `navigation.json` 19개 속성 100% 보존 및 타 6개 섹션 바이트 동일·`dist/` 5개 페이지 정적 마크업 계약 확인)
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · 사고 모델 및 에디토리얼 인포그래픽 확장 체크리스트(Track A~D) 생성
+- **요청 배경**: X 게시물(`https://x.com/Ivybest666/status/2135966090136261022`, "10个打破平庸的顶级思维模型") 분석 및 기존 프로젝트(`data/navigation.json`) 대조 결과를 바탕으로, 공백 사고 모델과 에디토리얼 인포그래픽 포맷을 Track A~D 전체로 확장하기 위한 장기 추적 체크리스트 파일 생성.
+- **위험도 및 승인**: 중간 (Medium, `agent-logs/` 기록 포함 · 코드/페이지/JSON 데이터 무변경) · 저장 경로·구성안·검증 계획 선보고 후 사용자 명시적 승인("승인") 확인하여 실행.
+- **변경 파일 (신규 1개 + 로그 1개)**:
+  - `docs/plans/mental-models-expansion-checklist.md`: 공통 작성·품질 원칙, Phase 1(Track A `prompt-snippets` 공백 5종), Phase 2(Track B `image-ai` 에디토리얼 지식 인포그래픽 1종), Phase 3(Track D 사고 모델 자동 추천 & 교차 진단 허브 1종), Phase 4(Track C `thinking-with-ai` 6코스 허브 + 9강), Phase별 완료 게이트 정리
+  - `agent-logs/2026-12-25-gemini-neon/progress-log.md`: 본 작업 기록 추가
+- **검증 결과**:
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 230`, `Assets: 120`, `Routes: 230`)
+  - 검증 모드: 단일 세션 보상 검증 (Self Compensatory) - 코드·페이지·데이터 무변경 문서 생성 작업
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · Phase 1 (Track A): `프롬프트 한 스푼` 공백 사고 모델 5종 추가 (`occams-razor` 외 4종)
+- **요청 배경**: [mental-models-expansion-checklist.md](../../docs/plans/mental-models-expansion-checklist.md)의 Phase 1(Track A)로, 기존 보유 모델과 중복되지 않는 5개 공백 사고 모델을 1차 원전 기반 독자 프롬프트로 추가.
+- **위험도 및 승인**: 중간 (Medium, 신규 5개 마크다운 + JSON/허브/상호 링크/체크리스트/로그 갱신, 공통 템플릿·CSS·코어 렌더러 무변경) · 최근 3개 커밋 선조사, 수정 범위, 검증 계획 보고 후 사용자 명시적 승인("승인") 확인하여 실행.
+- **변경 파일 (신규 5개 + 수정 6개)**:
+  - 신규 `pages/sections/prompt-snippets/` 5종 (`type: static-prompt`, `humanize-korean` S1 0건, 정적 한 줄 1 + 인라인 칩 2, `source:` 카드 외부 독립 띠 박스):
+    - `occams-razor.md` (`order: 215`, `🔍 검토 & 문제 찾기`, William of Ockham)
+    - `bayesian-expected-value.md` (`order: 216`, `🔍 검토 & 문제 찾기`, Thomas Bayes 1763 · Annie Duke 2018)
+    - `antifragile-barbell.md` (`order: 217`, `🧭 아이디어 & 판단`, Nassim Nicholas Taleb 2012)
+    - `self-distancing.md` (`order: 218`, `🧭 아이디어 & 판단`, Igor Grossmann & Ethan Kross 2014 · Suzy Welch 2009)
+    - `power-law-focus.md` (`order: 219`, `🎯 목표 & 실행`, Vilfredo Pareto 1896 · Chris Anderson 2006 · Nassim Nicholas Taleb 2007)
+  - 동기화 및 상호 링크:
+    - `data/navigation.json` (`+35/-0`, 3개 그룹 끝 위치 연속 배치 유지)
+    - `data/page-registry.json` (`+65/-0`, `order` `215`~`219` 등록)
+    - `pages/sections/prompt-snippets.md` (`+3/-3`, 목적별 가이드맵 3개 그룹 안내 링크 추가)
+    - `pages/sections/prompt-snippets/hanlons-razor.md` (`+1/-0`, `오컴의 면도날` 상호 링크 추가)
+    - `docs/plans/mental-models-expansion-checklist.md` (Phase 1 전 항목 `[x]` 갱신)
+    - `agent-logs/2026-12-25-gemini-neon/progress-log.md` (본 작업 기록 추가)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 데스크톱·모바일 브라우저 검증 PASS)**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 235`, `Assets: 120`, `Routes: 235`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py`: Exit code `0` (`Audited 235 markdown pages and 110 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`c637d87a-d436-4833-b632-05a7ed853365`, `http://127.0.0.1:4181`, 검증 후 서버 종료):
+    - Desktop `1280×800` (7개 URL: `/prompt-snippets/`, 신규 5종, `hanlons-razor`): 사이트 콘솔 오류 `0`건, 가로 오버플로 `0px` (`1280/1280`), 7그룹 아코디언 중복 0건, Card 1 미리보기 미노출, Card 2·3 콤보·텍스트 칩 실시간 `.prompt-item__preview-code` 반영(`"자유 입력"` 0건), `.prompt-item__source` 카드 바깥(`div.page-body`) 독립 배치, 관련 링크 전원 HTTP `200` 확인
+    - Mobile `390×844` (`occams-razor`, `antifragile-barbell`): 가로 오버플로 `0px` (`390/390`), 사이트 콘솔 오류 `0`건, 카드·칩·출처 바 줄바꿈 정상
+  - **독립 상위 사후 검증** (`3ba9fba5-0850-43a7-a0af-c7e74e43766f`, Independent Higher-Tier): **PASS** (요구사항 구현 `Yes`, 회귀/빌드 무결성 `Yes`, Scope Lock `Yes`, 차단 결함 `0`건, `dist/` 정적 HTML·`sitemap.xml` 반영 확인)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
