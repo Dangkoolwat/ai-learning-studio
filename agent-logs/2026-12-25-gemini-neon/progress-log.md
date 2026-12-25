@@ -397,3 +397,6 @@
     - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 211 markdown pages and 99 image assets`)
     - `python3 -m unittest discover -s tests` (`--check` 포함): Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+- **Git 커밋 및 푸시**: `6ec31ca` (`origin/main`, 16개 파일 반영, `.env*` 및 민감 정보 스캔 0건)
+- **후속 보강 (미커밋)**: 사용자 승인("진행") 후 `pages/sections/thinking-with-ai/metacognition-training.md`에 `# 여섯 가지 습관 한눈에 보기` 요약 표(`10강`·`11강` 연결 열 포함)를 추가하고 `build.py`(Exit `0`, 211p), `audit_prompts.py --strict`(Exit `0`), `unittest`(`Ran 96 tests`, `OK (skipped=3)`) 통과 확인.
