@@ -33,3 +33,32 @@
 ## 추가 보완 (비차단 참고 메모 반영)
 - `pages/sections/thinking-with-ai/metacognition-sycophancy.md`: 억지 트집 금지·약한 반론 표시 제약을 상단 규칙 줄로 올리고, 4번 출력 항목을 `4. 내가 맞게 잡은 핵심 1가지`로 정리.
 - `pages/sections/prompt-snippets/ai-delegation-matrix.md` · `think-refine-validate.md`: "함께 사용하면 좋은 프롬프트"의 자기 자신 링크를 제거하고 보완 페이지 중심으로 정리.
+
+---
+
+## 작업 2: 컨설팅 구조화 분석 모델 콘텐츠 확장 (신규 9종 + 기존 2종 보강)
+- 요청: `@Ivybest666` X 게시물("麦肯锡与顶级顾问的结构化分析模型") 검토 결과 반영, `image-ai` 제외 **3번 모두 진행** (Phase 1 신규 4종 + Phase 2 신규 5종 + 기존 2종 보강).
+- 승인 범위:
+  - 신규 9종 (`pages/sections/prompt-snippets/`, 모두 `type: static-prompt`):
+    - `mece-breakdown.md` (`order: 236`, 그룹: `✍️ 정리 & 표현`)
+    - `pyramid-principle.md` (`order: 237`, 그룹: `📣 설득 & 말하기·쓰기 공식`)
+    - `sky-rain-umbrella.md` (`order: 238`, 그룹: `🔍 검토 & 문제 찾기`)
+    - `hypothesis-driven.md` (`order: 239`, 그룹: `🔍 검토 & 문제 찾기`)
+    - `fishbone-root-cause.md` (`order: 240`, 그룹: `🔍 검토 & 문제 찾기`)
+    - `dynamic-swot.md` (`order: 241`, 그룹: `🧭 아이디어 & 판단`)
+    - `porters-five-forces.md` (`order: 242`, 그룹: `🧭 아이디어 & 판단`)
+    - `value-chain-analysis.md` (`order: 243`, 그룹: `🧭 아이디어 & 판단`)
+    - `bcg-resource-matrix.md` (`order: 244`, 그룹: `🎯 목표 & 실행`)
+  - 기존 보강 2종 (기존 `source` 및 frontmatter 보존):
+    - `scqa-framework.md`: 결론 선행 도치형 `A-S-C-Q` 추가 프롬프트, 배경(S) 3초 합의 문장 TIP 추가, 자기 자신 링크를 `pyramid-principle`로 교체.
+    - `five-whys.md`: 대표 프롬프트 3번 항목을 실수 방지 장치(포카요케) 기준으로 구체화, 피시본 연계 TIP 추가, 자기 자신 링크를 `fishbone-root-cause`로 교체.
+  - 동기화: `data/navigation.json`, `data/page-registry.json`, `pages/sections/prompt-snippets.md`.
+
+### 검증 결과
+- 정적 빌드: `python3 scripts/build.py` (exit 0, `Pages: 260`, `Assets: 132`, `Routes: 260`)
+- 프롬프트 감사: `python3 scripts/audit_prompts.py --strict` (exit 0, 260 markdown pages, 122 image assets, 0 errors, 0 warnings)
+- 테스트 스위트: `python3 -m unittest discover -s tests` (exit 0, `Ran 97 tests ... OK (skipped=3)`)
+- 마크다운 규격 검사: 11개 파일 em/en 대시 0건, 프롬프트 내 `**` 0건, `자유 입력`/`직접 입력` 0건, 자기 자신 링크 0건 (`hypothesis-driven.md` 한자 오타 `体检` 탐지 후 `점검`으로 즉시 수정·재빌드 완료)
+- 브라우저 렌더링 점검 (`http://localhost:8765`, 임시 서버 종료 완료): `mece-breakdown`, `sky-rain-umbrella`, `dynamic-swot`, `hypothesis-driven`, `scqa-framework` 5개 페이지 모두 HTTP 200, 페이지 콘솔 에러 0건, `.prompt-item__source` 카드 바깥 분리 정상, 인라인 스마트 칩(`span.itc`) 및 미리보기 카드 노출 규칙 정상, 가로 스크롤 없음.
+- 독립 읽기 전용 검증 (`research` 서브에이전트): **PASS** (3대 이진 판정 전부 통과, `image-ai`/`core/`/`templates/`/`assets/`/`scripts/`/`dist/` 무단 변경 없음).
+- Git 커밋/푸시: 미실행 (사용자 지시 없음).
