@@ -512,3 +512,27 @@
     - `python3 -m unittest discover -s tests`: Exit `0` (`Ran 97 tests`, `OK (skipped=3)`)
     - 독립 상위 사후 검증 (`80bf974e-d3ef-468e-9f67-0c0fd99e6db8`, Independent Higher-Tier): **PASS** (`JetBrains Mono`·`Noto Sans KR` 0건, Scope Lock `Yes`)
     - 브라우저 재검증 (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8780`, 캐시 재사용 이동 포함, 라이트·다크 모드, 데스크톱 `1280×800` & 모바일 `390×844`): `Pretendard Variable` + `IBM Plex Sans KR` 정상 로드, `✦` (`U+2726`) 깨짐 `0`건, 가로 오버플로 `0px`, 콘솔 오류 `0`건
+
+
+---
+
+### 2026-12-25 · 전체 마크다운 표 전수조사 및 확장형·가독성 구조 개편 7곳 (안 1)
+- **요청 및 승인**: `/systems-thinking` 코스 비교표 전치 요청 및 전체 226개 페이지 마크다운 표 80개 전수조사 보고 후, 사용자 명시적 승인("1안 전부 수정") 확인하여 실행.
+- **변경 파일 (`7 files changed, +49 -39`, frontmatter·프롬프트 블록 무변경)**:
+  - **코스 비교표 4곳 가로·세로 전치 (`4열 × 5행` 고정: `코스 | 핵심 목표 | 출발 질문 | 잘 맞는 상황`, 각 페이지 소속 코스 행 강조)**:
+    - `pages/sections/thinking-with-ai/mental-models.md` (`2코스 · 멘탈 모델` 강조)
+    - `pages/sections/thinking-with-ai/metacognition.md` (`3코스 · 메타인지` 강조)
+    - `pages/sections/thinking-with-ai/systems-thinking.md` (`6×3 → 4×5`, `4코스 · 시스템 사고` 강조)
+    - `pages/sections/thinking-with-ai/thinking-fast-slow.md` (`6×3 → 4×5`, `5코스 · 빠른 생각, 느린 생각` 강조)
+  - **5열 표 2곳 4열화 & 4열→3열 전치 1곳**:
+    - `pages/sections/thinking-with-ai/systems-thinking-stocks-flows.md` (`5×3 → 4×4` 전치: `구분 | 업무 과부하 | 번아웃·체력 | 개인 예산`)
+    - `pages/sections/thinking-with-ai/metacognition-training.md` (`5×4 → 4×4` 통합: `주차 (하루 시간) | 새로 더하는 습관 | 직장인 예시 | 수험생 예시`)
+    - `pages/sections/thinking-with-ai/metacognition-fluency.md` (`4×2 → 3×3` 전치: `구분 | AI 요약 눈으로만 반복 읽기 | 읽고 화면 가린 뒤 1분 적기`)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 브라우저 데스크톱·모바일 교차 검증)**
+  - 전체 표 분포 재확인: `pages/` 전체 80개 표 `2열 24개 · 3열 44개 · 4열 12개` (**5열 이상 표 0건**)
+  - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 226`, `Assets: 120`, `Routes: 226`)
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0`
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **독립 상위 사후 검증** (`dc5881b4-9a5b-4f19-979e-b3e69de5be98`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `dist/` 7개 HTML 표 DOM 일치 확인)
+  - **브라우저 검증** (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8781`, 검증 후 서버 종료): 7개 페이지 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 코스 비교표 모바일 열 폭 `54px → 81px` (+50%)·높이 `801px → 725px` 개선 및 표 내 `strong` 하이라이트 미번짐(`backgroundImage: none`) 확인
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
