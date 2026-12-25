@@ -53,6 +53,7 @@ from core.template_models import (
     TEMPLATE_PARTIAL_NAMES,
     TEMPLATE_VALIDATION_STATUS,
 )
+from core.template_validation import ALLOWED_TEMPLATE_EXTERNAL_URL_RE
 from core.theme_generator import generate_theme_assets, stylesheet_href_for_output
 from core.theme_parser import load_theme_designs
 from core.theme_models import ThemeDesign, ThemeGenerationResult
@@ -839,7 +840,7 @@ def validate_generated_page_html(
             raise BuildError("Validate output", "HTML JSON-LD metadata is incorrect", path=output_path, page_id=page.id)
         html_text_for_url_scan = html_text_for_url_scan.replace(page_context.json_ld_script_html, "")
 
-    html_text_for_url_scan = re.sub(r'https?://fonts\.(googleapis|gstatic)\.com[^\s\'"<>]*', '', html_text_for_url_scan, flags=re.IGNORECASE)
+    html_text_for_url_scan = ALLOWED_TEMPLATE_EXTERNAL_URL_RE.sub("", html_text_for_url_scan)
 
     if page.id == REFERENCE_PAGE_ID:
         html_text_for_url_scan = without_reference_tags(html_text_for_url_scan)

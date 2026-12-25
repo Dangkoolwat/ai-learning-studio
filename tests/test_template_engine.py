@@ -3,6 +3,7 @@
 from pathlib import Path
 import unittest
 
+from core.errors import BuildError
 from core.navigation import load_navigation
 from core.page_registry import load_page_registry
 from core.template_engine import (
@@ -12,6 +13,8 @@ from core.template_engine import (
     render_placeholder_template,
     route_href_for_output,
 )
+from core.template_models import APPROVED_TEMPLATE_SPECS
+from core.template_validation import validate_template_source
 
 
 class TemplateEngineTests(unittest.TestCase):
@@ -85,6 +88,18 @@ class TemplateEngineTests(unittest.TestCase):
         image_section_start = html.index("이미지 만들기")
         self.assertNotIn("sub-nav-course-item", html[image_section_start:])
         self.assertNotIn("data-lesson-groups", html[image_section_start:])
+
+    def test_head_template_allows_pretendard_cdn_and_blocks_other_jsdelivr_urls(self) -> None:
+        """Verify Pretendard CDN CSS is allowed while arbitrary external CDN URLs remain blocked."""
+        head_spec = next(s for s in APPROVED_TEMPLATE_SPECS if s.logical_name == "head")
+        head_path = self.repo_root / head_spec.relative_path
+        head_text = head_path.read_text(encoding="utf-8")
+
+        validate_template_source(head_path, head_text, spec=head_spec)
+
+        malicious_text = head_text + '\n<script src="https://cdn.jsdelivr.net/npm/evil/index.js"></script>'
+        with self.assertRaises(BuildError):
+            validate_template_source(head_path, malicious_text, spec=head_spec)
 
 
 if __name__ == "__main__":

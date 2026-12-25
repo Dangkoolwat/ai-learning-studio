@@ -473,3 +473,42 @@
   - **브라우저 검증** (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8777`, 검증 후 서버 종료): 6개 핵심 URL 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 5코스 `05·06·10강` 5개 카드 분리 및 `.prompt-item__source` 외부 독립 렌더링 확인, `systems-thinking-map/` 5코스 링크 HTTP `200` 확인
 - **[차기 참고 메모] (비차단)**: `systems-thinking.md`·`thinking-fast-slow.md`의 6열(5개 코스 가로 배치) 비교표는 모바일 `390px`에서 오버플로는 없으나 열당 `54px`로 좁게 줄바꿈됨. 추후 코스를 행(row)으로 두고 `코스 | 핵심 목표 | 출발 질문 | 잘 맞는 상황` 4열 구조로 전치하면 모바일 가독성이 더 좋아짐.
 - **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · `Pretendard Variable` 웹폰트 도입(Windows·Mac 통일), 프롬프트 한글 폴백 및 본문 볼드체 특별 스타일(스타일 A) 적용
+- **선행 커밋**: 직전 4·5코스 18편 윤문 작업 커밋 완료 (`216718c`, 미푸시).
+- **위험도 및 승인**: 높음(High — 공통 템플릿 `head.html`, 공통 CSS `site.css`, 외부 URL 허용 규칙 `template_validation.py`·`build_pipeline.py`) · `[모델 적합성 점검]` 및 수정 계획 선보고 후 사용자 명시적 승인("1-방법1-스타일A로 진행하자" + "1안이고 윈도우 버전에서도 동일하게 나왔으면 해") 확인 후 실행.
+- **변경 파일 (`5 files changed, +56 -7`)**:
+  - `templates/partials/head.html`: `Noto Sans KR` 제거(`JetBrains Mono` 유지), `cdn.jsdelivr.net` `preconnect` 및 `Pretendard Variable` Dynamic Subset (`@v1.3.9`) 추가 (기존 외부 폰트 링크 속성 순서 통일)
+  - `assets/css/site.css`:
+    - Light/Dark 모드 `--site-strong-highlight` 토큰 추가 (`rgba(37, 99, 235, 0.14)` / `rgba(96, 165, 250, 0.24)`)
+    - `body` `font-family` 최상단에 `"Pretendard Variable"` 및 Windows 폴백 `"Malgun Gothic"` 반영
+    - `.page-body p, .page-body li`에 `line-height: 1.72`, `letter-spacing: -0.01em` 적용
+    - `.page-body p strong, .page-body li strong`에 은은한 블루 형광펜 밑줄 스타일(스타일 A, `box-decoration-break: clone`) 적용 및 `a`, `.prompt-item`, `.prompt-item__source`, `table` 내부 제외 리셋 규칙 추가
+    - 프롬프트·코드 블록 3곳(`.prompt-item__content code`, `.prompt-item__preview-code`, `.practice-step-card pre code`)에 `"JetBrains Mono", "Pretendard Variable", Pretendard, ...` 적용하여 Windows 굴림체 폴백 제거
+  - `core/template_validation.py`, `core/build_pipeline.py`: 공통 `ALLOWED_TEMPLATE_EXTERNAL_URL_RE`로 Google Fonts + `cdn.jsdelivr.net` preconnect 및 `orioncactus/pretendard` CSS 경로만 정밀 허용(임의 외부 URL 차단 유지)
+  - `tests/test_template_engine.py`: Pretendard 공식 CDN 허용 및 임의 jsDelivr 스크립트 차단 단위 테스트 1건 추가
+- **검증 결과**: **PASS (Independent Higher-Tier PASS + 라이트/다크 모드 브라우저 전 섹션 교차 검증)**
+  - `python3 scripts/build.py` / `--check`: Exit code `0` (`Pages: 226`, `Assets: 120`, `Routes: 226`)
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 226 markdown pages and 110 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 97 tests`, `OK (skipped=3)`)
+  - **독립 상위 사후 검증** (`f1f1d93e-2c93-404d-acc2-cde0221fb348`, Independent Higher-Tier): **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, `dist/` 전체 `227/227` HTML에 Pretendard 반영 및 `Noto Sans KR` 0건, `site.css` 해시 일치 확인)
+  - **브라우저 교차 검증** (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8780`, 라이트·다크 모드, 데스크톱 `1280×800` & 모바일 `390×844`):
+    - `Pretendard Variable` (`20/92` dynamic subset faces `loaded`) 및 `JetBrains Mono` 정상 로드, `.page-body p` `lineHeight` `1.72`, 프롬프트 코드 블록 `"JetBrains Mono", "Pretendard Variable"` 적용 확인
+    - 라이트·다크 모드 모두 본문 볼드체 형광펜 밑줄 정상 렌더링 및 `table`·`.prompt-item`·`.prompt-item__source`·`a` 내부 하이라이트 누출 `0`건 확인
+    - 전 섹션 대표 5개 페이지(`/`, `/thinking-with-ai/thinking-fast-slow/`, `/prompt-snippets/anchoring-reset/`, `/ready-to-use/`, `/image-ai/typography/`) 가로 오버플로 `0px`, 콘솔 오류 `0`건, 실시간 콤보 칩 정상 동작 확인
+- **[차기 참고 메모] (비차단)**:
+  - 브라우저 캐시 재사용 시 `assets/css/site.css` 맨 앞 `@charset "UTF-8";` 미선언(기존 상태)으로 `content: "✦"`가 간헐적으로 `âœ¦`로 보일 수 있음 (차기 작업 시 `@charset "UTF-8";` 또는 `\2726` 이스케이프 권장).
+  - `core/template_validation.py`의 `ALLOWED_TEMPLATE_EXTERNAL_URL_RE` `/dist/web/[^\s'\"<>]+\.css`에 추후 `..` 경로 탐색 불허 조건 보강 가능.
+- **로컬 확인 상태**: `http://127.0.0.1:8780/` 미리보기 서버 실행 중, 이번 5개 파일은 사용자 로컬 확인 후 커밋 대기 (미커밋).
+
+- **후속 반영 (프롬프트 란 `IBM Plex Sans KR` 전환 + `✦` 인코딩 깨짐 해결)**:
+  - 사용자 요청·승인("1안으로 변경해줘")에 따라 [templates/partials/head.html](templates/partials/head.html)의 `JetBrains Mono`를 `IBM Plex Sans KR` (`wght@400;500;600;700`)로 교체하고, [assets/css/site.css](assets/css/site.css) 1행에 `@charset "UTF-8";` 추가, `content: "✦"` 2곳을 `"\2726"`으로 치환, 프롬프트·코드 블록 3곳 `font-family`를 `"IBM Plex Sans KR"` 중심으로 전환.
+  - **최종 재검증 (`PASS`)**:
+    - `python3 scripts/build.py` / `--check`: Exit `0` (`Pages: 226`, `Assets: 120`, `site.css` SHA-256 `67f1715b...` 227/227 HTML 일치)
+    - `python3 scripts/audit_prompts.py --strict`: Exit `0`
+    - `python3 -m unittest discover -s tests`: Exit `0` (`Ran 97 tests`, `OK (skipped=3)`)
+    - 독립 상위 사후 검증 (`80bf974e-d3ef-468e-9f67-0c0fd99e6db8`, Independent Higher-Tier): **PASS** (`JetBrains Mono`·`Noto Sans KR` 0건, Scope Lock `Yes`)
+    - 브라우저 재검증 (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8780`, 캐시 재사용 이동 포함, 라이트·다크 모드, 데스크톱 `1280×800` & 모바일 `390×844`): `Pretendard Variable` + `IBM Plex Sans KR` 정상 로드, `✦` (`U+2726`) 깨짐 `0`건, 가로 오버플로 `0px`, 콘솔 오류 `0`건

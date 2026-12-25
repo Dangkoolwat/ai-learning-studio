@@ -1,3 +1,5 @@
+@charset "UTF-8";
+
 /* AI Learning Studio - Modern Pro Studio Theme */
 
 :root {
@@ -12,6 +14,7 @@
   --site-accent: #2563EB;
   --site-accent-hover: #1D4ED8;
   --site-accent-subtle: rgba(37, 99, 235, 0.08);
+  --site-strong-highlight: rgba(37, 99, 235, 0.14);
   --site-focus: #3B82F6;
   --site-success: #10B981;
   --site-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
@@ -60,6 +63,7 @@ html[data-theme-mode="dark"] {
   --site-accent: #3B82F6;
   --site-accent-hover: #60A5FA;
   --site-accent-subtle: rgba(59, 130, 246, 0.14);
+  --site-strong-highlight: rgba(96, 165, 250, 0.24);
   --site-focus: #60A5FA;
   --site-success: #34D399;
   --site-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
@@ -119,7 +123,7 @@ body {
   background-image: var(--site-bg-gradient);
   background-attachment: fixed;
   color: var(--site-text);
-  font-family: Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, Roboto, sans-serif;
   font-size: 0.95rem;
   font-weight: 400;
   line-height: 1.6;
@@ -884,6 +888,28 @@ html[data-theme-mode="dark"] .site-theme-toggle__icon--moon {
 .page-body p,
 .page-body li {
   color: var(--site-text);
+  line-height: 1.72;
+  letter-spacing: -0.01em;
+}
+
+.page-body p strong,
+.page-body li strong {
+  font-weight: 700;
+  color: var(--site-text);
+  background-image: linear-gradient(transparent 62%, var(--site-strong-highlight) 62%);
+  padding: 0 0.12em;
+  border-radius: 3px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.page-body a strong,
+.page-body .prompt-item strong,
+.page-body .prompt-item__source strong,
+.page-body table strong {
+  background-image: none;
+  padding: 0;
+  border-radius: 0;
 }
 
 .page-body ul,
@@ -1029,7 +1055,7 @@ html[data-theme-mode="dark"] .site-theme-toggle__icon--moon {
 .prompt-item__content code {
   display: block;
   white-space: inherit;
-  font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  font-family: "IBM Plex Sans KR", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
   font-size: 0.9rem;
   line-height: 1.8;
   letter-spacing: -0.01em;
@@ -1284,7 +1310,7 @@ html[data-theme-mode="dark"] .site-theme-toggle__icon--moon {
 /* ========================================= */
 
 .prompt-item__preview-code {
-  font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  font-family: "IBM Plex Sans KR", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
   font-size: 0.9rem;
   line-height: 1.8;
   color: var(--site-prompt-output-text);
@@ -1663,7 +1689,7 @@ html[data-theme-mode="dark"] .badge-ai--universal {
 }
 
 .prompt-field__label::before {
-  content: "✦" !important;
+  content: "\2726" !important;
   font-size: 0.85em !important;
   color: var(--site-accent) !important;
 }
@@ -2216,7 +2242,7 @@ html.js .site-nav-toggle {
 }
 
 .practice-step-card h2::before {
-  content: "✦" !important;
+  content: "\2726" !important;
   font-size: 0.9em !important;
   color: var(--site-accent) !important;
 }
@@ -2335,7 +2361,7 @@ html.js .site-nav-toggle {
 
 .practice-step-card pre code {
   display: block !important;
-  font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace !important;
+  font-family: "IBM Plex Sans KR", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif !important;
   font-size: 0.88rem !important;
   line-height: 1.6 !important;
   color: var(--site-text) !important;
