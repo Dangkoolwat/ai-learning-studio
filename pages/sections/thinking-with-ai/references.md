@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 44건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 60건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -47,6 +47,13 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 - **1차 저서 중심 구성**: 도넬라 메도스의 《Thinking in Systems: A Primer》(2008)와 《Leverage Points》(1999), 피터 센게의 《The Fifth Discipline》(1990), 마이클 굿맨의 빙산 모델(2002), 개릿 하딘의 《The Tragedy of the Commons》(1968) 원전을 바탕으로 3부 9강(1부 연결·흐름, 2부 지연·함정, 3부 지렛대·파급효과·시스템 지도)으로 체계화했습니다.
 - **시각 개념도와 구조 진단 실습**: 빙산 4계층, 욕조(저량·유량), 눈덩이·온도조절기 루프, 샤워기 시간 지연, 임시방편 함정, 공유지의 비극, 레버리지 포인트 4층위, 정책 저항과 한 장 시스템 지도를 한국어 개념도로 제작하고, 바로 복사해 쓰는 AI 진단 프롬프트와 프롬프트 한 스푼 연계 페이지를 함께 구성했습니다.
+
+## 다섯 번째 수업 ‘빠른 생각, 느린 생각 · 판단의 두 얼굴’ 제작 과정
+
+다섯 번째 수업은 우리 뇌의 빠른 직관(시스템 1)이 왜 반복적인 판단 착오를 만드는지 이해하고, 느린 점검(시스템 2)과 AI를 보조장치로 활용하기 위해 행동경제학·인지심리학 1차 문헌을 AI 입문자 눈높이로 재구성했습니다.
+
+- **1차 저서·논문 중심 구성**: 대니얼 카너먼의 《Thinking, Fast and Slow》(2011)와 아모스 트버스키와의 공동 논문(1974·1979·1981·1983), 프레더릭(2005)·애쉬(1946)·슈트락 외(1988)·엥글리히 외(2006)·리히텐슈타인 외(1978)·쿠란·선스타인(1999)·슈바르츠 외(1991)·피쇼프·베이스(1975)·카너먼·크네치·탈러(1990)·맥닐 외(1982)·카너먼 외(1993)·레델마이어·카너먼(1996)·슈케이드·카너먼(1998) 원전을 바탕으로 3부 10강(1부 빠른 생각의 작동 원리, 2부 숫자·확률·계획의 착시, 3부 선택과 기억을 흔드는 틀)으로 체계화했습니다.
+- **실험 개념도와 AI 점검 프롬프트 연계**: 배트와 공, 애쉬 6단어 순서, 질문 대체, 룰렛·주사위 앵커링, 린다 벤다이어그램, 평균 회귀·산점도, 교과서 계획 오류, 전망 이론 가치 곡선, 폐암 프레이밍, 찬물 피크-엔드·초점 착각을 한국어 개념도로 제작하고, 바로 복사해 쓰는 연계 프롬프트 한 스푼 4종과 기존 편향·사전 부검·의사결정 일지 페이지를 상호 연결했습니다.
 
 ## 콘텐츠 재구성 안내
 
@@ -165,6 +172,40 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 [44] Michael D. Mrazek, Michael S. Franklin, Dawa T. Phillips, Benjamin Baird & Jonathan W. Schooler (2013). Mindfulness Training Improves Working Memory Capacity and GRE Performance While Reducing Mind Wandering. Psychological Science, 24(5), 776-781. 마음챙김 훈련과 딴생각 감소 연구.
 
+## 다섯 번째 수업 ‘빠른 생각, 느린 생각’ 참고 자료
+
+[45] Daniel Kahneman (2011). 《Thinking, Fast and Slow》 (한국어판 《생각에 관한 생각》). Farrar, Straus and Giroux. 시스템 1·2, WYSIATI, 대체, 평균 회귀, 계획 오류, 경험 자아·기억 자아 전반 원전.
+
+[46] Shane Frederick (2005). Cognitive Reflection and Decision Making. Journal of Economic Perspectives, 19(4), 25-42. 인지 반사 검사(CRT) 및 배트와 공 문제 원전.
+
+[47] Solomon E. Asch (1946). Forming Impressions of Personality. Journal of Abnormal and Social Psychology, 41(3), 258-290. 특성 제시 순서에 따른 인상 형성(후광 효과) 실험 원전.
+
+[48] Fritz Strack, Leonard L. Martin & Norbert Schwarz (1988). Priming and Communication: Social Determinants of Information Use in Judgments of Life Satisfaction. European Journal of Social Psychology, 18(5), 429-442. 데이트 횟수와 삶의 만족도 질문 순서(대체) 실험 원전.
+
+[49] Amos Tversky & Daniel Kahneman (1974). Judgment under Uncertainty: Heuristics and Biases. Science, 185(4157), 1124-1131. 앵커링(아프리카 유엔 가입국 룰렛 실험), 가용성, 대표성 휴리스틱 원전.
+
+[50] Birte Englich, Thomas Mussweiler & Fritz Strack (2006). Playing Dice With Criminal Sentences: The Influence of Irrelevant Anchors on Experts' Judicial Decision Making. Personality and Social Psychology Bulletin, 32(2), 188-200. 독일 법관 주사위(3·9) 양형 앵커링 실험 원전.
+
+[51] Sarah Lichtenstein, Paul Slovic, Baruch Fischhoff, Mark Layman & Barbara Combs (1978). Judged Frequency of Lethal Events. Journal of Experimental Psychology: Human Learning and Memory, 4(6), 551-578. 사망 원인 추정(사고 vs 뇌졸중·천식) 가용성 편향 실험 원전.
+
+[52] Timur Kuran & Cass R. Sunstein (1999). Availability Cascades and Risk Regulation. Stanford Law Review, 51(4), 683-768. 가용성 폭포(Availability Cascade) 원전.
+
+[53] Norbert Schwarz, Herbert Bless, Fritz Strack, Gisela Klumpp, Helga Rittenauer-Schatka & Annette Simons (1991). Ease of Retrieval as Information: Another Look at the Availability Heuristic. Journal of Personality and Social Psychology, 61(2), 195-202. 자기주장 사례 6개 vs 12개 회상 용이성 실험 원전.
+
+[54] Amos Tversky & Daniel Kahneman (1983). Extensional Versus Intuitive Reasoning: The Conjunction Fallacy in Probability Judgment. Psychological Review, 90(4), 293-315. 린다 문제(결합 오류)와 기준율 무시 원전.
+
+[55] Baruch Fischhoff & Ruth Beyth (1975). "I Knew It Would Happen": Remembered Probabilities of Once-Future Things. Organizational Behavior and Human Performance, 13(1), 1-16. 닉슨 방중·방소 예측과 후견 편향 실험 원전.
+
+[56] Daniel Kahneman & Amos Tversky (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2), 263-291. 전망 이론과 손실 회피 원전 (사전 부검은 Gary Klein, Harvard Business Review 2007 참고).
+
+[57] Daniel Kahneman, Jack L. Knetsch & Richard H. Thaler (1990). Experimental Tests of the Endowment Effect and the Coase Theorem. Journal of Political Economy, 98(6), 1325-1348. 머그컵 보유 효과(Endowment Effect) 실험 원전.
+
+[58] Amos Tversky & Daniel Kahneman (1981). The Framing of Decisions and the Psychology of Choice. Science, 211(4481), 453-458. · Barbara J. McNeil, Stephen G. Pauker, Harold C. Sox Jr. & Amos Tversky (1982). On the Elicitation of Preferences for Alternative Therapies. New England Journal of Medicine, 306(21), 1259-1262. 프레이밍 효과(질병 문제·폐암 생존율 90% vs 사망률 10%) 원전.
+
+[59] Daniel Kahneman, Barbara L. Fredrickson, Charles A. Schreiber & Donald A. Redelmeier (1993). When More Pain Is Preferred to Less: Adding a Better End. Psychological Science, 4(6), 401-405. · Donald A. Redelmeier & Daniel Kahneman (1996). Patients' Memories of Painful Medical Treatments. Pain, 66(1), 3-8. 찬물 실험·대장내시경 피크-엔드 법칙 원전.
+
+[60] David A. Schkade & Daniel Kahneman (1998). Does Living in California Make People Happy? A Focusing Illusion in Judgments of Life Satisfaction. Psychological Science, 9(5), 340-346. 캘리포니아 vs 중서부 초점 착각(Focusing Illusion) 실험 원전.
+
 ---
 
-[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/) · [메타인지 전체 목차](/thinking-with-ai/metacognition/) · [시스템 사고 전체 목차](/thinking-with-ai/systems-thinking/)
+[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/) · [메타인지 전체 목차](/thinking-with-ai/metacognition/) · [시스템 사고 전체 목차](/thinking-with-ai/systems-thinking/) · [빠른 생각, 느린 생각 전체 목차](/thinking-with-ai/thinking-fast-slow/)

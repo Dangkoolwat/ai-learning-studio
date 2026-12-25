@@ -30,14 +30,14 @@ source: Education Endowment Foundation Teaching and Learning Toolkit, Maria Theo
 
 # 여섯 가지 습관 한눈에 보기
 
-| 습관 | 하는 방법 | 핵심 근거 | 연결 |
+| 습관 | 하는 방법 | 핵심 근거 | 연결 강의 |
 | --- | --- | --- | --- |
-| 1. 예측하고 비교하기 | 시작 전에 결과를 숫자로 예측하고 끝난 뒤 실제와 비교 | 예측만으로는 부족하고, 학습 조정으로 이어지는 피드백이 함께 있어야 효과적 | [10강](/thinking-with-ai/metacognition-practice-reflect/) |
-| 2. 네 가지 전략 질문 | 시작·중간·끝에 전략, 효과, 증거, 다음 조치를 글로 답하기 | “이해한 느낌”은 증거가 아니므로 확인 가능한 사실을 적어야 함 | [10강](/thinking-with-ai/metacognition-practice-reflect/) |
-| 3. 하루 15분 회고 | 하루를 마치기 전 15분 동안 잘된 것·안 된 것·다음 3줄 쓰기 | 추가 연습 대신 회고에 쓴 집단의 최종 평가 성적이 20% 넘게 높았음 | [10강](/thinking-with-ai/metacognition-practice-reflect/) |
-| 4. 구체적 피드백 받기 | “괜찮아요?” 대신 “어느 문장에서 막혔나요?”라고 묻기 | 과제·과정·자기조절 피드백이 효과적이고 칭찬만 하는 피드백은 효과가 가장 작음 | [11강](/thinking-with-ai/metacognition-practice-feedback/) |
-| 5. 목표와 중간 점검 | 결과 목표와 과정 목표를 나누고 진행 상황을 직접 기록 | 진행을 자주 점검하고 눈에 보이게 기록할수록 목표 달성 효과가 큼 | [11강](/thinking-with-ai/metacognition-practice-feedback/) |
-| 6. 주의 되돌리기 | 딴생각을 알아차리고, 이름 붙이고, 하던 일로 돌아오기 | 일부 영역에서만 효과가 확인됐고 장기 근거는 아직 제한적임 | [11강](/thinking-with-ai/metacognition-practice-feedback/) |
+| 1. 예측하고 비교하기 | 시작 전에 결과를 숫자로 예측하고 끝난 뒤 실제와 비교 | 예측만으로는 부족하고, 학습 조정으로 이어지는 피드백이 함께 있어야 효과적 | [10강 · 예측하고 글로 돌아보기](/thinking-with-ai/metacognition-practice-reflect/) |
+| 2. 네 가지 전략 질문 | 시작·중간·끝에 전략, 효과, 증거, 다음 조치를 글로 답하기 | “이해한 느낌”은 증거가 아니므로 확인 가능한 사실을 적어야 함 | [10강 · 예측하고 글로 돌아보기](/thinking-with-ai/metacognition-practice-reflect/) |
+| 3. 하루 15분 회고 | 하루를 마치기 전 15분 동안 잘된 것·안 된 것·다음 3줄 쓰기 | 추가 연습 대신 회고에 쓴 집단의 최종 평가 성적이 20% 넘게 높았음 | [10강 · 예측하고 글로 돌아보기](/thinking-with-ai/metacognition-practice-reflect/) |
+| 4. 구체적 피드백 받기 | “괜찮아요?” 대신 “어느 문장에서 막혔나요?”라고 묻기 | 과제·과정·자기조절 피드백이 효과적이고 칭찬만 하는 피드백은 효과가 가장 작음 | [11강 · 구체적 피드백과 중간 점검](/thinking-with-ai/metacognition-practice-feedback/) |
+| 5. 목표와 중간 점검 | 결과 목표와 과정 목표를 나누고 진행 상황을 직접 기록 | 진행을 자주 점검하고 눈에 보이게 기록할수록 목표 달성 효과가 큼 | [11강 · 구체적 피드백과 중간 점검](/thinking-with-ai/metacognition-practice-feedback/) |
+| 6. 주의 되돌리기 | 딴생각을 알아차리고, 이름 붙이고, 하던 일로 돌아오기 | 일부 영역에서만 효과가 확인됐고 장기 근거는 아직 제한적임 | [11강 · 구체적 피드백과 중간 점검](/thinking-with-ai/metacognition-practice-feedback/) |
 
 ---
 

@@ -213,13 +213,34 @@ MIT 시스템 다이내믹스 연구자 도넬라 메도스(Donella H. Meadows)�
 
 ---
 
+# 다섯 번째 학습 주제
+
+## 빠른 생각, 느린 생각(Thinking, Fast and Slow) · 판단의 두 얼굴
+
+**성급한 직관(시스템 1)이 만드는 착시를 알아차리고, 느린 점검(시스템 2)과 AI를 붙이는 사고법**
+
+노벨 경제학상 수상자 대니얼 카너먼(Daniel Kahneman)과 아모스 트버스키(Amos Tversky)의 1차 저서와 논문을 바탕으로, 똑똑한 사람도 반복해서 빠지는 판단 착오의 작동 원리를 익힙니다.
+
+- 답이 너무 빠르고 당연하게 느껴질 때 왜 검산을 건너뛰게 될까요?
+- 처음 본 숫자나 말의 틀 하나가 내 판단과 AI 답변까지 어떻게 끌어당길까요?
+- 내 계획은 왜 늘 낙관적이고, 이미 가진 것은 왜 쉽게 놓지 못할까요?
+
+대표 심리 실험을 한국어 개념도와 AI 점검 프롬프트로 풀어, 착각이 잘 생기는 순간에 멈춰 점검하는 습관을 익힙니다.
+
+[빠른 생각, 느린 생각 학습 시작하기 →](/thinking-with-ai/thinking-fast-slow/)
+
+**직관을 고치려 애쓰기보다, 착각이 잘 생기는 순간을 알아채고 AI를 느린 점검 장치로 붙이세요.**
+
+---
+
 # 필요한 질문만 바로 골라 쓰려면
 
 - [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/)로 뒤섞인 생각을 정리하세요.
 - [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/)로 계획 속 숨은 전제를 점검하세요.
 - [계획의 안전마진 점검하기 · 안전마진](/prompt-snippets/margin-of-safety/)으로 계획과 AI 답변의 오류에 대비하세요.
 - [여러 편향이 겹쳤는지 멈춰 보기 · 롤라팔루자 점검](/prompt-snippets/lollapalooza-check/)으로 성급한 결정을 멈추세요.
+- [앵커링 걷어내기](/prompt-snippets/anchoring-reset/), [외부 관점과 기준율](/prompt-snippets/outside-view-baserate/), [프레이밍 뒤집기](/prompt-snippets/framing-flip/)로 숫자·일정·표현의 착시를 걸러 내세요.
 
 ---
 
-[이 학습 공간의 제작 배경과 참고 문헌 44건 보기](/thinking-with-ai/references/)
+[이 학습 공간의 제작 배경과 참고 문헌 60건 보기](/thinking-with-ai/references/)

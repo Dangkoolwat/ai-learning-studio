@@ -400,3 +400,53 @@
 
 - **Git 커밋 및 푸시**: `6ec31ca` (`origin/main`, 16개 파일 반영, `.env*` 및 민감 정보 스캔 0건)
 - **후속 보강 (미커밋)**: 사용자 승인("진행") 후 `pages/sections/thinking-with-ai/metacognition-training.md`에 `# 여섯 가지 습관 한눈에 보기` 요약 표(`10강`·`11강` 연결 열 포함)를 추가하고 `build.py`(Exit `0`, 211p), `audit_prompts.py --strict`(Exit `0`), `unittest`(`Ran 96 tests`, `OK (skipped=3)`) 통과 확인.
+
+
+---
+
+### 2026-12-25 · 「AI와 함께 생각하기」 5코스(빠른 생각, 느린 생각 · 3부 10강) + 개념도 11종 + 연계 프롬프트 한 스푼 4종 추가
+- **요청 배경**: X 게시물(`@RayFromZero`, 대니얼 카너먼 《Thinking, Fast and Slow》 14개 핵심 정리) 검토 후 2차 이미지·영문 전재를 배제하고 카너먼·트버스키 등 1차 문헌 기반으로 「AI와 함께 생각하기」 5번째 정규 코스(3부 10강 + 한국어 개념도 11종)와 연계 「프롬프트 한 스푼」 4종을 일괄 구축.
+- **위험도 및 승인**: 중간(Medium) · 사용자 명시적 일괄 진행 지시("안 1(정규 코스 9~10강 + 프롬프트 한 스푼 연계) < 이걸로 승인이나 허락없이 일괄 진행하시오") 확인 후 실행.
+- **신규 파일 (26개 = 마크다운 15개 + WebP 개념도 11개)**:
+  - 5코스 허브 + 3부 10강 (`pages/sections/thinking-with-ai/`):
+    - `thinking-fast-slow.md` (5코스 허브 · `빠른 생각, 느린 생각 · 판단의 두 얼굴`)
+    - 1부 (`빠른 생각의 작동 원리`): `thinking-fast-slow-two-systems.md` (01강), `thinking-fast-slow-wysiati.md` (02강), `thinking-fast-slow-substitution.md` (03강)
+    - 2부 (`숫자·확률·계획의 착시`): `thinking-fast-slow-anchoring.md` (04강), `thinking-fast-slow-availability-baserate.md` (05강), `thinking-fast-slow-regression-hindsight.md` (06강), `thinking-fast-slow-planning-fallacy.md` (07강)
+    - 3부 (`선택과 기억을 흔드는 틀`): `thinking-fast-slow-loss-aversion.md` (08강), `thinking-fast-slow-framing.md` (09강), `thinking-fast-slow-memory-focus.md` (10강)
+  - 한국어 개념도 11종 (`assets/images/thinking-with-ai/thinking-fast-slow*/concept.webp`, 모두 `1200×900` WebP, 52~70KB, 잔여 PNG 0건, 기존 `og-cover.png` 무변경)
+  - 연계 「프롬프트 한 스푼」 4종 (`pages/sections/prompt-snippets/`):
+    - `question-substitution.md` (`🧭 아이디어 & 판단`, 03강 양방향 연계)
+    - `anchoring-reset.md` (`🧭 아이디어 & 판단`, 04강 양방향 연계)
+    - `outside-view-baserate.md` (`🔍 검토 & 문제 찾기`, 05강·07강 양방향 연계)
+    - `framing-flip.md` (`🧭 아이디어 & 판단`, 09강 양방향 연계)
+- **수정 파일 (6개)**:
+  - `data/navigation.json`, `data/page-registry.json` (`5코스 · 빠른 생각, 느린 생각` 11건 + 연계 한 스푼 4건 등록 `order` `196`~`210`, 참고 문헌 `44건 → 60건` 동기화)
+  - `pages/sections/thinking-with-ai.md` (`다섯 번째 학습 주제` 추가, 연계 질문 1줄 보강, `참고 문헌 60건 보기`)
+  - `pages/sections/thinking-with-ai/references.md` (5코스 제작 과정 + 1차 문헌 `[45]`~`[60]` 16건 추가 + 하단 5코스 목차 링크)
+  - `pages/sections/prompt-snippets.md` (`🔍 검토 & 문제 찾기`·`🧭 아이디어 & 판단` 가이드맵에 신규 4종 링크 추가)
+  - `tests/test_template_engine.py` (`5코스 · 빠른 생각, 느린 생각` 사이드바 렌더링 단언 추가)
+- **검증 결과**: **PASS (Independent Higher-Tier PASS)**
+  - **빌드·감사·테스트**:
+    - `python3 scripts/build.py`: Exit code `0` (`Pages: 226`, `Assets: 120`, `Routes: 226`)
+    - `python3 scripts/build.py --check`: Exit code `0`
+    - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 226 markdown pages and 110 image assets`)
+    - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - **브라우저 시각/상호작용 검증** (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8775`, 검증 후 로컬 서버 종료, 콘솔 오류 `0`건):
+    - 데스크톱(`1280×800`, 11개 URL) 및 모바일(`390×844`, 4개 URL) 모두 가로 오버플로 `0px`, 개념도 `1200×900` 정상 로드, 5코스 허브 1줄 무배지 및 사이드바 5코스 자동 펼침 확인
+    - 연계 스니펫 4종 정적 1줄(미리보기 없음) vs 인라인 칩 프롬프트(실시간 미리보기 갱신, `자유 입력` 프리셋 0건), `.prompt-item__source` 카드 외부 독립 띠 박스 확인
+  - **독립 상위 사후 검증** (`a611e833-3f01-4570-8653-580bf1fd016a`, Independent Higher-Tier):
+    - 1차 FAIL(`06강` 본문 리터럴 백틱 `` `0.01` `` 및 `[55]` 닉슨 방문 실험 원전 `Fischhoff & Beyth (1975)` 매핑 정정) → 2건 수술적 수정 및 개념도·`dist/` 재빌드 → 2차 재검증 **PASS** (요구사항 `Yes`, 회귀/빌드 `Yes`, Scope Lock `Yes`, 차단 결함 0건)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)
+
+
+---
+
+### 2026-12-25 · `metacognition-training.md` 여섯 가지 습관 표 연결 열에 강의 타이틀 병기
+- **요청 및 승인**: `pages/sections/thinking-with-ai/metacognition-training.md`의 `# 여섯 가지 습관 한눈에 보기` 표 `연결` 열에 강의 타이틀까지 함께 링크 반영 요청 → 추천안(안 A: 열 제목 `연결 강의` + `[10강 · 예측하고 글로 돌아보기]` / `[11강 · 구체적 피드백과 중간 점검]`) 보고 후 사용자 승인("추천 안으로 진행") 확인.
+- **변경 파일**: `pages/sections/thinking-with-ai/metacognition-training.md` (`+7 -7`, 표 헤더 1줄 + 6개 행 링크 텍스트 수정)
+- **검증 결과**: **PASS (단일 세션 보상 검증 + 브라우저 데스크톱·모바일 교차 검증)**
+  - `python3 scripts/build.py`: Exit code `0` (`Pages: 226`, `Assets: 120`, `Routes: 226`)
+  - `python3 scripts/audit_prompts.py --strict`: Exit code `0` (`Audited 226 markdown pages and 110 image assets`)
+  - `python3 -m unittest discover -s tests`: Exit code `0` (`Ran 96 tests`, `OK (skipped=3)`)
+  - 브라우저 검증 (`f6efcfd5-2736-4c12-bbd9-5f134b374aa3`, `http://127.0.0.1:8776`, 검증 후 서버 종료): 데스크톱(`1280×800`)·모바일(`390×844`) 모두 콘솔 오류 `0`건, 가로 오버플로 `0px`, 두 연결 강의 URL HTTP `200` 확인. (참고: 4열 균등 고정폭 표 특성상 데스크톱 `196px` 열에서 10강 링크 2줄째 `기` 1글자 줄바꿈, 모바일 `81px` 열에서 3~4줄 줄바꿈 발생 — 잘림·오버플로 없음)
+- **Git 상태**: 미커밋 (명시적 커밋·푸시 지시 대기)

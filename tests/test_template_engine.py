@@ -72,6 +72,7 @@ class TemplateEngineTests(unittest.TestCase):
         self.assertIn('<span class="sub-nav-course-title">2코스 · 멘탈 모델</span>', html)
         self.assertIn('<span class="sub-nav-course-title">3코스 · 메타인지</span>', html)
         self.assertIn('<span class="sub-nav-course-title">4코스 · 시스템 사고</span>', html)
+        self.assertIn('<span class="sub-nav-course-title">5코스 · 빠른 생각, 느린 생각</span>', html)
         self.assertIn('<ul class="sub-nav-course-list">', html)
         self.assertIn("sub-nav-course-overview", html)
         self.assertIn('<li class="sub-nav-standalone-item">', html)

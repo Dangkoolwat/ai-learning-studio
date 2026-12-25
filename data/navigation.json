@@ -480,6 +480,14 @@
           "group": "🔍 검토 & 문제 찾기"
         },
         {
+          "id": "prompt-snippets-outside-view-baserate",
+          "label": "외부 관점과 기준율: 비슷한 사례의 실제 확률·기간부터 보기",
+          "description": "내 계획의 최선 시나리오(내부 관점)에서 벗어나 비슷한 사례의 평균 기간과 성공률(기준율·외부 관점)을 먼저 확인하고 현실적으로 조정합니다. (외부 관점 · 기준율 / Outside View & Base Rate)",
+          "route": "/prompt-snippets/outside-view-baserate/",
+          "group": "🔍 검토 & 문제 찾기",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-get-ideas",
           "label": "다양한 아이디어 얻기",
           "description": "막막할 때 창의적인 영감과 브레인스토밍",
@@ -632,6 +640,30 @@
           "label": "레버리지 포인트: 적은 힘으로 구조 바꾸기",
           "description": "숫자만 조정하는 약한 개입 대신 정보 흐름·규칙·목표처럼 적은 힘으로 전체 구조를 바꾸는 높은 지렛대를 찾습니다. (레버리지 포인트 / Leverage Points)",
           "route": "/prompt-snippets/leverage-points/",
+          "group": "🧭 아이디어 & 판단",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-question-substitution",
+          "label": "질문 바꿔치기 점검: 진짜 물어야 할 질문 되찾기",
+          "description": "어려운 판단 앞에서 나도 모르게 감정이나 첫인상 같은 쉬운 질문으로 바꿔 답하고 있는지 점검하고 원래 질문으로 되돌립니다. (질문 대체 / Attribute Substitution)",
+          "route": "/prompt-snippets/question-substitution/",
+          "group": "🧭 아이디어 & 판단",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-anchoring-reset",
+          "label": "앵커링 걷어내기: 첫 숫자에 끌리지 않고 추정하기",
+          "description": "협상가·정가·목표치처럼 먼저 본 숫자에 판단이 끌려가는 앵커링(Anchoring)을 걷어내고 반대 방향 추정과 객관적 범위로 다시 계산합니다. (앵커링 효과 / Anchoring)",
+          "route": "/prompt-snippets/anchoring-reset/",
+          "group": "🧭 아이디어 & 판단",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-framing-flip",
+          "label": "프레이밍 뒤집기: 같은 사실을 반대 표현으로 다시 보기",
+          "description": "생존율과 사망률, 할인과 수수료처럼 말의 틀(프레이밍)을 반대로 뒤집어 보아 표현에 흔들리지 않는 선택인지 점검합니다. (프레이밍 효과 / Framing Effect)",
+          "route": "/prompt-snippets/framing-flip/",
           "group": "🧭 아이디어 & 판단",
           "featured": true
         },
@@ -1421,9 +1453,102 @@
           "group": "3부 · 구조를 바꾸는 지렛대 찾기"
         },
         {
+          "id": "thinking-with-ai-thinking-fast-slow",
+          "label": "빠른 생각, 느린 생각 · 판단의 두 얼굴",
+          "description": "대니얼 카너먼의 시스템 1·2 이론과 대표 인지 실험을 일상·AI 사례로 익혀, 성급한 직관의 함정을 줄이는 법을 배웁니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow/",
+          "course": "5코스 · 빠른 생각, 느린 생각"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-two-systems",
+          "label": "01. 내 머릿속 두 사람과 게으른 점검",
+          "description": "자동으로 튀어나오는 시스템 1과 애써 점검하는 시스템 2의 관계를 배트와 공 실험으로 익히고 성급한 직관을 멈추는 법을 배웁니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-two-systems/",
+          "featured": true,
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "1부 · 빠른 생각의 작동 원리"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-wysiati",
+          "label": "02. 보이는 게 전부라는 착각",
+          "description": "적은 정보로도 그럴듯한 이야기를 짜 맞추는 WYSIATI와 첫인상이 뒤를 물들이는 후광 효과를 일상·AI 답변 사례로 살핍니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-wysiati/",
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "1부 · 빠른 생각의 작동 원리"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-substitution",
+          "label": "03. 어려운 질문을 슬쩍 바꿔치기하는 습관",
+          "description": "답하기 어려운 질문 앞에서 뇌가 나도 모르게 쉬운 질문으로 바꿔 답하는 대체(Substitution) 현상을 짚어 내는 법을 익힙니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-substitution/",
+          "featured": true,
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "1부 · 빠른 생각의 작동 원리"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-anchoring",
+          "label": "04. 처음 본 숫자가 기준이 됩니다",
+          "description": "무작위 숫자조차 추정치를 끌어당기는 앵커링(Anchoring) 효과를 룰렛·판사 주사위 실험과 협상·AI 질문 사례로 살핍니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-anchoring/",
+          "featured": true,
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "2부 · 숫자·확률·계획의 착시"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-availability-baserate",
+          "label": "05. 생생한 이야기가 확률을 이깁니다",
+          "description": "쉽게 떠오를수록 흔해 보이는 가용성 편향과, 구체적 이야기에 속아 기준율(Base Rate)을 놓치는 결합 오류를 익힙니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-availability-baserate/",
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "2부 · 숫자·확률·계획의 착시"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-regression-hindsight",
+          "label": "06. 극단 뒤엔 평균이, 결과 뒤엔 착각이 옵니다",
+          "description": "유난히 좋거나 나쁜 결과 뒤에 평범함이 오는 평균으로의 회귀와, 지나고 나면 다 알고 있었다고 믿는 후견 편향을 살핍니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-regression-hindsight/",
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "2부 · 숫자·확률·계획의 착시"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-planning-fallacy",
+          "label": "07. 내 계획은 왜 늘 낙관적일까요?",
+          "description": "내 머릿속 최선만 그려 일정을 과소평가하는 계획 오류를 교과서 집필 사례로 살피고, 외부 관점과 사전 부검으로 보완합니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-planning-fallacy/",
+          "featured": true,
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "2부 · 숫자·확률·계획의 착시"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-loss-aversion",
+          "label": "08. 얻는 기쁨보다 잃는 아픔이 두 배입니다",
+          "description": "같은 금액이라도 잃을 때 두 배 가까이 아픈 손실 회피와, 내 것이 되는 순간 비싸 보이는 보유 효과를 전망 이론으로 이해합니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-loss-aversion/",
+          "featured": true,
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "3부 · 선택과 기억을 흔드는 틀"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-framing",
+          "label": "09. 같은 사실도 말의 틀이 선택을 바꿉니다",
+          "description": "생존율 90%와 사망률 10%처럼 같은 숫자를 다르게 표현할 때 선택이 뒤집히는 프레이밍 효과를 실험과 일상 사례로 익힙니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-framing/",
+          "featured": true,
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "3부 · 선택과 기억을 흔드는 틀"
+        },
+        {
+          "id": "thinking-with-ai-thinking-fast-slow-memory-focus",
+          "label": "10. 기억은 끝맺음을 남기고, 초점은 중요도를 부풀립니다",
+          "description": "경험의 절정과 끝으로만 평가하는 피크-엔드 법칙과 지금 떠오른 한 가지를 과대평가하는 초점 착각을 익히고 5코스를 마무리합니다.",
+          "route": "/thinking-with-ai/thinking-fast-slow-memory-focus/",
+          "course": "5코스 · 빠른 생각, 느린 생각",
+          "group": "3부 · 선택과 기억을 흔드는 틀"
+        },
+        {
           "id": "thinking-with-ai-references",
           "label": "부록 · 제작 안내 및 출처",
-          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 44건을 모았습니다.",
+          "description": "「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 60건을 모았습니다.",
           "route": "/thinking-with-ai/references/"
         }
       ]
