@@ -1151,6 +1151,12 @@
           "label": "TRV 사고 파트너 (초안 먼저 받는 스파링 코치)",
           "description": "사용자의 60초 초안을 받기 전에는 완성본을 대신 써 주지 않고, 반론 스파링과 채팅창 닫기 전 자가 설명 검증까지 이끄는 프로젝트·스킬 지침서입니다.",
           "route": "/ai-assistant/trv-thinking-partner/"
+        },
+        {
+          "id": "ai-assistant-writing-masters-coach",
+          "label": "거장들의 글쓰기 코칭 (빨간펜 선생님)",
+          "description": "내 초안을 대신 써 주지 않고 구조·독자·장면·한국어 호흡·내 목소리 5가지 축으로 빨간펜 코칭해 주는 프로젝트·스킬 지침서입니다.",
+          "route": "/ai-assistant/writing-masters-coach/"
         }
       ]
     },
@@ -1805,10 +1811,88 @@
       ]
     },
     {
+      "id": "writing-masters",
+      "label": "거장에게 배우는 글쓰기 원칙",
+      "description": "국내외 작가들이 남긴 글쓰기 기준을 쉽게 배우고, 자연스러운 우리말로 다듬는 연습을 합니다.",
+      "order": 7,
+      "items": [
+        {
+          "id": "writing-masters-vonnegut-story-rules",
+          "label": "커트 보니것: 스토리텔링 8가지 규칙",
+          "description": "긴 서론을 줄이고 독자가 끝까지 읽게 만드는 8가지 이야기 규칙으로 초안을 점검합니다.",
+          "route": "/writing-masters/vonnegut-story-rules/",
+          "group": "🌍 해외 거장 · 구조와 장면"
+        },
+        {
+          "id": "writing-masters-hemingway-iceberg",
+          "label": "어니스트 헤밍웨이: 빙산 이론",
+          "description": "감정을 말로 설명하는 대신 장면으로 보여 주고 덜어낼 문장을 찾는 연습을 합니다.",
+          "route": "/writing-masters/hemingway-iceberg/",
+          "group": "🌍 해외 거장 · 구조와 장면"
+        },
+        {
+          "id": "writing-masters-stephen-king-on-writing",
+          "label": "스티븐 킹: 초안 10% 덜어내기",
+          "description": "초안을 끝까지 써 내려간 뒤 부사와 군살을 10% 덜어내며 문장을 단단하게 다듬습니다.",
+          "route": "/writing-masters/stephen-king-on-writing/",
+          "group": "🌍 해외 거장 · 구조와 장면"
+        },
+        {
+          "id": "writing-masters-george-orwell-clear-writing",
+          "label": "조지 오웰: 명료한 글쓰기 6가지 규칙",
+          "description": "뻔한 비유와 어려운 전문용어를 걷어내고 투명한 문장으로 생각을 전하는 6가지 규칙을 익힙니다.",
+          "route": "/writing-masters/george-orwell-clear-writing/",
+          "group": "🌍 해외 거장 · 구조와 장면"
+        },
+        {
+          "id": "writing-masters-lee-taejun-munjang-ganghwa",
+          "label": "이태준: 문장강화(文章講話)",
+          "description": "소리 내어 읽었을 때 막히는 곳을 찾고 꼭 필요한 낱말만 남겨 문장을 매끄럽게 다듬습니다.",
+          "route": "/writing-masters/lee-taejun-munjang-ganghwa/",
+          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+        },
+        {
+          "id": "writing-masters-lee-odeok-korean-writing",
+          "label": "이오덕: 우리글 바로 쓰기",
+          "description": "'~에 대한', '~적' 같은 번역투와 어색한 피동 표현을 걷어내고 자연스러운 우리말로 고칩니다.",
+          "route": "/writing-masters/lee-odeok-korean-writing/",
+          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+        },
+        {
+          "id": "writing-masters-park-wansuh-everyday-detail",
+          "label": "박완서: 생생한 일상 장면 쓰기",
+          "description": "멋 부린 교훈이나 뜬구름 잡는 말을 빼고 내가 겪은 생생한 일상 장면으로 글을 채웁니다.",
+          "route": "/writing-masters/park-wansuh-everyday-detail/",
+          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+        },
+        {
+          "id": "writing-masters-eunyu-writing-frontline",
+          "label": "은유 작가: 글쓰기의 최전선",
+          "description": "거창한 주장이나 남의 말 대신 내가 겪은 경험에서 글을 시작하도록 초안을 점검합니다.",
+          "route": "/writing-masters/eunyu-writing-frontline/",
+          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+        },
+        {
+          "id": "writing-masters-ryu-simin-writing-lecture",
+          "label": "유시민: 글쓰기 특강",
+          "description": "취향 고백과 논리 주장을 가르고 분명한 근거와 짧은 문장으로 설득하는 글을 연습합니다.",
+          "route": "/writing-masters/ryu-simin-writing-lecture/",
+          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+        },
+        {
+          "id": "writing-masters-jeong-cheol-copybook",
+          "label": "정철 카피라이터: 카피책",
+          "description": "뻔한 설명을 비틀어 독자의 눈을 멈추게 하는 제목과 첫 한 줄을 만드는 발상을 익힙니다.",
+          "route": "/writing-masters/jeong-cheol-copybook/",
+          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+        }
+      ]
+    },
+    {
       "id": "image-ai",
       "label": "이미지 만들기",
       "description": "이미지 프롬프트의 특징을 이해하고 이미지를 더 정확하게 만들어 보세요.",
-      "order": 7,
+      "order": 8,
       "items": [
         {
           "id": "image-ai-resume-profile",

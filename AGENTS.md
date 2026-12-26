@@ -52,7 +52,7 @@
 | **코딩 스타일, JS/Python/CSS, 수정 원칙, 보안** | [`docs/agent-policy/coding-standards.md`](docs/agent-policy/coding-standards.md) <br> `.agents/skills/best-practices/` | 수술적 수정 원칙, 생성 파일 직접 수정 금지, 모던 웹 베스트 프랙티스 |
 | **레이아웃, 시각 토큰, UI/UX, 테마, 모던 디자인** | [`docs/design-guidelines.md`](docs/design-guidelines.md) <br> `.agents/skills/frontend-design/` <br> `.agents/skills/web-design-guidelines/` | 정보구조, 테마 시스템, 공통 컴포넌트, 세련된 UI 원칙, Vercel 웹 디자인 가이드 |
 | **승인된 페이지 유형 (`landing`, `static-prompt`, `prompt-builder`, `markdown-prompt`, `practice-timeline`)** | [`docs/prompt-page-guidelines.md`](docs/prompt-page-guidelines.md) | 5가지 공식 유형 계약, 그냥 프롬프트 vs 설정값 반영 프롬프트 분리 규칙 |
-| **데이터 파일, JSON 규칙, Markdown 콘텐츠** | [`docs/content-guidelines.md`](docs/content-guidelines.md) | `data/` 및 `pages/` 구조, 경로 일관성 |
+| **데이터 파일, JSON 규칙, Markdown 콘텐츠 (페이지 생성·수정)** | [`docs/content-guidelines.md`](docs/content-guidelines.md) <br> `humanize-korean` 스킬 | `data/` 및 `pages/` 구조, 경로 일관성, 신규·수정 페이지 한글 문장 윤문 의무 |
 | **메타태그, canonical, sitemap, JSON-LD, SEO** | [`docs/seo-guidelines.md`](docs/seo-guidelines.md) <br> `.agents/skills/seo/` | 정적 HTML 본문 보존, SEO 계약 및 검색 최적화 |
 | **키보드 접근성, ARIA, 포커스, WCAG 2.2 표준** | [`docs/accessibility-guidelines.md`](docs/accessibility-guidelines.md) <br> `.agents/skills/accessibility/` | 웹 접근성 표준(WCAG 2.2), 스크린 리더, 반응형 규칙 |
 | **성능 최적화, Core Web Vitals, 웹 품질 감사** | [`docs/deployment-guidelines.md`](docs/deployment-guidelines.md) <br> `.agents/skills/web-quality-audit/` <br> `.agents/skills/core-web-vitals/` <br> `.agents/skills/performance/` | Lighthouse 종합 감사, LCP/CLS/INP 최적화 지침 |
@@ -132,6 +132,7 @@ JSON · Markdown · Templates
   - `page-registry.json` & `navigation.json` 제목/설명문 동기화 (`core/data_consistency.py`)
   - 신규 이미지 추가 시 `python3 scripts/optimize_images.py --replace` 실행 필수 (WebP 변환, 최대 1MB)
   - 프롬프트 적합성 진단: `python3 scripts/audit_prompts.py`
+- **한글 문장 윤문 의무 (`humanize-korean`)**: 페이지를 새롭게 생성하거나 기존 페이지를 업데이트할 때는 예외 없이 `humanize-korean` 스킬(`SKILL.md`)을 거쳐 본문·제목·소개 문장(`description`)의 번역투, 이중 피동, 영어식 완료형(`~해 왔습니다`), 연결어미 뒤 쉼표, `~적인` 남발 등 AI 티 패턴을 점검하고 읽기 편한 우리말로 다듬습니다. (단, `references/` 대용량 파일은 정밀 감사 요청 시에만 열람하며, 스킬 미설치 환경에서는 동일 기준을 수동 적용 후 로그에 명시)
 
 
 

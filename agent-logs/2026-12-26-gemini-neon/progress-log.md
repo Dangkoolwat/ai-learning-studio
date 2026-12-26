@@ -117,3 +117,239 @@
 - 재발급 인증서로 `https://localhost:18443/` 및 `https://127.0.0.1:18443/` 모두 `HTTP 200` 확인
 - 병렬 접속 지연 해결: `scripts/serve.py`를 단일 스레드 IPv4 `TCPServer`에서 듀얼스택(`::` + `IPV6_V6ONLY=0`, 미지원 시 IPv4 폴백) `ThreadingHTTPServer` + 워커 스레드별 TLS 핸드셰이크(타임아웃 10초/30초) + `address_string()` 역방향 DNS 조회 제거로 전환.
 - 실측 검증: 유휴 TCP preconnect 소켓 1개를 열어 둔 상태에서 `localhost`/`127.0.0.1` 병렬 HTTPS 10요청 **30.8 ms** (10/10 HTTP 200), `test_serve.py` 7/7 OK, `ruff` All checks passed.
+
+
+## 2026-12-26 거장에게 배우는 글쓰기 메뉴 신설 (1차 오픈)
+
+- 모델 전환: 사전 분석은 Gemini Neon (High), 구현은 Claude Sonnet 5.5 (Medium)에서 수행. 사용자 승인("진행해", "이어서 진행해") 하에 진행. 고위험 작업이므로 독립 상위 검증은 미수행, 단일 세션 보상 검증(Self Compensatory)만 완료.
+- 변경: 신규 상위 메뉴 `writing-masters`(order 8) 허브 1 + 거장 6편(보니것, 헤밍웨이, 이태준, 이오덕, 박완서, 은유), `ai-assistant`에 코칭 지침서 1편 추가. `navigation.json`, `page-registry.json`, `core/build_pipeline.py`(SECTION_LEARNING_RESOURCE_TYPES 1줄), `pages/index.md`, `README.md`, `PROJECT.md` 동기화.
+- 콘텐츠 원칙: 원문 인용 없음, 문체 모방 프롬프트 없음, 해외 거장 편에 '한국어 글쓰기에 적용할 때의 차이' 포함. 박완서 편은 작가가 직접 정리한 규칙이 아님을 명시.
+- 검증: `python3 scripts/build.py` exit 0 (268 pages), `python3 scripts/audit_prompts.py` 경고 0건, `python3 -m unittest discover -s tests` 112 tests OK (skipped=5). pytest 모듈은 환경에 없어 unittest로 대체.
+- 미수행: 브라우저 스크린샷 교차 점검, 독립 상위 검증, git commit/push.
+
+
+### 후속 수정 및 최종 검증 (2026-12-26)
+
+- 모델: Gemini Neon (High)에서 사용자 피드백 반영, 윤문, 최종 검증 수행.
+- 반영 내역:
+  1. 메뉴 순서 조정: `writing-masters`를 `order: 7` (`image-ai` 바로 위)로 이동, `image-ai`는 `order: 8`로 조정 (`data/navigation.json`, `PROJECT.md`, `README.md` 동기화).
+  2. 은유 작가 유지 및 라벨 명확화 (`은유 작가: 내 경험에서 출발하는 글쓰기의 최전선`).
+  3. 허브 불필요 안내 문장 삭제, `퇴고` 용어 전량 제거(`글쓰기`/`글 다듬기` 통일), 전 페이지 `1카드 = 1 #` 타이틀 분리(`🌏`·`📌`·`AI 서비스별 지침 등록` 독립 카드화), 코칭 프롬프트 혼합 리스트(`- 1.`) 정리.
+  4. `humanize-korean` 기준 8개 페이지 윤문 및 6명 거장 작가·작품 소개 보강(웹 검색 사실 검증 완료), 이오덕 편 방식 A 반영(`✅ 내 초안 자가 체크리스트` 카드 + `[+ ...]` 다중 선택 칩).
+- 최종 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests`, OK, `skipped=5`).
+  - 브라우저 교차 검증 (`browser` 서브에이전트 `c5ce0255`, 데스크톱 1280x900 & 모바일 390x844): **PASS** (전 페이지 0 overflow, 카드당 1배지, 이오덕 편 9카드 및 다중 선택 칩 실시간 미리보기 정상 작동, 비교 페이지 회귀 0).
+  - 독립 읽기 전용 검증 (`research` 서브에이전트 `9e0b7686`, 구조·데이터·카드 분리·규칙 단계): **Binary PASS** (차단 결함 0). 후속 윤문·방식 A 반영분은 단일 세션 빌드·엄격 감사·unittest·브라우저 검증으로 최종 확인 완료.
+- 미수행: `git commit` / `git push` (사용자 별도 지시 대기).
+
+### 왼쪽 메뉴 및 페이지 제목 6건 확정 반영 (2026-12-26)
+
+- 사용자 확정("은유 작가: 글쓰기의 최전선이 좋다 이걸로 왼쪽 메뉴 고정해 보자")에 따라 6편 제목을 마크다운 frontmatter·`data/page-registry.json`·`data/navigation.json` 3중 동기화:
+  1. `커트 보니것: 스토리텔링 8가지 규칙`
+  2. `어니스트 헤밍웨이: 빙산 이론`
+  3. `이태준: 문장강화(文章講話)`
+  4. `이오덕: 우리글 바로 쓰기`
+  5. `박완서: 생생한 일상 장면 쓰기`
+  6. `은유 작가: 글쓰기의 최전선`
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.260s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 상위 메뉴 및 허브 제목·소개 문장 수정 (2026-12-26)
+
+- 변경:
+  - 제목: `거장에게 배우는 글쓰기` -> `거장에게 배우는 글쓰기 원칙`
+  - 소개 문장: `국내외 작가들이 남긴 글쓰기 기준을 쉽게 배우고, 자연스러운 우리말로 다듬는 연습을 합니다.`
+  - 반영 파일: `pages/sections/writing-masters.md`, `data/navigation.json`, `data/page-registry.json`, `pages/index.md`, `PROJECT.md`, `README.md`
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 26.874s`, `OK (skipped=5)`).
+- 비고: `pages/sections/ai-assistant/writing-masters-coach.md` 본문·source 내 구 메뉴명(`거장에게 배우는 글쓰기`) 4곳도 사용자 지시("동일하게 수정해")로 `거장에게 배우는 글쓰기 원칙`으로 동기화 완료 (`grep` 전수 확인 11/11 일치, `build.py` exit 0, `audit_prompts.py --strict` exit 0).
+
+### 커트 보니것 편 상단 2카드 개편 및 6편 내부 링크 동기화 (2026-12-26)
+
+- 변경:
+  - `pages/sections/writing-masters/vonnegut-story-rules.md`:
+    - 드레스덴 폭격 문장 어순 수정 (`지하 도살장에서 드레스덴 폭격을 겪고 살아남았습니다`).
+    - 카드 1(`# 커트 보니것은 어떤 작가인가요?`): 생애 + 작품 세계의 특징 3가지 + 주요 대표작 5편(《제5도살장》·《고양이 요람》·《타이탄의 세이렌》·《챔피언들의 아침식사》·《나라 없는 사람》) 일반인 눈높이로 쉬운 우리말 정리.
+    - 카드 2(`# 왜 여기서 커트 보니것을 배우나요?`): 거장 선택 이유, 구조와 장면에서 배울 것 3가지, 영어·한국어 차이는 간략한 기술 수준으로만 언급(기존 `🌏` 카드 흡수, 전체 8카드 유지).
+  - 6편 전체(`vonnegut-story-rules.md`, `hemingway-iceberg.md`, `lee-taejun-munjang-ganghwa.md`, `lee-odeok-korean-writing.md`, `park-wansuh-everyday-detail.md`, `eunyu-writing-frontline.md`) 본문 교차 링크 텍스트 9줄을 확정된 새 제목으로 전량 동기화.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 25.755s`, `OK (skipped=5)`).
+  - 교차 링크 전수 확인(`grep`): 6개 파일 9줄 전량 새 제목 일치.
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 어니스트 헤밍웨이 편 2카드 스타일 개편 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/hemingway-iceberg.md`):
+  - 카드 1(`# 어니스트 헤밍웨이는 어떤 작가인가요?`): 생애(1953 퓰리처상·1954 노벨문학상, 1차 대전 구급차 운전병 중상, 2차 대전·스페인 내전 종군기자, 1920년대 파리 '잃어버린 세대', 낚시·사냥·투우 현장 경험) + 작품 세계의 특징 3가지(하드보일드 문체·수면 위 8분의 1 빙산 비유 포함) + 주요 대표작 5편(《태양은 다시 떠오른다》 1926, 《무기여 잘 있거라》 1929, 《오후의 죽음》 1932, 《누구를 위하여 종은 울리나》 1940, 《노인과 바다》 1952, 출간 연도 웹 검색 검증)을 쉬운 우리말로 정리.
+  - 카드 2(`# 왜 여기서 어니스트 헤밍웨이를 배우나요?`): 거장 선택 이유 및 《오후의 죽음》 빙산 이론(수면 위 8분의 1·수면 아래 8분의 7) 출처, 구조와 장면에서 배울 것 3가지, 영어·한국어 차이는 간략한 기술 수준으로만 정리(기존 `🌏` 카드 흡수, 전체 8카드 유지).
+  - 카드 3(`# 🗺️ 빙산 이론을 글에 옮기는 3가지 방법`) 번호 목록화, 카드 4(`# 📌 한국어 글에서의 예시`)에 자기소개서 설명형/장면형 비교 예시 추가.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes, 안 1 및 보강 반영 후 재실행 포함).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.302s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 6편 한 줄 설명(`description`) 일괄 윤문 및 3중 동기화 (2026-12-26)
+
+- 변경: 6개 마크다운 frontmatter·`data/navigation.json`·`data/page-registry.json`에서 중복 괄호 꼬리표와 명사형 끊기를 제거하고 자연스러운 평서문(`~합니다.`)으로 통일.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 25.374s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 이태준 편 2카드 스타일 보강 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/lee-taejun-munjang-ganghwa.md`):
+  - 기존 본문·점검 기준·예시·프롬프트의 결을 유지하면서 상단 2카드 보강 (전체 8카드 유지).
+  - 카드 1(`# 이태준은 어떤 작가인가요?`): 등단(《오몽녀》 1925), 구인회(1933), 성북동 '수연산방(壽硯山房)', 《문장》 주간(1939, 정지용과 함께 신인 문인 육성, 윤동주 오류 교정), 월북(1946) + 작품 세계의 특징 3가지 + 주요 대표작 5편(《달밤》 1933, 《복덕방》 1937, 《문장강화》 1940 총 9강·강화 뜻 풀이, 《무서록》 1941, 《돌다리》 1943, 출간 연도 웹 검색 검증).
+  - 카드 2(`# 문장강화라는 책을 선택한 이유는?`): 기존 조선어 문장론 및 한국어 어미·조사 호흡 설명을 보존하며 `한국어 문장에서 배울 것` 3가지로 정돈 (`퇴고` 미사용, `글 고쳐 쓰기` 통일, 사용자 지시로 카드 2 제목 확정 및 재빌드 완료).
+  - 카드 3 번호 목록화, 카드 4 기존 업무 보고 예시에 일상 에세이 예시 1쌍 부가.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 25.398s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 이오덕 편 2카드 스타일 보강 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/lee-odeok-korean-writing.md`):
+  - 기존 9카드 구조(방식 A 자가 체크리스트, `[+ ...]` 다중 선택 칩, 프롬프트·팁) 유지.
+  - 카드 1(`# 이오덕 선생은 어떤 분인가요?`): 경북 청송 출생, 42년 초등 교단, 1983 한국글쓰기교육연구회·1988 우리말연구소, 권정생 선생(《강아지똥》) 발굴과 우정 + 글쓰기 철학의 특징 3가지(이태준 《문장강화》 대비 포함) + 주요 대표작 3묶음(《우리글 바로 쓰기》 전 5권 1989 연재·1992 1권 단행본 출간 웹 검색 검증, 《삶을 가꾸는 글쓰기 교육》 & 《이오덕의 글쓰기》, 《아름다운 편지》).
+  - 카드 2(`# 우리글 바로 쓰기라는 책을 선택한 이유는?`): 한자말·일본어 투·서양 번역투 삼중고 진단 및 전 5권 구성 요약 + 기존 `🌏` 카드의 AI 초안 번역투·주어·전치사 설명 흡수.
+  - 카드 3 번호 목록화, 카드 5 기존 회의 예시에 짧은 표현 비교(`~의`, `~적`, 이중 피동, 한자어) 부가.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.412s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 이오덕 편 책 소개 카드·비교표·현대 사례(릴스·요리 자막) 보강 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/lee-odeok-korean-writing.md`):
+  - 카드 2에 `## 요즘 글과 영상에 번진 어색한 우리말` 추가 (AI 초안 영어식 습관, 인스타그램 릴스·쇼츠 이중 피동 `~되어지는`, 《삼시세끼》 등 요리 예능 자막 `끓여지는·완성되어지는` 사례 반영).
+  - 신규 카드 3(`# 📚 우리글 바로 쓰기 책 소개`) 추가: 핵심 철학("말이 곧 정신이다"), 전 5권 구성(1~3권·4권·5권), 3열 비교표(`.lesson-table`, 5행) 삽입.
+  - 카드 5 체크리스트 및 카드 6 예시에 릴스 자막·음식 묘사 전후 비교 2쌍 추가 (전체 10카드).
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `dist/writing-masters/lee-odeok-korean-writing/index.html` 내 `<table class="lesson-table">` 정상 렌더링 확인.
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 25.370s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 이오덕 편 과잉 높임·사물 존대 사례 추가 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/lee-odeok-korean-writing.md`):
+  - 카드 2에 4번째 항목(`영상 나레이션의 과잉 높임과 사물 존대`) 추가 (청소·시공·서비스 업종 영상 사례 반영).
+  - 카드 3 비교표(`.lesson-table`)에 `과잉 높임·사물 존대` 6번째 행 추가.
+  - 카드 5 체크리스트, 카드 6 예시(영상 나레이션 전후 비교), 카드 7 대표 프롬프트 드롭다운(`영상 대본·릴스 자막`) 및 다중 선택 칩(`과잉 높임·사물 존대`)에 반영.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.663s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 이오덕 편 일본식 업무어 `'~향'` 사례 추가 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/lee-odeok-korean-writing.md`):
+  - 카드 2에 5번째 항목(`IT·업무 문서의 일본식 '~향(向)'`) 추가 (`SK향·KT향 단말기`, `북미향 제품`, `고객사향 제안서` -> `~용`, `~전용`, `~수출용`, `~맞춤`).
+  - 카드 3 비교표(`.lesson-table`)에 `일본식 업무어('~향')` 7번째 행 추가.
+  - 카드 4(`1. 일본말투`) 및 카드 5 체크리스트(`일본말투 확인`)에 `~향(SK향·북미향)` 반영.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 29.282s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 이오덕 편 `'~하실게요'`·`'500원이세요'` 사례 추가 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/lee-odeok-korean-writing.md`):
+  - 카드 2(`과잉 높임·사물 존대와 '~하실게요' 말투`), 카드 3 비교표(`.lesson-table`), 카드 5 체크리스트에 `'500원이세요' -> '500원입니다'`, `'서명하실게요' -> '서명해 주세요'` 사례 반영.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.250s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 이오덕 편 현대 사례 6가지 및 심리·관성 분석 정돈 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/lee-odeok-korean-writing.md`):
+  - 사용자 피드백에 따라 카드 2(`# 우리글 바로 쓰기라는 책을 선택한 이유는?`)의 기존 흐름을 복원해 `## 요즘 글과 영상에 번진 어색한 우리말` 6항목(과잉 높임 / 사물 존대·'~하실게요' 분리)을 유지하고, 바로 아래에 `## 왜 이런 말투가 자꾸 쓰일까요?` 단일 섹션으로 6가지 심리적·현장적 분석을 자연스러운 목록으로 정리 (전체 10카드 복원, 마지막 문구 `어색한 우리말이 일상 전반으로 아무런 문제없이 번지고 있습니다.` 반영 및 재빌드 완료).
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.761s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 박완서 편 2카드 스타일 보강 및 기존 3개 파일 잔여 AI 티 윤문 (2026-12-26)
+
+- 변경:
+  - `pages/sections/writing-masters/park-wansuh-everyday-detail.md`: `humanize-korean` 윤문 적용. 카드 1(`# 박완서는 어떤 작가인가요?`)에 일상 장면 묘사 4가지 특징 + 대표작 4묶음(《꼴찌에게 보내는 갈채》 1977, 《엄마의 말뚝》 1980~1981, 《나는 왜 작은 일에만 분개하는가》 1990, 《그 많던 싱아는 누가 다 먹었을까》 1992, 《친절한 복희씨》 2007, 《못 가본 길이 더 아름답다》 2010, 《기나긴 하루》 2012 유고집, 출간 연도 웹 검색 검증) 부가. 카드 2(`# 왜 박완서의 작품과 산문에서 배우나요?`)에 별도 교본 아님 안내와 한국 일상 결 설명 통합(전체 8카드 유지). 카드 3 번호 목록화, 카드 4에 몸의 감각 일상 예시 1쌍 부가.
+  - `pages/sections/writing-masters/lee-odeok-korean-writing.md`: 본문 설명의 `~적인` 5건(`형식적인`, `구체적인`, `절대적인`, `노골적인`, `객관적인`)을 쉬운 우리말로 교체.
+  - `pages/sections/writing-masters/hemingway-iceberg.md`: `그려지는` -> `펼쳐지는`, `~적인` 3건 윤문.
+  - `pages/sections/writing-masters.md`: `정식 출간본을 통해` -> `정식 출간본으로`.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.728s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 은유 작가 편 2카드 스타일 보강 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/eunyu-writing-frontline.md`):
+  - `humanize-korean` 윤문 적용 및 사실 교정(`《쓰기의 말들》` 2017 -> 2016, `《글쓰기의 최전선》` 2015 초판·2022 개정판, `《은유의 글쓰기 상담소》` 2023, `《있지만 없는 아이들》` 2021, `《생업》` 2026 웹 검색 검증). 후속 재윤문으로 완료형 중복(`열어 왔고 ~ 기록해 왔습니다`), `'작가'` 중복, AI 요약체(`~단계를 넘어`, `~를 지향합니다`, `큰 울림을 주지요`, `~에 강하다면 ~에 강합니다`), `'담은'` 3회 반복, 외래어(`피드백`)·한자어(`서적`) 정리(패턴 스캔 0건, 재빌드 및 엄격 감사 exit 0).
+  - 카드 1(`# 은유 작가는 어떤 작가인가요?`): 본명·출생(김지영, 1971년생), 비전공·서른다섯 무렵 출발, 수유너머R·가장자리, 《한겨레》·《시사IN》 연재 + 핵심 글쓰기 철학 3가지 + 분야별 대표 저서 3갈래(글쓰기론·인터뷰/르포·일상/독서 에세이).
+  - 카드 2(`# 글쓰기의 최전선이라는 책을 선택한 이유는?`): 기존 핵심 문장 + 4가지 수업 방식(키워드 글쓰기·시 낭독과 베껴 쓰기·합평과 인터뷰·추천 도서 목록) + 기존 `🌏` 카드의 AI 시대 글쓰기 설명 통합(전체 8카드 유지).
+  - 카드 3 번호 목록화, 카드 4에 '일과 휴식' 큰 주제형 vs 내 경험형 비교 1쌍 부가, 카드 5~8 원본 유지.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.328s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 에이전트 정책 규칙 업데이트: 신규·수정 페이지 `humanize-korean` 윤문 의무화 (2026-12-26)
+
+- 사용자 승인("진행")에 따라 반영:
+  - `AGENTS.md`: 2장 필수 레이지 로딩 매핑 표(`Markdown 콘텐츠 (페이지 생성·수정)`)에 `humanize-korean` 스킬 추가, 7장 필수 정책에 `한글 문장 윤문 의무 (humanize-korean)` 신설.
+  - `docs/content-guidelines.md`: 4장 `한국어 문장 윤문 규칙 (humanize-korean 필수)` 신설.
+- 검증 증적:
+  - `git diff -- AGENTS.md docs/content-guidelines.md`: 2 files changed, +11/-1.
+  - `python3 scripts/build.py`: exit 0 (268 pages, 132 assets, 268 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (268 markdown pages, 122 images, 오류 0, 경고 0).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 거장 4편 추가: 스티븐 킹·조지 오웰·유시민·정철 카피라이터 (2026-12-26)
+
+- 신규 생성 (4편, 전 파일 8카드·`1카드=1 #`·`humanize-korean` 윤문 및 출간 연도 웹 검색 검증 완료):
+  1. `pages/sections/writing-masters/stephen-king-on-writing.md` (`스티븐 킹: 초안 10% 덜어내기`, order 253)
+  2. `pages/sections/writing-masters/george-orwell-clear-writing.md` (`조지 오웰: 명료한 글쓰기 6가지 규칙`, order 254)
+  3. `pages/sections/writing-masters/ryu-simin-writing-lecture.md` (`유시민: 글쓰기 특강`, order 255)
+  4. `pages/sections/writing-masters/jeong-cheol-copybook.md` (`정철 카피라이터: 카피책`, order 256, 조선 송강 정철과 구분 및 카피라이터 정체성 명시)
+- 수정 동기화 (3개): `data/navigation.json` (`writing-masters` 총 10편: 해외 4 + 한국 6), `data/page-registry.json` (`order: 253~256`), `pages/sections/writing-masters.md` (허브 거장 목록 10명 반영).
+- 검증 증적:
+  - `humanize-korean` 및 스타일 규칙 스캔: 4개 신규 파일 모두 `**`·`U+2014`·`퇴고`·완료형(`~해 왔`)·`I-1`·`C-11` 실제 위반 0건, 전 파일 8카드·1배지.
+  - `python3 scripts/build.py`: exit 0 (272 pages, 132 assets, 272 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (272 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.779s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 유시민 편 쉽고 간결한 단문·설명력 및 이오덕 편 연결 보강 (2026-12-26)
+
+- 변경 (`pages/sections/writing-masters/ryu-simin-writing-lecture.md`):
+  - 카드 1: 쉽고 간결한 단문·어려운 전문 지식을 쉽게 풀어 쓰는 설명력 중심의 4가지 특징 반영, 《유시민의 글쓰기 특강》 내 [이오덕: 우리글 바로 쓰기](/writing-masters/lee-odeok-korean-writing/) 추천 연결, 대표작에 《유시민의 공감필법》(2016)·《유럽 도시 기행》(2019~) 추가(출간 연도 웹 검색 검증).
+  - 카드 2·4·5: 어려운 개념을 쉬운 단문으로 풀기 항목, 인플레이션 개념 설명 전후 예시 1쌍, 대표 프롬프트 5번 진단 항목 추가.
+- 검증 증적:
+  - `humanize-korean` 패턴 스캔: 위반 0건, 8카드·1배지.
+  - `python3 scripts/build.py`: exit 0 (272 pages, 132 assets, 272 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (272 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.660s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.

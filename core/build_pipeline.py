@@ -505,6 +505,7 @@ SECTION_LEARNING_RESOURCE_TYPES: dict[str, str] = {
     "ai-assistant": "AI Assistant Guide",
     "thinking-with-ai": "Conceptual Course",
     "image-ai": "Image Prompt Guide",
+    "writing-masters": "Writing Master Guide",
 }
 
 
