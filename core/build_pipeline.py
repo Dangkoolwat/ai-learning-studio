@@ -421,7 +421,7 @@ def build_page_template_contexts(
                 site_name=SITE_NAME,
                 current_year=current_year,
                 active_theme_id=active_theme_id,
-                robots_content="index,follow",
+                robots_content="index,follow,max-image-preview:large",
                 theme_color="#F3F1ED",
                 canonical_link_html=canonical_link_html,
                 social_meta_html=social_meta_html,
@@ -489,9 +489,23 @@ def build_social_meta_html(
         lines.insert(0, f'<meta property="og:url" content="{escape_html(full_url, quote=True)}">')
         og_image = f"{normalized_base_url}/assets/images/og-cover.png"
         lines.insert(1, f'<meta property="og:image" content="{escape_html(og_image, quote=True)}">')
+        lines.insert(2, '<meta property="og:image:width" content="1200">')
+        lines.insert(3, '<meta property="og:image:height" content="630">')
+        lines.insert(4, f'<meta property="og:image:alt" content="{escape_html(page_title, quote=True)}">')
         lines.append(f'<meta name="twitter:image" content="{escape_html(og_image, quote=True)}">')
 
     return "\n".join(lines)
+
+
+SECTION_LEARNING_RESOURCE_TYPES: dict[str, str] = {
+    "ai-practice": "Guided Practice",
+    "prompt-patterns": "Prompt Pattern Tutorial",
+    "prompt-snippets": "Prompt Reference",
+    "ready-to-use": "Prompt Template",
+    "ai-assistant": "AI Assistant Guide",
+    "thinking-with-ai": "Conceptual Course",
+    "image-ai": "Image Prompt Guide",
+}
 
 
 def build_json_ld_script_html(
@@ -501,6 +515,7 @@ def build_json_ld_script_html(
     navigation: NavigationData,
 ) -> str:
     base_url = site_base_url.rstrip("/") if site_base_url else ""
+    home_url = f"{base_url}/" if base_url else "/"
     page_url = f"{base_url}{page.route}" if base_url else page.route
 
     schemas: list[dict[str, Any]] = []
@@ -511,8 +526,13 @@ def build_json_ld_script_html(
             "@type": "WebSite",
             "name": SITE_NAME,
             "description": page.description,
-            "url": page_url or "/",
+            "url": home_url,
             "inLanguage": "ko",
+            "publisher": {
+                "@type": "Organization",
+                "name": SITE_NAME,
+                "url": home_url,
+            },
         }
         schemas.append(website_schema)
     else:
@@ -530,7 +550,7 @@ def build_json_ld_script_html(
                 "@type": "ListItem",
                 "position": 1,
                 "name": "홈",
-                "item": base_url or "/",
+                "item": home_url,
             },
         ]
         if page.route != section_route:
@@ -568,7 +588,12 @@ def build_json_ld_script_html(
             "description": page.description,
             "url": page_url,
             "inLanguage": "ko",
-            "learningResourceType": "Interactive Resource",
+            "learningResourceType": SECTION_LEARNING_RESOURCE_TYPES.get(page.section or "", "Interactive Resource"),
+            "isPartOf": {
+                "@type": "WebSite",
+                "name": SITE_NAME,
+                "url": home_url,
+            },
         }
         schemas.append(learning_schema)
 
@@ -605,7 +630,8 @@ def resolve_site_base_url(explicit_url: str | None = None) -> str | None:
     if vercel_prod:
         return f"https://{vercel_prod.rstrip('/')}" if not vercel_prod.startswith("http") else vercel_prod.rstrip("/")
     vercel_url = os.environ.get("VERCEL_URL", "").strip()
-    if vercel_url:
+    vercel_env = os.environ.get("VERCEL_ENV", "").strip().lower()
+    if vercel_url and vercel_env != "preview":
         return f"https://{vercel_url.rstrip('/')}" if not vercel_url.startswith("http") else vercel_url.rstrip("/")
 
     return None
@@ -638,14 +664,14 @@ def build_not_found_page_context(
     ai_practice_href = route_href_for_output(output_path, "/ai-practice/", staging_dir)
     intro_html = build_page_intro_html(
         page_title="페이지를 찾을 수 없습니다",
-        page_description="요청한 페이지를 찾지 못했습니다. 홈으로 돌아가거나 AI 체험 실습으로 이동해 보세요.",
+        page_description="요청한 페이지를 찾지 못했습니다. 홈으로 돌아가거나 프롬프트 단계별 체험하기로 이동해 보세요.",
     )
     body_html = (
         '<section class="page-not-found">'
         '<p>주소를 다시 확인하거나 아래 링크에서 학습을 계속할 수 있습니다.</p>'
         '<ul class="page-not-found__links">'
         f'<li><a href="{escape_html(home_href, quote=True)}">홈으로 돌아가기</a></li>'
-        f'<li><a href="{escape_html(ai_practice_href, quote=True)}">AI 체험 실습으로 이동</a></li>'
+        f'<li><a href="{escape_html(ai_practice_href, quote=True)}">프롬프트 단계별 체험하기로 이동</a></li>'
         "</ul>"
         "</section>"
     )
@@ -661,7 +687,7 @@ def build_not_found_page_context(
     return PageTemplateContext(
         page_id="not-found",
         page_title="페이지를 찾을 수 없습니다 | AI Learning Studio",
-        page_description="요청한 페이지를 찾지 못했습니다. 홈으로 돌아가거나 AI 체험 실습으로 이동해 보세요.",
+        page_description="요청한 페이지를 찾지 못했습니다. 홈으로 돌아가거나 프롬프트 단계별 체험하기로 이동해 보세요.",
         page_route="/404.html",
         page_type="error-page",
         page_section="",
@@ -674,9 +700,9 @@ def build_not_found_page_context(
         theme_color="#F3F1ED",
         canonical_link_html="",
         social_meta_html=build_social_meta_html(
-            site_base_url=site_base_url,
+            site_base_url=None,
             page_title="페이지를 찾을 수 없습니다 | AI Learning Studio",
-            page_description="요청한 페이지를 찾지 못했습니다. 홈으로 돌아가거나 AI 체험 실습으로 이동해 보세요.",
+            page_description="요청한 페이지를 찾지 못했습니다. 홈으로 돌아가거나 프롬프트 단계별 체험하기로 이동해 보세요.",
             route="/404.html",
         ),
         json_ld_script_html="",

@@ -1,7 +1,7 @@
 ---
 registry_id: ai-assistant
 title: 나만의 AI 만들기
-description: 작업별로 AI를 분리하고 일관된 결과를 만들어 보세요.
+description: ChatGPT·Claude 프로젝트와 Gemini 스킬(Skills)에 등록해 쓰는 학습 코치·업무 도우미·사고 파트너 지침서 모음입니다.
 ---
 
 # 나만의 AI 만들기

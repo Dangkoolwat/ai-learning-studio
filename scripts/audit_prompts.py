@@ -9,6 +9,8 @@ Reuses core domain modules for cross-file data consistency checks.
 from __future__ import annotations
 
 import argparse
+from html.parser import HTMLParser
+import json
 import re
 import sys
 from dataclasses import dataclass
@@ -286,12 +288,91 @@ def audit_three_way_consistency(issues: list[AuditIssue], base_dir: Path = REPO_
                 )
 
 
+DEFAULT_HEADING_ALLOWLIST = REPO_ROOT / "scripts" / "heading_lint_allowlist.json"
+
+
+class _MainHeadingParser(HTMLParser):
+    """Extract (level, text) tuples for h1..h6 inside <main>...</main>."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.in_main = False
+        self.in_h: int | None = None
+        self.h_text: list[str] = []
+        self.headings: list[tuple[int, str]] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "main":
+            self.in_main = True
+        elif self.in_main and tag in {"h1", "h2", "h3", "h4", "h5", "h6"}:
+            self.in_h = int(tag[1])
+            self.h_text = []
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "main":
+            self.in_main = False
+        elif self.in_h is not None and tag == f"h{self.in_h}":
+            self.headings.append((self.in_h, "".join(self.h_text).strip()))
+            self.in_h = None
+
+    def handle_data(self, data: str) -> None:
+        if self.in_h is not None:
+            self.h_text.append(data)
+
+
+def audit_rendered_headings(
+    issues: list[AuditIssue],
+    base_dir: Path = REPO_ROOT,
+    allowlist_path: Path | None = None,
+) -> int:
+    """Warn on unallowlisted heading-level skips in rendered dist/ HTML pages."""
+    dist_dir = base_dir / "dist"
+    if not dist_dir.exists():
+        return 0
+
+    target_allowlist = allowlist_path or (base_dir / "scripts" / "heading_lint_allowlist.json")
+    allowed_map: dict[str, set[tuple[int, int, str]]] = {}
+    if target_allowlist.is_file():
+        data = json.loads(target_allowlist.read_text(encoding="utf-8"))
+        for rel_path, entries in data.get("allowed_skips", {}).items():
+            allowed_map[rel_path] = {
+                (int(item["from"]), int(item["to"]), str(item["heading"]))
+                for item in entries
+            }
+
+    checked = 0
+    for html_file in sorted(dist_dir.rglob("*.html")):
+        checked += 1
+        rel_path = html_file.relative_to(dist_dir).as_posix()
+        parser = _MainHeadingParser()
+        parser.feed(html_file.read_text(encoding="utf-8"))
+        allowed_for_page = allowed_map.get(rel_path, set())
+
+        prev = 0
+        for level, text in parser.headings:
+            if prev and level > prev + 1 and (prev, level, text) not in allowed_for_page:
+                issues.append(
+                    AuditIssue(
+                        file_path=f"dist/{rel_path}",
+                        issue_type="HEADING_LEVEL_SKIP",
+                        message=(
+                            f"Skipped heading level h{prev} -> h{level} ('{text}'). "
+                            "Fix heading hierarchy or add an approved exception to scripts/heading_lint_allowlist.json."
+                        ),
+                        severity="WARNING",
+                    )
+                )
+            prev = level
+    return checked
+
+
 def run_audit(base_dir: Path = REPO_ROOT, strict: bool = False) -> tuple[list[AuditIssue], int, int]:
     """Execute all audit checks and return (issues, prompt_count, image_count)."""
     issues: list[AuditIssue] = []
     img_count = audit_images(issues, base_dir=base_dir)
     prompt_count = audit_prompts(issues, base_dir=base_dir)
     audit_three_way_consistency(issues, base_dir=base_dir)
+    audit_rendered_headings(issues, base_dir=base_dir)
     return issues, prompt_count, img_count
 
 

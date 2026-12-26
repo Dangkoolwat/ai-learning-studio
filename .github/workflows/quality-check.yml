@@ -30,14 +30,14 @@ jobs:
       - name: Run lint
         run: ruff check core scripts tests
 
-      - name: Run prompt audit
-        run: python3 scripts/audit_prompts.py --strict
-
       - name: Run build
         run: python3 scripts/build.py
 
       - name: Validate generated output
         run: python3 scripts/build.py --check
+
+      - name: Run prompt audit
+        run: python3 scripts/audit_prompts.py --strict
 
       - name: Run automated tests
         run: pytest

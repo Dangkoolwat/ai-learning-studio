@@ -143,6 +143,49 @@ class AuditPromptsFailurePathTests(unittest.TestCase):
         issue_types = [i.issue_type for i in issues]
         self.assertIn("DESCRIPTION_MISMATCH", issue_types)
 
+    def test_unallowlisted_heading_skip_warns(self) -> None:
+        """Unallowlisted heading-level skip in dist/ HTML must produce HEADING_LEVEL_SKIP warning."""
+        from scripts.audit_prompts import audit_rendered_headings
+
+        demo_html = self.base_dir / "dist" / "demo" / "index.html"
+        demo_html.parent.mkdir(parents=True, exist_ok=True)
+        demo_html.write_text("<html><body><main><h1>Title</h1><h3>Skipped</h3></main></body></html>", encoding="utf-8")
+
+        issues = []
+        checked = audit_rendered_headings(issues, base_dir=self.base_dir)
+        self.assertEqual(checked, 1)
+        self.assertEqual([i.issue_type for i in issues], ["HEADING_LEVEL_SKIP"])
+        self.assertEqual(issues[0].severity, "WARNING")
+
+    def test_allowlisted_heading_skip_passes(self) -> None:
+        """Allowlisted heading-level skip in dist/ HTML must produce zero warnings."""
+        import json
+        from scripts.audit_prompts import audit_rendered_headings
+
+        demo_html = self.base_dir / "dist" / "demo" / "index.html"
+        demo_html.parent.mkdir(parents=True, exist_ok=True)
+        demo_html.write_text("<html><body><main><h1>Title</h1><h3>Skipped</h3></main></body></html>", encoding="utf-8")
+
+        allowlist = self.base_dir / "scripts" / "heading_lint_allowlist.json"
+        allowlist.parent.mkdir(parents=True, exist_ok=True)
+        allowlist.write_text(
+            json.dumps(
+                {
+                    "version": 1,
+                    "allowed_skips": {
+                        "demo/index.html": [{"from": 1, "to": 3, "heading": "Skipped", "reason": "legacy-h2-start"}]
+                    },
+                },
+                ensure_ascii=False,
+            ),
+            encoding="utf-8",
+        )
+
+        issues = []
+        checked = audit_rendered_headings(issues, base_dir=self.base_dir)
+        self.assertEqual(checked, 1)
+        self.assertEqual(issues, [])
+
     def test_data_consistency_error_fails(self) -> None:
         """Broken navigation/registry consistency must produce DATA_CONSISTENCY_ERROR."""
         # Navigation references route /test/ which is NOT in page-registry

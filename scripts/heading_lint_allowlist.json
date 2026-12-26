@@ -1,0 +1,1260 @@
+{
+  "version": 1,
+  "description": "Allowlisted rendered HTML heading-level skips. New unallowlisted skips trigger HEADING_LEVEL_SKIP warnings in scripts/audit_prompts.py.",
+  "allowed_skips": {
+    "ai-assistant/choice-options/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "ai-assistant/core-direct/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "ai-assistant/gemini-skills-guide/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "기존 Gem과 스킬(Skills)은 무엇이 다를까요?",
+        "reason": "callout-heading"
+      }
+    ],
+    "ai-assistant/grow-coach/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 ‘GROW 코칭 파트너’를 프로젝트 지침으로 두면 좋을까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ai-assistant/hallucination-minimizer/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 대화 시작 전에 ‘할루시네이션(Hallucination)’을 막아야 하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ai-assistant/mental-model-advisor/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 ‘사고 모델 의사결정 파트너’를 지침서로 두면 좋을까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ai-assistant/trv-thinking-partner/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 ‘TRV 사고 파트너’를 지침서로 두면 좋을까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ai-practice/fridge-recipe/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "이번 단계에서 확인할 점",
+        "reason": "prompt-card-h2-before-h4"
+      }
+    ],
+    "ai-practice/uijeongbu-oneday-tour/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "이번 단계에서 확인할 점",
+        "reason": "prompt-card-h2-before-h4"
+      }
+    ],
+    "ai-practice/vacation-plan-basic/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "이번 단계에서 확인할 점",
+        "reason": "prompt-card-h2-before-h4"
+      }
+    ],
+    "ai-practice/youth-networking/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "이번 단계에서 확인할 점",
+        "reason": "prompt-card-h2-before-h4"
+      }
+    ],
+    "image-ai/3d-career-character/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/another-world-poster/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "사용 방법 및 추천 사진",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/candid-portrait/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/child-doodle/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/color-portrait/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/crayon-travel-poster/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/editorial-poster/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/food-poster/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/knowledge-card-infographic/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 가이드",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/palette-knife-impasto/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/palmistry-infographic/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "시작하기 전에 준비할 것",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/paper-collage/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/photo-retouch/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/recipe-infographic/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/resume-profile/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/silly-doodle/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/sketch-sticker/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/sns-profile/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/travel-photo-diary/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "image-ai/typography/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 실전 활용 꿀팁 (Quick Tips)",
+        "reason": "callout-heading"
+      }
+    ],
+    "prompt-patterns/alternative-approaches/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘다른 방법 비교하기(Alternative Approaches)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/audience-persona/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘청중 지정하기(Audience Persona)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/change-request-simulation/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘변경 영향 미리 보기(Change Request Simulation)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/cognitive-verifier/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘하위 질문으로 쪼개기(Cognitive Verifier)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/context-manager/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘대화 맥락 지정하기(Context Manager)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/fact-check-list/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘사실 확인 목록 뽑기(Fact Check List)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/flipped-interaction/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘역질문 유도하기(Flipped Interaction)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/game-play/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘게임처럼 연습하기(Game Play)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/infinite-generation/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘같은 형식 계속 생성하기(Infinite Generation)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/menu-actions/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘메뉴 명령으로 제어하기(Menu Actions)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/meta-language-creation/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘메타 언어 만들기(Meta Language Creation)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/outline-expansion/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘개요부터 펼쳐 쓰기(Outline Expansion)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/output-automater/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘실행 자동화 만들기(Output Automater)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/persona/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘페르소나(Persona)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/question-refinement/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘질문 다듬기(Question Refinement)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/recipe/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘중간 단계 채우기(Recipe)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/reflection/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘스스로 점검하게 하기(Reflection)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/refusal-breaker/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘거절된 질문 다시 묻기(Refusal Breaker)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/semantic-filter/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘의미 기준으로 걸러 내기(Semantic Filter)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/specification-disambiguation/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘모호한 조건 짚어내기(Specification Disambiguation)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/tail-generation/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘답변 끝 문장 고정하기(Tail Generation)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/template/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘출력 틀 지정하기(Template)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-patterns/visualization-generator/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘도표·그림 입력 생성하기(Visualization Generator)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/affinity-diagram/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘친화도법(親和圖法 · Affinity Diagram)’과 ‘KJ법’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/ai-delegation-matrix/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "AI에게 어디까지 맡겨야 할까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/ai-sycophancy-check/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘AI 동조 편향(Sycophancy)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/anchoring-reset/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘앵커링(Anchoring)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/antifragile-barbell/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘안티프래질(Antifragile)’과 ‘바벨 전략(Barbell Strategy)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/ask-better/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/audit-assumptions/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘제1원리 사고법(First Principles Thinking)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/bab-storytelling/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘BAB 법칙’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/backward-planning/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘역방향 계획(Backward Planning)’은 왜 효과가 좋을까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/bayesian-expected-value/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘베이즈 업데이트(Bayesian Updating)’와 ‘기댓값(Expected Value)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/bcg-resource-matrix/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 모든 일에 골고루 힘을 쓰면 다 평범하게 끝날까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/beginners-mind/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘초심(Beginner's Mind · Shoshin)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/change-level/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘파인만 기법(Feynman Technique)’과 ‘ELI5’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/change-perspective/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/circle-of-competence/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘능력 범위(Circle of Competence)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/compare-analyze/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/confidence-calibration/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘확신도 보정(Calibration)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/continue-work/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/cross-check-docs/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘삼각 검증(三角 檢證 · Triangulation)’과 ‘교차 대조’는 왜 필요할까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/decision-journal/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘사후 확신 편향(Hindsight Bias)’과 ‘의사결정 일지(Decision Journal)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/detect-biases/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘인지 편향(Cognitive Bias)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/diagnose-first/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/dynamic-swot/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 SWOT 표를 예쁘게 채워 놓고도 다음 행동이 안 나올까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/effective-feedback/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘피드백 4수준’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/eisenhower-matrix/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘아이젠하워 매트릭스(Eisenhower Matrix)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/elevator-pitch/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘엘리베이터 피치(Elevator Pitch)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/evaluate-tradeoff/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘트레이드오프(Tradeoff)’와 ‘기회비용(機會費用 · Opportunity Cost)’은 무슨 뜻인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/experience-to-asset/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘고유 지식(Specific Knowledge)’과 ‘레버리지(Leverage)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/explanatory-depth-check/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘설명 깊이의 착각(Illusion of Explanatory Depth)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/facts-and-assumptions/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "사실과 추측을 나누는 일이 왜 이렇게 어려울까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/feedback-loops/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘강화 루프’와 ‘균형 루프’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/find-missing/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 혼자 세운 계획에는 늘 ‘사각지대’가 남을까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/find-problem/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/fishbone-root-cause/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "같은 실수가 반복될 때 왜 \"다음부터 조심하자\"로 끝나면 안 될까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/five-whys/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘5 Whys(파이브 와이즈)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/fixes-that-fail/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘응급처치의 역설(Fixes that Fail)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/follow-incentives/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘인센티브 분석(Follow the Incentives)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/format-clearly/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/framing-flip/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘프레이밍 효과(Framing Effect)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/gap-analysis/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘갭 분석(Gap Analysis)’과 ‘As-Is / To-Be’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/get-ideas/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/grow-coaching/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘GROW 코칭 모델’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/habit-design/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘해빗 스태킹 (Habit Stacking)’ · ‘유혹 묶기 (Temptation Bundling)’ · ‘새 출발 효과 (Fresh Start Effect)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/hammer-bias/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘망치를 든 사람(Man with a Hammer)’은 무슨 뜻인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/hanlons-razor/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘한론의 면도날(Hanlon’s Razor)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/hypothesis-driven/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 자료부터 전부 모으다 보면 시작도 전에 지칠까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/iceberg-model/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘빙산 모델(Iceberg Model)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/improve-results/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "💡 먼저 이렇게 시작해 보세요.",
+        "reason": "callout-heading"
+      }
+    ],
+    "prompt-snippets/janusian-thinking/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘야누스적 사고(Janusian Thinking)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/kpt-retrospective/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘KPT 회고’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "내가 고른 Try에 ‘만약–그러면’ 붙이기",
+        "reason": "callout-heading"
+      }
+    ],
+    "prompt-snippets/lateral-thinking/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘수평적 사고(Lateral Thinking)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/learning-goal/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘학습 목표 (Learning Goal)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/leverage-points/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘레버리지 포인트(Leverage Points)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/listen-opposing/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘악마의 변호인(Devil’s Advocate)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/lollapalooza-check/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘롤라팔루자(Lollapalooza)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/mandalart/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘만다라트(Mandal-Art)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/margin-of-safety/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘안전마진(Margin of Safety)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/mece-breakdown/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 문제를 쪼갤 때 자꾸 겹치거나 빠질까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/metacognitive-loop/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘자기조절 3단계(계획·점검·회고)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/multi-angle-expansion/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘수평적 사고(Lateral Thinking)’와 ‘다른 분야에서 빌려오기’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/multiple-perspectives/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/negative-capability/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘부정적 수용력(Negative Capability)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/occams-razor/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘오컴의 면도날(Occam's Razor)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/outside-view-baserate/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘외부 관점(Outside View)’과 ‘기준율(Base Rate)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/pareto-priority/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘파레토 법칙(Pareto Principle · 80/20)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/pasona-persuasion/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘파소나(PASONA) 법칙’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/personal-okr/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘OKR’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/porters-five-forces/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 열심히 팔아도 수익이 남지 않는 판이 있을까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/positive-no/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘긍정적 거절(Positive No)’과 ‘확인-사유-대안’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/power-law-focus/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘멱법칙(Power Law)’과 ‘강점 집중 전략’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/pre-mortem/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘사전 부검(Pre-Mortem)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/prediction-gap-review/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘예측-결과 비교’와 ‘3줄 회고’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/prep-framework/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘PREP(프렙) 법칙’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/pyramid-principle/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 열심히 조사한 보고서일수록 핵심이 안 보일까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/question-substitution/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘질문 바꿔치기(Attribute Substitution)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/reduce-hallucination/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘할루시네이션(Hallucination)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/refine-text/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/reflect-myself/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/research-briefing/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘1차 자료(Primary Source)’와 ‘수평적 읽기(Lateral Reading)’는 왜 필요할까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/reuse-content/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/review-answers/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/sbi-feedback/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘SBI 피드백 공식’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/scamper/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘SCAMPER(스캠퍼)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/scqa-framework/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘SCQA 프레임워크’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/second-order-effect/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘2차적 사고(Second-Order Thinking)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/self-distancing/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘솔로몬의 역설(Solomon's Paradox)’과 ‘자기 거리두기(Self-Distancing)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/semantic-tree/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘의미 나무(Semantic Tree)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/sky-rain-umbrella/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 데이터만 던져 주거나 감정으로 말하면 회의가 길어질까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/smart-goals/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘SMART 목표’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/star-framework/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘STAR(스타) 기법’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/steelman/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘강철인간 논증(Steelmanning)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/summarize-core/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "언제 사용하나요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/think-refine-validate/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "AI를 안 쓰는 게 아니라 순서를 바꾸세요",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/thought-experiment/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘사고 실험(Thought Experiment)’과 ‘무지의 베일(Veil of Ignorance)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/value-chain-analysis/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "같은 일을 해도 왜 어떤 팀은 여유롭고 어떤 팀은 늘 허덕일까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "prompt-snippets/woop-if-then/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘WOOP(우프)’과 ‘실행 의도(實行 意圖 · If-Then)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ready-to-use/film-analysis/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘미장센(Mise-en-scène)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ready-to-use/mental-model-diagnosis/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "왜 여러 사고 모델을 섞어 봐야 할까요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ready-to-use/one-page-planner/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘A3 보고서(A3 Report)’와 ‘1장 기획서(One-Pager)’는 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ready-to-use/photo-analysis/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "‘삼분할 구도(Rule of Thirds)’와 ‘결정적 순간(The Decisive Moment)’은 어디서 나온 말인가요?",
+        "reason": "legacy-h2-start"
+      }
+    ],
+    "ready-to-use/universal-handoff/index.html": [
+      {
+        "from": 1,
+        "to": 3,
+        "heading": "AI 작업 이어가기 (Universal AI Handoff Prompt)",
+        "reason": "legacy-h2-start"
+      }
+    ]
+  }
+}

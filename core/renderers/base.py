@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+from functools import lru_cache
 from html import escape as escape_html
 from pathlib import Path
 import re
+import struct
 
 from core.errors import BuildError
 from core.lesson_references import SOURCE, render_reference
@@ -12,6 +14,80 @@ from core.lesson_references import SOURCE, render_reference
 
 INLINE_LINK_OR_IMAGE_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
 INLINE_BOLD_RE = re.compile(r"\*\*(.*?)\*\*")
+_DEFAULT_REPO_ROOT = Path(__file__).resolve().parent.parent.parent
+
+
+@lru_cache(maxsize=512)
+def _read_image_dimensions_cached(disk_path: Path) -> tuple[int, int] | None:
+    if not disk_path.is_file():
+        return None
+    try:
+        data = disk_path.read_bytes()
+    except OSError:
+        return None
+
+    ext = disk_path.suffix.lower()
+    if ext == ".png" and len(data) >= 24 and data[:8] == b"\x89PNG\r\n\x1a\n":
+        w, h = struct.unpack(">II", data[16:24])
+        return (w, h) if w > 0 and h > 0 else None
+    if ext == ".webp" and len(data) >= 30 and data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        chunk = data[12:16]
+        if chunk == b"VP8X":
+            w = 1 + int.from_bytes(data[24:27], "little")
+            h = 1 + int.from_bytes(data[27:30], "little")
+            return (w, h) if w > 0 and h > 0 else None
+        if chunk == b"VP8L" and data[20] == 0x2F:
+            bits = int.from_bytes(data[21:25], "little")
+            w = (bits & 0x3FFF) + 1
+            h = ((bits >> 14) & 0x3FFF) + 1
+            return (w, h) if w > 0 and h > 0 else None
+        if chunk == b"VP8 ":
+            w, h = struct.unpack("<HH", data[26:30])
+            w &= 0x3FFF
+            h &= 0x3FFF
+            return (w, h) if w > 0 and h > 0 else None
+    if ext in {".jpg", ".jpeg"} and len(data) >= 4 and data[:2] == b"\xff\xd8":
+        idx = 2
+        while idx + 9 < len(data):
+            if data[idx] != 0xFF:
+                break
+            while idx < len(data) and data[idx] == 0xFF:
+                idx += 1
+            if idx >= len(data):
+                break
+            marker = data[idx]
+            idx += 1
+            if marker in {0xD8, 0xD9}:
+                continue
+            if idx + 2 > len(data):
+                break
+            length = struct.unpack(">H", data[idx : idx + 2])[0]
+            if marker in {0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF}:
+                h, w = struct.unpack(">HH", data[idx + 3 : idx + 7])
+                return (w, h) if w > 0 and h > 0 else None
+            idx += length
+    if ext == ".svg":
+        head = data.decode("utf-8", errors="ignore")[:2048]
+        vb = re.search(r'viewBox=["\']\s*[\d.\-]+\s+[\d.\-]+\s+([\d.]+)\s+([\d.]+)\s*["\']', head)
+        if vb:
+            w, h = int(round(float(vb.group(1)))), int(round(float(vb.group(2))))
+            return (w, h) if w > 0 and h > 0 else None
+        mw = re.search(r'\bwidth=["\']([\d.]+)', head)
+        mh = re.search(r'\bheight=["\']([\d.]+)', head)
+        if mw and mh:
+            w, h = int(round(float(mw.group(1)))), int(round(float(mh.group(1))))
+            return (w, h) if w > 0 and h > 0 else None
+    return None
+
+
+def get_image_dimensions(image_src: str, *, repo_root: Path | None = None) -> tuple[int, int] | None:
+    """Return (width, height) for a site-relative /assets/... image path, or None if unavailable."""
+    clean_src = image_src.split("#", 1)[0].split("?", 1)[0].strip()
+    if not clean_src.startswith("/assets/"):
+        return None
+    root = repo_root or _DEFAULT_REPO_ROOT
+    disk_path = (root / clean_src.lstrip("/")).resolve()
+    return _read_image_dimensions_cached(disk_path)
 
 
 class _ListItem:
@@ -52,6 +128,7 @@ def render_markdown_fragment(markdown_text: str, *, source_path: Path) -> str:
     is_worksheet = False
     in_list_code = False
     code_indent = 0
+    image_counter = [0]
 
     def flush_paragraph() -> None:
         if not paragraph_lines:
@@ -89,7 +166,9 @@ def render_markdown_fragment(markdown_text: str, *, source_path: Path) -> str:
                 paragraph_lines.clear()
                 return
         if text:
-            current_card_blocks.append(f"<p>{_render_inline_markup(text, source_path=source_path)}</p>")
+            current_card_blocks.append(
+                f"<p>{_render_inline_markup(text, source_path=source_path, image_counter=image_counter)}</p>"
+            )
         paragraph_lines.clear()
 
     def flush_list() -> None:
@@ -333,7 +412,12 @@ def _render_bold_and_escape(text: str) -> str:
     return "".join(rendered_parts)
 
 
-def _render_inline_markup(text: str, *, source_path: Path) -> str:
+def _render_inline_markup(
+    text: str,
+    *,
+    source_path: Path,
+    image_counter: list[int] | None = None,
+) -> str:
     """Render the small inline subset (links, bold, images) used by the project."""
 
     rendered_parts: list[str] = []
@@ -348,6 +432,13 @@ def _render_inline_markup(text: str, *, source_path: Path) -> str:
             raise BuildError("Render Markdown", "only internal links/images are allowed in markdown content", path=source_path)
 
         if is_image:
+            dims = get_image_dimensions(href)
+            dim_attrs = f' width="{dims[0]}" height="{dims[1]}"' if dims else ""
+            img_index = image_counter[0] if image_counter is not None else 0
+            loading_attr = ' loading="lazy"' if img_index >= 1 else ""
+            if image_counter is not None:
+                image_counter[0] += 1
+            extra_attrs = f'{dim_attrs}{loading_attr} decoding="async"'
             if "#lightbox" in label:
                 clean_label = label.replace("#lightbox", "").strip()
                 filename = href.split('/')[-1].split('#')[0].split('?')[0]
@@ -357,13 +448,13 @@ def _render_inline_markup(text: str, *, source_path: Path) -> str:
 
                 wrapper_html = (
                     f'<div class="image-wrapper lightbox-enabled">'
-                    f'<img src="{escape_html(href, quote=True)}" alt="{clean_label}">'
+                    f'<img src="{escape_html(href, quote=True)}" alt="{clean_label}"{extra_attrs}>'
                     f'<a class="image-hover-download" href="{escape_html(href, quote=True)}" download="{escape_html(filename, quote=True)}" title="다운로드" aria-label="다운로드">{svg_icon}</a>'
                     f'</div>'
                 )
                 rendered_parts.append(wrapper_html)
             else:
-                rendered_parts.append(f'<img src="{escape_html(href, quote=True)}" alt="{label}">')
+                rendered_parts.append(f'<img src="{escape_html(href, quote=True)}" alt="{label}"{extra_attrs}>')
         else:
             rendered_parts.append(f'<a href="{escape_html(href, quote=True)}">{label}</a>')
 

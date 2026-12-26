@@ -1,7 +1,7 @@
 ---
 registry_id: prompt-snippets
 title: 프롬프트 한 스푼
-description: 결과 품질을 높이는 한 줄 프롬프트 모음집
+description: 요약·비교·사실 확인부터 사고 모델과 컨설팅 분석 프레임워크까지, 답변 품질을 한 단계 높이는 한 줄 프롬프트 모음입니다.
 type: static-prompt
 ---
 

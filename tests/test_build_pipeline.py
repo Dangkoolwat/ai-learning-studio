@@ -93,7 +93,27 @@ class BuildPipelineTests(unittest.TestCase):
         with patch.dict(os.environ, {"VERCEL_PROJECT_PRODUCTION_URL": "custom.vercel.app"}, clear=True):
             self.assertEqual(resolve_site_base_url(), "https://custom.vercel.app")
 
-        # 6. Unset returns None for offline local builds
+        # 6. Vercel preview ignores preview VERCEL_URL fallback
+        with patch.dict(
+            os.environ,
+            {"VERCEL_ENV": "preview", "VERCEL_URL": "preview-123.vercel.app"},
+            clear=True,
+        ):
+            self.assertIsNone(resolve_site_base_url())
+
+        # 7. Vercel preview still uses explicit production URL when available
+        with patch.dict(
+            os.environ,
+            {
+                "VERCEL_ENV": "preview",
+                "VERCEL_PROJECT_PRODUCTION_URL": "prod.example.com",
+                "VERCEL_URL": "preview-123.vercel.app",
+            },
+            clear=True,
+        ):
+            self.assertEqual(resolve_site_base_url(), "https://prod.example.com")
+
+        # 8. Unset returns None for offline local builds
         with patch.dict(os.environ, {}, clear=True):
             self.assertIsNone(resolve_site_base_url())
 
@@ -107,6 +127,9 @@ class BuildPipelineTests(unittest.TestCase):
         )
         self.assertIn('property="og:url" content="https://example.com/ai-practice/"', meta_with_url)
         self.assertIn('property="og:image" content="https://example.com/assets/images/og-cover.png"', meta_with_url)
+        self.assertIn('property="og:image:width" content="1200"', meta_with_url)
+        self.assertIn('property="og:image:height" content="630"', meta_with_url)
+        self.assertIn('property="og:image:alt" content="테스트 페이지"', meta_with_url)
         self.assertIn('name="twitter:card" content="summary_large_image"', meta_with_url)
         self.assertIn('name="twitter:title" content="테스트 페이지"', meta_with_url)
         self.assertIn('name="twitter:image" content="https://example.com/assets/images/og-cover.png"', meta_with_url)
@@ -121,6 +144,34 @@ class BuildPipelineTests(unittest.TestCase):
         self.assertIn('name="twitter:title" content="로컬 페이지"', meta_without_url)
         self.assertNotIn('property="og:url"', meta_without_url)
         self.assertNotIn('property="og:image"', meta_without_url)
+        self.assertNotIn('property="og:image:width"', meta_without_url)
+        self.assertNotIn('property="og:image:height"', meta_without_url)
+        self.assertNotIn('property="og:image:alt"', meta_without_url)
+
+    def test_vercel_csp_allows_head_external_font_hosts(self) -> None:
+        """Verify vercel.json CSP permits all external font/style hosts loaded in head.html."""
+        import json
+
+        vercel_config = json.loads((self.repo_root / "vercel.json").read_text(encoding="utf-8"))
+        head_html = (self.repo_root / "templates" / "partials" / "head.html").read_text(encoding="utf-8")
+
+        csp_value = ""
+        for rule in vercel_config.get("headers", []):
+            for header in rule.get("headers", []):
+                if header.get("key") == "Content-Security-Policy":
+                    csp_value = header.get("value", "")
+
+        directives: dict[str, str] = {}
+        for part in csp_value.split(";"):
+            tokens = part.strip().split()
+            if tokens:
+                directives[tokens[0]] = " ".join(tokens[1:])
+
+        self.assertIn("https://cdn.jsdelivr.net", head_html)
+        self.assertIn("https://cdn.jsdelivr.net", directives.get("style-src", ""))
+        self.assertIn("https://cdn.jsdelivr.net", directives.get("font-src", ""))
+        self.assertIn("https://fonts.googleapis.com", directives.get("style-src", ""))
+        self.assertIn("https://fonts.gstatic.com", directives.get("font-src", ""))
 
     def test_calculate_asset_hash(self) -> None:
         """Verify content-based 8-character hex hash calculation."""
@@ -160,6 +211,7 @@ class BuildPipelineTests(unittest.TestCase):
         )
         self.assertIn('"@type": "WebSite"', root_json_ld)
         self.assertIn('"url": "https://example.com/"', root_json_ld)
+        self.assertIn('"publisher": {', root_json_ld)
 
         # 2. Subpage has BreadcrumbList and LearningResource schemas
         subpage = next(p for p in registry.pages if p.route == "/ai-practice/vacation-plan-basic/")
@@ -169,7 +221,10 @@ class BuildPipelineTests(unittest.TestCase):
             navigation=navigation,
         )
         self.assertIn('"@type": "BreadcrumbList"', subpage_json_ld)
+        self.assertIn('"item": "https://example.com/"', subpage_json_ld)
         self.assertIn('"@type": "LearningResource"', subpage_json_ld)
+        self.assertIn('"learningResourceType": "Guided Practice"', subpage_json_ld)
+        self.assertIn('"isPartOf": {', subpage_json_ld)
         self.assertIn('"url": "https://example.com/ai-practice/vacation-plan-basic/"', subpage_json_ld)
 
 

@@ -77,6 +77,63 @@ class ImageAssetsValidationTests(unittest.TestCase):
                 validate_static_asset(tmp_path)
             self.assertIn("exceeds size limit", ctx.exception.message)
 
+    def test_get_image_dimensions_parses_all_assets(self) -> None:
+        """Ensure get_image_dimensions returns positive (width, height) for every image asset."""
+        from core.renderers.base import get_image_dimensions
+
+        missing: list[str] = []
+        for img_path in sorted(ASSETS_IMAGES_DIR.rglob("*")):
+            if not img_path.is_file() or img_path.name.startswith("."):
+                continue
+            if img_path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".svg"}:
+                rel_url = "/" + img_path.relative_to(PROJECT_ROOT).as_posix()
+                dims = get_image_dimensions(rel_url, repo_root=PROJECT_ROOT)
+                if not dims or dims[0] <= 0 or dims[1] <= 0:
+                    missing.append(rel_url)
+
+        self.assertEqual(missing, [], f"Failed to parse dimensions for: {missing}")
+
+    def test_rendered_images_have_dimensions_and_lcp_safe_loading(self) -> None:
+        """Ensure rendered images in dist/ declare width, height, decoding, and LCP-safe loading."""
+        from html.parser import HTMLParser
+
+        dist_dir = PROJECT_ROOT / "dist"
+        if not dist_dir.exists():
+            self.skipTest("dist/ not built")
+
+        class _ImgParser(HTMLParser):
+            def __init__(self) -> None:
+                super().__init__()
+                self.imgs: list[dict[str, str | None]] = []
+
+            def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+                if tag == "img":
+                    self.imgs.append(dict(attrs))
+
+        missing_dims: list[str] = []
+        bad_slider_loading: list[str] = []
+        checked = 0
+
+        for html_file in sorted(dist_dir.rglob("*.html")):
+            parser = _ImgParser()
+            parser.feed(html_file.read_text(encoding="utf-8"))
+            slider_index = 0
+            for attrs in parser.imgs:
+                checked += 1
+                if not attrs.get("width") or not attrs.get("height") or attrs.get("decoding") != "async":
+                    missing_dims.append(f"{html_file.relative_to(dist_dir)}: {attrs.get('src')}")
+                if "image-slider__image" in (attrs.get("class") or ""):
+                    if slider_index == 0:
+                        if attrs.get("fetchpriority") != "high" or attrs.get("loading") == "lazy":
+                            bad_slider_loading.append(f"{html_file.relative_to(dist_dir)} slide 0: {attrs}")
+                    elif attrs.get("loading") != "lazy":
+                        bad_slider_loading.append(f"{html_file.relative_to(dist_dir)} slide {slider_index}: {attrs}")
+                    slider_index += 1
+
+        self.assertGreater(checked, 0)
+        self.assertEqual(missing_dims, [], f"Images missing width/height/decoding: {missing_dims[:10]}")
+        self.assertEqual(bad_slider_loading, [], f"Slider images with bad loading attrs: {bad_slider_loading[:10]}")
+
 
 if __name__ == "__main__":
     unittest.main()

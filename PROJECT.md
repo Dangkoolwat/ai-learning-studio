@@ -97,26 +97,28 @@ Vercel 정적 배포
 
 ## 5. 정보 구조
 
-상위 영역은 다음 다섯 가지로 구성됩니다.
+상위 영역은 다음 **7개 섹션**(`data/navigation.json` 기준)으로 구성됩니다.
 
 1. 🧪 프롬프트 단계별 체험하기 (`ai-practice`) - 짧은 요청이 하나의 완성된 프롬프트로 발전하는 과정을 직접 체험하는 단계형 실습 메뉴
-2. 🥄 프롬프트 한 스푼 (`prompt-snippets`) - 결과 품질을 높이는 실전 한 줄 프롬프트 모음집
-3. ⚡ 바로 써보기 (`ready-to-use`) - 준비된 프롬프트를 내 상황에 맞게 바꾸고 즉시 활용하는 메뉴
-4. 🤖 나만의 AI 만들기 (`ai-assistant`) - 작업별로 AI 지침을 분리하고 일관된 결과를 만드는 맞춤형 AI 도우미 메뉴
-5. 🎨 이미지 만들기 (`image-ai`) - 이미지 프롬프트의 특징을 이해하고 고품질 이미지를 생성하는 프롬프트 허브
+2. 🧩 프롬프트 패턴 연습 (`prompt-patterns`) - 23개 프롬프트 패턴을 전후 비교 실습과 안전 사례로 익히는 메뉴
+3. 🥄 프롬프트 한 스푼 (`prompt-snippets`) - 요약·비교·사실 확인부터 사고 모델과 컨설팅 분석 프레임워크까지, 답변 품질을 한 단계 높이는 한 줄 프롬프트 모음
+4. ⚡ 바로 써보기 (`ready-to-use`) - 이메일·회의록·기획서·여행 계획 등 일상과 업무에 자주 쓰는 완성형 프롬프트를 내 조건에 맞게 고쳐 바로 활용하는 메뉴
+5. 🤖 나만의 AI 만들기 (`ai-assistant`) - ChatGPT·Claude 프로젝트와 Gemini 스킬(Skills)에 등록해 쓰는 학습 코치·업무 도우미·사고 파트너 지침서 모음
+6. 🧠 AI와 함께 생각하기 (`thinking-with-ai`) - AI를 정답 자판기가 아닌 사고 파트너로 활용해 문제의 본질을 찾고 논리적으로 해결하는 법을 배우는 코스형 학습 메뉴
+7. 🎨 이미지 만들기 (`image-ai`) - 이미지 프롬프트의 특징을 이해하고 이미지를 더 정확하게 만드는 프롬프트 허브
 
 ### 데스크톱
 
 - 왼쪽: 목적 기반 내비게이션
 - 오른쪽: 작업 페이지
 - 메뉴 깊이: 최대 2단계
-- 테마 선택기: 왼쪽 아래
+- 라이트/다크 모드 토글: 상단 헤더 우측 (`.site-theme-toggle`; 다중 테마 선택기는 향후 계획)
 
 ### 모바일
 
 - 내비게이션 drawer 또는 panel
 - 데스크톱과 동일한 메뉴 데이터
-- 테마 선택기: 설정 패널
+- 라이트/다크 모드 토글: 상단 헤더 우측 (`.site-theme-toggle`)
 
 상위 영역과 메뉴 깊이는 사용자 승인 없이 변경하지 않습니다.
 상위 영역은 서로 다른 사용 목적을 분명히 구분합니다.
@@ -311,27 +313,33 @@ sitemap URL
 
 ## 10. 테마 시스템
 
-사람이 관리하는 테마 원본:
+### 현재 구현
+
+사람이 관리하는 단일 활성 테마 원본:
 
 ```text
-design/<theme-name>/design.md
+design/studio-default/design.md
 ```
 
 Python 생성 결과:
 
 ```text
-design/<theme-name>/
+design/studio-default/
 ├─ design.md
 ├─ tokens.json
 ├─ style.css
 └─ manifest.json
 ```
 
-배포 복사본:
+배포 복사본 및 자동 생성 레지스트리:
 
 ```text
-dist/assets/themes/<theme-name>/style.css
+dist/themes/studio-default/style.css
+dist/themes/themes.json
 ```
+
+- 현재 빌드는 `studio-default` 1개만 `active`로 사용하며, 라이트/다크 모드는 `html[data-theme-mode]`로 전환합니다.
+- 다중 테마(`design/<theme-name>/design.md` 확장 및 별도 테마 선택기 UI)는 향후 확장 계획입니다.
 
 원칙:
 

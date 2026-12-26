@@ -17,7 +17,7 @@ from core.component_models import ImageSliderComponent, PageBodyComponent, PageI
 from html import escape as escape_html
 from core.renderer_models import PageRendererContext, PageRendererResult
 from core.renderer_validation import parse_image_slider_block, parse_prompt_block, validate_renderer_result
-from core.renderers.base import build_main_html
+from core.renderers.base import build_main_html, get_image_dimensions
 
 
 RENDERER_NAME = "markdown-prompt"
@@ -320,11 +320,18 @@ def _build_image_slider_component(block) -> ImageSliderComponent:
     nav_html: list[str] = []
     for index, slide in enumerate(block.slides):
         is_first = index == 0
+        dims = get_image_dimensions(slide.image_src)
+        dim_attrs = f' width="{dims[0]}" height="{dims[1]}"' if dims else ""
+        loading_attrs = (
+            ' loading="eager" fetchpriority="high" decoding="async"'
+            if is_first
+            else ' loading="lazy" decoding="async"'
+        )
         slides_html.append(
             (
                 '<article class="image-slider__slide{active_class}" id="{slide_id}" data-slider-slide>\n'
                 '  <div class="image-slider__frame">\n'
-                '    <img class="image-slider__image" src="{image_src}" alt="{image_alt}" />\n'
+                '    <img class="image-slider__image" src="{image_src}" alt="{image_alt}"{dim_attrs}{loading_attrs} />\n'
                 '  </div>\n'
                 '</article>'
             ).format(
@@ -332,6 +339,8 @@ def _build_image_slider_component(block) -> ImageSliderComponent:
                 image_src=escape_html(slide.image_src, quote=True),
                 image_alt=escape_html(slide.image_alt),
                 active_class=" is-active" if is_first else "",
+                dim_attrs=dim_attrs,
+                loading_attrs=loading_attrs,
             )
         )
         nav_html.append(
