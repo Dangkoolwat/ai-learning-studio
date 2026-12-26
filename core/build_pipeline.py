@@ -659,9 +659,16 @@ def build_not_found_page_context(
         status="draft",
         lang="ko",
     )
-    navigation_items_html = build_navigation_items_html(fake_current_page, registry, navigation, output_path, staging_dir)
-    home_href = route_href_for_output(output_path, "/", staging_dir)
-    ai_practice_href = route_href_for_output(output_path, "/ai-practice/", staging_dir)
+    navigation_items_html = build_navigation_items_html(
+        fake_current_page,
+        registry,
+        navigation,
+        output_path,
+        staging_dir,
+        use_root_relative=True,
+    )
+    home_href = "/"
+    ai_practice_href = "/ai-practice/"
     intro_html = build_page_intro_html(
         page_title="페이지를 찾을 수 없습니다",
         page_description="요청한 페이지를 찾지 못했습니다. 홈으로 돌아가거나 프롬프트 단계별 체험하기로 이동해 보세요.",
@@ -680,9 +687,9 @@ def build_not_found_page_context(
     site_css_hash = calculate_asset_hash(repo_root / "assets" / "css" / "site.css")
     site_js_hash = calculate_asset_hash(repo_root / "assets" / "js" / "site.js")
     theme_css_hash = calculate_asset_hash(repo_root / "design" / active_theme_id / "design.md")
-    theme_stylesheet_url = f"{stylesheet_href_for_output(output_path, staging_dir / 'themes' / active_theme_id / 'style.css')}?v={theme_css_hash}"
-    site_stylesheet_url = f"{stylesheet_href_for_output(output_path, staging_dir / 'assets' / 'css' / 'site.css')}?v={site_css_hash}"
-    site_script_url = f"{stylesheet_href_for_output(output_path, staging_dir / 'assets' / 'js' / 'site.js')}?v={site_js_hash}"
+    theme_stylesheet_url = f"/themes/{active_theme_id}/style.css?v={theme_css_hash}"
+    site_stylesheet_url = f"/assets/css/site.css?v={site_css_hash}"
+    site_script_url = f"/assets/js/site.js?v={site_js_hash}"
 
     return PageTemplateContext(
         page_id="not-found",
@@ -706,11 +713,11 @@ def build_not_found_page_context(
             route="/404.html",
         ),
         json_ld_script_html="",
-        favicon_url=stylesheet_href_for_output(output_path, staging_dir / "assets" / "favicon.svg"),
+        favicon_url="/assets/favicon.svg",
         theme_stylesheet_url=theme_stylesheet_url,
         site_stylesheet_url=site_stylesheet_url,
         site_script_url=site_script_url,
-        home_url=home_href,
+        home_url="/",
         navigation_items_html=navigation_items_html,
         main_html=main_html,
         html_lang="ko",

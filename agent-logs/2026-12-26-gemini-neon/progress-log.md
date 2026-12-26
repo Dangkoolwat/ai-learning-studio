@@ -83,3 +83,37 @@
 - `.venv/bin/ruff check core scripts tests`: Exit code `0` (`All checks passed!`)
 - `python3 -m unittest tests/test_image_assets.py tests/test_audit_prompts.py -v`: Exit code `0` (20/20 OK)
 - `tests/test_visual_and_a11y.py`: CI의 Playwright 환경에서 자동 실행되도록 추가 (로컬 시스템 Python은 Playwright 미설치로 skip)
+
+---
+
+## Phase 4: 하위 경로 404 페이지 루트 절대 경로 수정
+
+### 변경 내역
+- `core/template_engine.py`: `build_navigation_items_html()`에 `use_root_relative: bool = False` 옵션 추가 (`True`일 때 `page.route` / `sub_item.route`를 그대로 출력).
+- `core/build_pipeline.py`: `build_not_found_page_context()`에서 CSS/JS/favicon/홈/CTA/사이드바 내비게이션 URL을 모두 루트 절대 경로(`/assets/...`, `/themes/...`, `/`, `/ai-practice/` 등)로 변경.
+- `tests/test_build_pipeline.py`: `test_not_found_page_uses_root_relative_asset_and_nav_urls` 추가.
+
+### 검증 증적
+- `.venv/bin/ruff check core scripts tests`: Exit code `0` (`All checks passed!`)
+- `python3 -m unittest tests/test_build_pipeline.py -v`: Exit code `0` (12/12 OK)
+- `python3 scripts/build.py`: 재빌드 실행 확인
+
+---
+
+## Phase 5: 로컬 개발 서버(`scripts/serve.py`) HTTPS 보안 접속 지원
+
+### 변경 내역
+- `.gitignore`: 개인키·인증서 유출 방지를 위해 `certs/`, `*.pem` 추가.
+- `certs/localhost.cer.pem`, `certs/localhost.key.pem`: 참고 프로젝트에서 복사 (`chmod 600 certs/localhost.key.pem`, Git 미추적 확인 완료).
+- `scripts/serve.py`: stdlib `ssl`을 사용해 `certs/` 인증서·키가 있으면 기본으로 `https://localhost:<port>`로 기동 및 브라우저 오픈 (`--http`, `--cert`, `--key` 옵션 지원, 기본 인증서 없을 시 HTTP 폴백).
+- `tests/test_serve.py`: `.gitignore` 차단, 경로 정규화, TLS 경로 해석 단위 테스트 6건 추가.
+
+### 검증 증적
+- `git check-ignore -v certs/localhost.cer.pem certs/localhost.key.pem`: 둘 다 `.gitignore:10:certs/`에 의해 무시 확인
+- `.venv/bin/ruff check core scripts tests`: Exit code `0` (`All checks passed!`)
+- `python3 -m unittest tests/test_serve.py -v`: Exit code `0` (6/6 OK)
+- `https://localhost:18443/` 라이브 HTTPS 요청 테스트: `HTTP 200`, `AI Learning Studio` 본문 수신 확인 (검증 후 프로세스 정상 종료)
+- 이후 이 프로젝트 전용으로 새 자체 서명 인증서 재발급 (`certs/localhost.cer.pem`, `certs/localhost.key.pem`, 825일: `2026-12-26 ~ 2029-03-30`, SAN `DNS:localhost, IP:127.0.0.1`, 기존 참고 프로젝트 파일은 미변경)
+- 재발급 인증서로 `https://localhost:18443/` 및 `https://127.0.0.1:18443/` 모두 `HTTP 200` 확인
+- 병렬 접속 지연 해결: `scripts/serve.py`를 단일 스레드 IPv4 `TCPServer`에서 듀얼스택(`::` + `IPV6_V6ONLY=0`, 미지원 시 IPv4 폴백) `ThreadingHTTPServer` + 워커 스레드별 TLS 핸드셰이크(타임아웃 10초/30초) + `address_string()` 역방향 DNS 조회 제거로 전환.
+- 실측 검증: 유휴 TCP preconnect 소켓 1개를 열어 둔 상태에서 `localhost`/`127.0.0.1` 병렬 HTTPS 10요청 **30.8 ms** (10/10 HTTP 200), `test_serve.py` 7/7 OK, `ruff` All checks passed.

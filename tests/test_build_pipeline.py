@@ -173,6 +173,32 @@ class BuildPipelineTests(unittest.TestCase):
         self.assertIn("https://fonts.googleapis.com", directives.get("style-src", ""))
         self.assertIn("https://fonts.gstatic.com", directives.get("font-src", ""))
 
+    def test_not_found_page_uses_root_relative_asset_and_nav_urls(self) -> None:
+        """Verify 404.html uses root-relative URLs so nested missing paths keep styles and links intact."""
+        import re
+        from core.build_pipeline import build_not_found_page_context
+        from core.navigation import load_navigation
+
+        navigation = load_navigation(self.repo_root / "data")
+        ctx = build_not_found_page_context(
+            registry=self.registry,
+            navigation=navigation,
+            staging_dir=self.repo_root / "dist",
+            active_theme_id="studio-default",
+            site_base_url="https://example.com",
+        )
+        self.assertEqual(ctx.favicon_url, "/assets/favicon.svg")
+        self.assertEqual(ctx.home_url, "/")
+        self.assertTrue(ctx.theme_stylesheet_url.startswith("/themes/"))
+        self.assertTrue(ctx.site_stylesheet_url.startswith("/assets/css/site.css?v="))
+        self.assertTrue(ctx.site_script_url.startswith("/assets/js/site.js?v="))
+        self.assertIn('href="/"', ctx.main_html)
+        self.assertIn('href="/ai-practice/"', ctx.main_html)
+
+        nav_hrefs = re.findall(r'href="([^"]+)"', ctx.navigation_items_html)
+        self.assertGreater(len(nav_hrefs), 0)
+        self.assertTrue(all(h.startswith("/") for h in nav_hrefs), f"Non-root-relative nav hrefs: {nav_hrefs[:5]}")
+
     def test_calculate_asset_hash(self) -> None:
         """Verify content-based 8-character hex hash calculation."""
         css_file = self.repo_root / "assets" / "css" / "site.css"

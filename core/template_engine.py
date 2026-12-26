@@ -99,6 +99,8 @@ def build_navigation_items_html(
     navigation: NavigationData,
     current_output_path: Path,
     dist_root: Path,
+    *,
+    use_root_relative: bool = False,
 ) -> str:
     """Build the navigation list items for the current page."""
 
@@ -142,7 +144,7 @@ def build_navigation_items_html(
                 field="section",
             )
 
-        href = route_href_for_output(current_output_path, page.route, dist_root)
+        href = page.route if use_root_relative else route_href_for_output(current_output_path, page.route, dist_root)
         is_current_page = current_page.id == page.id or current_route == _normalize_route(page.route)
         has_active_child = any(
             (current_page.id == sub.id or current_route == _normalize_route(sub.route))
@@ -161,7 +163,7 @@ def build_navigation_items_html(
             has_courses = any(sub.course is not None for sub in section.items)
 
             def _render_sub_link(sub_item: object, item_classes: list[str], indent: str) -> str:
-                sub_href = route_href_for_output(current_output_path, sub_item.route, dist_root)
+                sub_href = sub_item.route if use_root_relative else route_href_for_output(current_output_path, sub_item.route, dist_root)
                 sub_is_current = current_page.id == sub_item.id or current_route == _normalize_route(sub_item.route)
                 classes = list(item_classes)
                 if sub_is_current:
