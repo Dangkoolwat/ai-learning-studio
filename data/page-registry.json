@@ -2669,7 +2669,7 @@
     {
       "id": "prompt-snippets-leverage-points",
       "title": "레버리지 포인트 (도넬라 메도스)",
-      "description": "숫자만 조정하는 약한 개입 대신 정보 흐름·규칙·목표처럼 적은 힘으로 전체 구조를 바꾸는 높은 지렛대를 찾습니다. (레버리지 포인트 / Leverage Points)",
+      "description": "시간·예산 같은 숫자만 만지다 제자리걸음할 때, 보이는 방식·규칙·목표를 바꿔 적은 힘으로 문제를 풀 수 있도록 핵심 지점을 찾습니다. (레버리지 포인트 / Leverage Points)",
       "route": "/prompt-snippets/leverage-points/",
       "source": "pages/sections/prompt-snippets/leverage-points.md",
       "type": "static-prompt",

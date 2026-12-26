@@ -548,7 +548,7 @@
         {
           "id": "prompt-snippets-leverage-points",
           "label": "레버리지 포인트 (도넬라 메도스)",
-          "description": "숫자만 조정하는 약한 개입 대신 정보 흐름·규칙·목표처럼 적은 힘으로 전체 구조를 바꾸는 높은 지렛대를 찾습니다. (레버리지 포인트 / Leverage Points)",
+          "description": "시간·예산 같은 숫자만 만지다 제자리걸음할 때, 보이는 방식·규칙·목표를 바꿔 적은 힘으로 문제를 풀 수 있도록 핵심 지점을 찾습니다. (레버리지 포인트 / Leverage Points)",
           "route": "/prompt-snippets/leverage-points/",
           "group": "🧩 원인 분석 & 구조 분해",
           "featured": true
@@ -643,6 +643,13 @@
           "group": "🧠 인지 편향 & 메타인지"
         },
         {
+          "id": "prompt-snippets-multiple-perspectives",
+          "label": "여러 관점에서 다시 보기",
+          "description": "하나의 문제를 서로 다른 판단 기준에서 살펴보고, 놓친 부분과 의견이 갈리는 지점을 찾아봅니다. (다중 관점 검토 / Multi-Perspective)",
+          "route": "/prompt-snippets/multiple-perspectives/",
+          "group": "💡 발상 전환 & 아이디어"
+        },
+        {
           "id": "prompt-snippets-get-ideas",
           "label": "다양한 아이디어 얻기",
           "description": "막막할 때 창의적인 영감과 브레인스토밍",
@@ -657,13 +664,6 @@
           "route": "/prompt-snippets/change-perspective/",
           "group": "💡 발상 전환 & 아이디어",
           "featured": true
-        },
-        {
-          "id": "prompt-snippets-multiple-perspectives",
-          "label": "여러 관점에서 다시 보기",
-          "description": "하나의 문제를 서로 다른 판단 기준에서 살펴보고, 놓친 부분과 의견이 갈리는 지점을 찾아봅니다. (다중 관점 검토 / Multi-Perspective)",
-          "route": "/prompt-snippets/multiple-perspectives/",
-          "group": "💡 발상 전환 & 아이디어"
         },
         {
           "id": "prompt-snippets-multi-angle-expansion",
