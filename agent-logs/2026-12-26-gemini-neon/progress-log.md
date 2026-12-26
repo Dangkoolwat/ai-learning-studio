@@ -353,3 +353,55 @@
   - `python3 scripts/audit_prompts.py --strict`: exit 0 (272 markdown pages, 122 images, 오류 0, 경고 0).
   - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 24.660s`, `OK (skipped=5)`).
 - 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push`.
+
+### 2차 확장 (2편): 다산 정약용·강원국 추가 및 한국 거장 역대순 정렬 (2026-12-26)
+
+- 신규 생성 (2편, 각 8카드·`1카드=1 #`·`humanize-korean` 윤문 및 사실 웹 검색 검증 완료):
+  1. `pages/sections/writing-masters/jeong-yakyong-choseo.md` (`정약용: 초서(抄書) 글쓰기`, order 257, `신유사옥(辛酉邪獄)` 한자 병기, 강진 유배 18년·3박자 독서법·1표 2서, 필사 vs 초서·기준(저울)·발췌와 내 생각 분리(표절 예방)·오늘 바로 해 보는 4단계 루틴 반영)
+  2. `pages/sections/writing-masters/kang-wonguk-practical-writing.md` (`강원국: 말하듯 쓰는 실무 글쓰기`, order 258, 대우그룹·청와대 연설비서관실 경력, 대표작 4권 출간 연도 검증, 유시민 논증 편과 대비되는 직장 보고서·발표 실무 소통 중심)
+- 수정 동기화 (4개):
+  - `data/navigation.json`: 한국 거장 8편을 출생 연도 역대순(`정약용 1762` -> `이태준 1904` -> `이오덕 1925` -> `박완서 1931` -> `유시민 1959` -> `정철 카피라이터 1961` -> `강원국 1962` -> `은유 작가 1971`)으로 정렬.
+  - `data/page-registry.json`: `order: 257~258` 등록(총 274 pages).
+  - `pages/sections/writing-masters.md`: 허브 거장 12명 목록 및 `## 고민별 바로 가기` 섹션 추가.
+  - `docs/writing-masters-roadmap.md`: 역대순 로드맵 저장 및 다산 정약용·강원국 `반영 완료` 갱신.
+- 검증 증적:
+  - `humanize-korean` 및 스타일 규칙 스캔: 2개 신규 파일 모두 위반 0건, 8카드·1배지.
+  - `python3 scripts/build.py`: exit 0 (274 pages, 132 assets, 274 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (274 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 26.840s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push` (별도 지시 대기).
+
+### 전 12편 프롬프트 자급자족(Self-Contained) 고도화 (2026-12-26)
+
+- 배경: 경량·미학습 AI 모델에 작가·책 이름만 건네면 규칙을 오해하거나 개념 설명만 늘어놓을 위험을 제거하기 위해 전 12편 프롬프트 전수 점검.
+- 점검 및 수정 (9편 보강, 기존 자급자족 완료 3편 `이태준`·`박완서`·`은유 작가` 유지):
+  - `vonnegut-story-rules.md`: `[점검 기준: 8가지 이야기 규칙]` 프롬프트 내 직접 명시, 블록 2·3 작가명 의존 제거.
+  - `hemingway-iceberg.md`: 빙산 이론 기준(행동·사물·여백·설명 덜어내기) 직접 명시, 이론 설명 생략 조건 추가.
+  - `stephen-king-on-writing.md`: 10% 감량·부사/동사·한 생각 한 문단 기준 직접 명시.
+  - `george-orwell-clear-writing.md`: 1~6번 규칙(6번 예외 원칙 포함) 전체 프롬프트 내 직접 명시, 블록 2 작가명 의존 제거.
+  - `jeong-yakyong-choseo.md`: `[작업 규칙]`(전체 요약 금지·원문 발췌와 내 생각 절대 분리·예외 상자 분리·개념 설명 생략) 및 블록 2 재배열·연결 질문 규칙 명시.
+  - `lee-odeok-korean-writing.md`: `[영역별 점검 기준]` 5개 영역(일본말투 `~향`, 이중·억지 피동 `~되어지는·끓여지는`, 한자말·명사, 긴 문장, 과잉 높임·사물 존대 `'500원이세요'·'~하실게요'`) 프롬프트 내 직접 명시.
+  - `ryu-simin-writing-lecture.md`, `jeong-cheol-copybook.md`, `kang-wonguk-practical-writing.md`: 책·작가명 의존 문장을 구체 기준 문장으로 치환 및 이론 설명 생략 조건 명시.
+- 검증 증적:
+  - 사용자 피드백 반영: 9편 첫 줄에 거장·책 이름표(다산 초서법·보니것 8가지 규칙·조지 오웰 6가지 규칙·이오덕 《우리글 바로 쓰기》 등)를 복원하면서 하단 `[작업 규칙]`/`[점검 기준]`/`[영역별 점검 기준]` 블록과 이론 설명 생략 조건을 병행 유지(상위 모델 맥락 활성화 + 경량 모델 일관성 동시 확보).
+  - `python3 scripts/build.py`: exit 0 (274 pages, 132 assets, 274 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (274 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 26.974s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push` (별도 지시 대기).
+
+### 김훈 작가 편 추가 및 한국 거장 역대순 반영 (2026-12-26)
+
+- 신규 생성 (1편, 8카드·`1카드=1 #`·`humanize-korean` 윤문 및 사실 웹 검색 검증 완료):
+  - `pages/sections/writing-masters/kim-hoon-fact-prose.md` (`김훈: 형용사 빼고 사실로 쓰는 문장`, order 259, 1948년 서울 출생·한국일보 기자·연필 원고지 집필, 작품 세계 4축·대표작 6편《자전거 여행》 2000·《칼의 노래》 2001·《밥벌이의 지겨움》 2003·《남한산성》 2007·《라면을 끓이며》 2015·《하얼빈》 2022, 별도 교본 아님·문체 모방 금지 명시, 왜 형용사를 빼는가 3가지 + 문장의 4가지 구조적 특징(추상의 물질화·조사 '은/는'과 '이/가'·단호한 끝맺음), 4가지 연습법, `.lesson-table` 전후 비교표 5행, 이름표+구체 기준 병행 프롬프트, 문장 다듬기 `빚어낸다는 평가를 받습니다`·`본받아` 반영).
+- 수정 동기화 (5개):
+  - `pages/sections/writing-masters/park-wansuh-everyday-detail.md`: 어색한 `태도를 빌려` -> `태도를 본받아` 함께 정리.
+  - `data/navigation.json`: 한국 거장 9편 역대순(`정약용 -> 이태준 -> 이오덕 -> 박완서 -> 김훈 -> 유시민 -> 정철 카피라이터 -> 강원국 -> 은유 작가`).
+  - `data/page-registry.json`: `order: 259` 등록(총 275 pages).
+  - `pages/sections/writing-masters.md`, `docs/writing-masters-roadmap.md` 동기화.
+- 검증 증적:
+  - `humanize-korean` 패턴 스캔: 위반 0건, 8카드·1배지.
+  - `dist/writing-masters/kim-hoon-fact-prose/index.html` 내 `<table class="lesson-table">` 정상 렌더링 확인.
+  - `python3 scripts/build.py`: exit 0 (275 pages, 132 assets, 275 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (275 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 25.439s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push` (별도 지시 대기).

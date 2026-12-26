@@ -3536,6 +3536,45 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "writing-masters-jeong-yakyong-choseo",
+      "title": "정약용: 초서(抄書) 글쓰기",
+      "description": "목적을 먼저 세우고 방대한 자료에서 핵심만 가려 뽑아 내 생각과 엮어 쓰는 초서 글쓰기를 익힙니다.",
+      "route": "/writing-masters/jeong-yakyong-choseo/",
+      "source": "pages/sections/writing-masters/jeong-yakyong-choseo.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 257,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "writing-masters-kang-wonguk-practical-writing",
+      "title": "강원국: 말하듯 쓰는 실무 글쓰기",
+      "description": "어렵게 꾸며 쓰지 않고 말하듯 초안을 꺼낸 뒤 읽는 사람 눈높이로 보고서와 발표 글을 다듬습니다.",
+      "route": "/writing-masters/kang-wonguk-practical-writing/",
+      "source": "pages/sections/writing-masters/kang-wonguk-practical-writing.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 258,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "writing-masters-kim-hoon-fact-prose",
+      "title": "김훈: 형용사 빼고 사실로 쓰는 문장",
+      "description": "과한 형용사와 추상어를 걷어내고 눈앞의 사실과 동작만으로 단단한 문장을 세우는 연습을 합니다.",
+      "route": "/writing-masters/kim-hoon-fact-prose/",
+      "source": "pages/sections/writing-masters/kim-hoon-fact-prose.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 259,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }
