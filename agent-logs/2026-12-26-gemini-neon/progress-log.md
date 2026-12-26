@@ -405,3 +405,22 @@
   - `python3 scripts/audit_prompts.py --strict`: exit 0 (275 markdown pages, 122 images, 오류 0, 경고 0).
   - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 25.439s`, `OK (skipped=5)`).
 - 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push` (별도 지시 대기).
+
+### 한국 선조 3편 추가 (서간 논변·이덕무·추사 김정희) 및 사이드바 3그룹 승격 (2026-12-26)
+
+- 신규 생성 (3편, 각 8카드·`1카드=1 #`·핵심 개념/한자어 한자 병기·이름표+구체 규칙 병행 프롬프트·`humanize-korean` 윤문 및 사실 웹 검색 검증 완료):
+  1. `pages/sections/writing-masters/joseon-letter-debate.md` (`조선 선비들의 서간 논변: 질문과 반례 검증`, order 260, 이황·기대승 1559~1566 사단칠정(四端七情)·이이·성혼 1572~ 인심도심(人心道心) 서간 논변, AI 동조 편향·환각 검증)
+  2. `pages/sections/writing-masters/lee-deokmu-imokgusimseo.md` (`이덕무: 이목구심서(耳目口心書)와 초미세 메모`, order 261, 청장관(靑莊館) 이덕무 1741~1793·간서치(看書痴)·질서(疾書)·소품(小品)·《청장관전서》·《이목구심서》·《사소절》, 귀·눈·입·마음 4칸 메모법)
+  3. `pages/sections/writing-masters/kim-jeonghui-debate-letter.md` (`추사 김정희: 품격 있는 반론과 지음(知音)의 편지`, order 262, 추사 김정희 1786~1856·실사구시(實事求是)·《세한도》 1844·백파스님 `<백파망증15조>`/백파율사비·초의선사 40년 지음 서간)
+- 수정 동기화 (4개):
+  - `data/navigation.json`: `writing-masters` 16편을 3그룹(`🌍 해외 거장 · 구조와 장면` 4편 / `📜 선조 · 고전의 지혜` 4편 역대순 / `🇰🇷 한국 현대 · 문장과 실천` 8편 역대순)으로 승격 정리.
+  - `data/page-registry.json`: `order: 260~262` 등록(총 278 pages).
+  - `pages/sections/writing-masters.md`: 허브 16명 목록, `## 선조들의 지혜로 AI 글쓰기 보완하기` 4행 요약 표(`.lesson-table`), `## 고민별 바로 가기` 갱신.
+  - `docs/writing-masters-roadmap.md`: 한국 선조 5부작(완료 4 + 박지원 1) 및 총 16명 완료 상태 동기화.
+- 검증 증적:
+  - `humanize-korean` 패턴 스캔: 3개 신규 파일 모두 실제 위반 0건, 각 8카드·1배지.
+  - `dist/writing-masters/index.html` 허브 요약 표(`.lesson-table`) 정상 렌더링 확인.
+  - `python3 scripts/build.py`: exit 0 (278 pages, 132 assets, 278 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (278 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 26.869s`, `OK (skipped=5)`).
+- 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push` (별도 지시 대기).

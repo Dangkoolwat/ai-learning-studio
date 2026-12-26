@@ -3575,6 +3575,45 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "writing-masters-joseon-letter-debate",
+      "title": "조선 선비들의 서간 논변: 질문과 반례 검증",
+      "description": "16세기 선비들의 편지 논변처럼 집요한 질문과 반례 검증으로 AI 초안의 허점과 환각을 걸러 냅니다.",
+      "route": "/writing-masters/joseon-letter-debate/",
+      "source": "pages/sections/writing-masters/joseon-letter-debate.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 260,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "writing-masters-lee-deokmu-imokgusimseo",
+      "title": "이덕무: 이목구심서(耳目口心書)와 초미세 메모",
+      "description": "귀·눈·입·마음으로 포착한 사소한 일상을 즉시 메모해 AI가 흉내 낼 수 없는 나만의 디테일을 심습니다.",
+      "route": "/writing-masters/lee-deokmu-imokgusimseo/",
+      "source": "pages/sections/writing-masters/lee-deokmu-imokgusimseo.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 261,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "writing-masters-kim-jeonghui-debate-letter",
+      "title": "추사 김정희: 품격 있는 반론과 지음(知音)의 편지",
+      "description": "감정적 공격 대신 근거로 조목조목 반박하되 상대를 존중하는 비평과 진솔한 편지 글쓰기를 익힙니다.",
+      "route": "/writing-masters/kim-jeonghui-debate-letter/",
+      "source": "pages/sections/writing-masters/kim-jeonghui-debate-letter.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 262,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }

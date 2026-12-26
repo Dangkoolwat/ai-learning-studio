@@ -1845,67 +1845,88 @@
           "group": "🌍 해외 거장 · 구조와 장면"
         },
         {
+          "id": "writing-masters-joseon-letter-debate",
+          "label": "조선 선비들의 서간 논변: 질문과 반례 검증",
+          "description": "16세기 선비들의 편지 논변처럼 집요한 질문과 반례 검증으로 AI 초안의 허점과 환각을 걸러 냅니다.",
+          "route": "/writing-masters/joseon-letter-debate/",
+          "group": "📜 선조 · 고전의 지혜"
+        },
+        {
+          "id": "writing-masters-lee-deokmu-imokgusimseo",
+          "label": "이덕무: 이목구심서(耳目口心書)와 초미세 메모",
+          "description": "귀·눈·입·마음으로 포착한 사소한 일상을 즉시 메모해 AI가 흉내 낼 수 없는 나만의 디테일을 심습니다.",
+          "route": "/writing-masters/lee-deokmu-imokgusimseo/",
+          "group": "📜 선조 · 고전의 지혜"
+        },
+        {
           "id": "writing-masters-jeong-yakyong-choseo",
           "label": "정약용: 초서(抄書) 글쓰기",
           "description": "목적을 먼저 세우고 방대한 자료에서 핵심만 가려 뽑아 내 생각과 엮어 쓰는 초서 글쓰기를 익힙니다.",
           "route": "/writing-masters/jeong-yakyong-choseo/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "📜 선조 · 고전의 지혜"
+        },
+        {
+          "id": "writing-masters-kim-jeonghui-debate-letter",
+          "label": "추사 김정희: 품격 있는 반론과 지음(知音)의 편지",
+          "description": "감정적 공격 대신 근거로 조목조목 반박하되 상대를 존중하는 비평과 진솔한 편지 글쓰기를 익힙니다.",
+          "route": "/writing-masters/kim-jeonghui-debate-letter/",
+          "group": "📜 선조 · 고전의 지혜"
         },
         {
           "id": "writing-masters-lee-taejun-munjang-ganghwa",
           "label": "이태준: 문장강화(文章講話)",
           "description": "소리 내어 읽었을 때 막히는 곳을 찾고 꼭 필요한 낱말만 남겨 문장을 매끄럽게 다듬습니다.",
           "route": "/writing-masters/lee-taejun-munjang-ganghwa/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         },
         {
           "id": "writing-masters-lee-odeok-korean-writing",
           "label": "이오덕: 우리글 바로 쓰기",
           "description": "'~에 대한', '~적' 같은 번역투와 어색한 피동 표현을 걷어내고 자연스러운 우리말로 고칩니다.",
           "route": "/writing-masters/lee-odeok-korean-writing/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         },
         {
           "id": "writing-masters-park-wansuh-everyday-detail",
           "label": "박완서: 생생한 일상 장면 쓰기",
           "description": "멋 부린 교훈이나 뜬구름 잡는 말을 빼고 내가 겪은 생생한 일상 장면으로 글을 채웁니다.",
           "route": "/writing-masters/park-wansuh-everyday-detail/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         },
         {
           "id": "writing-masters-kim-hoon-fact-prose",
           "label": "김훈: 형용사 빼고 사실로 쓰는 문장",
           "description": "과한 형용사와 추상어를 걷어내고 눈앞의 사실과 동작만으로 단단한 문장을 세우는 연습을 합니다.",
           "route": "/writing-masters/kim-hoon-fact-prose/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         },
         {
           "id": "writing-masters-ryu-simin-writing-lecture",
           "label": "유시민: 글쓰기 특강",
           "description": "취향 고백과 논리 주장을 가르고 분명한 근거와 짧은 문장으로 설득하는 글을 연습합니다.",
           "route": "/writing-masters/ryu-simin-writing-lecture/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         },
         {
           "id": "writing-masters-jeong-cheol-copybook",
           "label": "정철 카피라이터: 카피책",
           "description": "뻔한 설명을 비틀어 독자의 눈을 멈추게 하는 제목과 첫 한 줄을 만드는 발상을 익힙니다.",
           "route": "/writing-masters/jeong-cheol-copybook/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         },
         {
           "id": "writing-masters-kang-wonguk-practical-writing",
           "label": "강원국: 말하듯 쓰는 실무 글쓰기",
           "description": "어렵게 꾸며 쓰지 않고 말하듯 초안을 꺼낸 뒤 읽는 사람 눈높이로 보고서와 발표 글을 다듬습니다.",
           "route": "/writing-masters/kang-wonguk-practical-writing/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         },
         {
           "id": "writing-masters-eunyu-writing-frontline",
           "label": "은유 작가: 글쓰기의 최전선",
           "description": "거창한 주장이나 남의 말 대신 내가 겪은 경험에서 글을 시작하도록 초안을 점검합니다.",
           "route": "/writing-masters/eunyu-writing-frontline/",
-          "group": "🇰🇷 한국 거장 · 문장과 우리말 감각"
+          "group": "🇰🇷 한국 현대 · 문장과 실천"
         }
       ]
     },
