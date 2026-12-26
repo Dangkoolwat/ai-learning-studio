@@ -50,7 +50,7 @@ description: 내가 이해한 원리나 계획을 단계별로 적어 보내면 
 3. 그 빈틈을 스스로 메우기 위해 내가 답해 봐야 할 핵심 질문 2개
 ```
 
-한 줄 점검과 대화형 코치 변형을 바로 복사해 쓰려면 [설명 깊이 점검: 내 말로 빈틈 찾기](/prompt-snippets/explanatory-depth-check/), 어려운 개념을 쉬운 말과 비유로 풀어 쓰는 연습은 [설명 수준 바꾸기 (파인만 기법)](/prompt-snippets/change-level/)도 함께 활용해 보세요.
+한 줄 점검과 대화형 코치 변형을 바로 복사해 쓰려면 [설명 깊이 · 내 말로 빈틈 찾기](/prompt-snippets/explanatory-depth-check/), 어려운 개념을 쉬운 말과 비유로 풀어 쓰는 연습은 [설명 수준 바꾸기 (파인만 기법)](/prompt-snippets/change-level/)도 함께 활용해 보세요.
 
 **생각의 원칙** · 직접 설명해 보다가 멈추는 바로 그 자리가 진짜 이해가 시작되는 곳입니다.
 

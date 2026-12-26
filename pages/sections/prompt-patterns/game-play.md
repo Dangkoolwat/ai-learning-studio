@@ -117,5 +117,5 @@ description: 주제와 진행 방식을 골라 AI와 턴제 훈련 게임을 진
 - 함께 쓰면 좋은 패턴:
   - [역할 부여하기 · Persona](/prompt-patterns/persona/): "예산에 민감한 팀장", "압박 면접관"처럼 구체적 역할을 결합하면 실전 긴장감이 살아납니다.
   - [대화 맥락 지정하기 · Context Manager](/prompt-patterns/context-manager/): 연습 도중 난이도를 올리거나 특정 주제만 집중하도록 맥락을 조절할 수 있습니다.
-- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고, 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) · [반대 의견 들어보기](/prompt-snippets/listen-opposing/)
+- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고, 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) · [반대 의견 듣기 (악마의 변호인)](/prompt-snippets/listen-opposing/)
 - 꼭 확인할 점: AI가 만든 결과는 그대로 믿지 말고 반드시 직접 확인하세요. 시험 정답, 채용 기준, 연봉 협상 조건은 공식 자료와 실제 현장 기준을 함께 확인해야 합니다.

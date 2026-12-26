@@ -112,5 +112,5 @@ description: 처음 떠올린 방법 외에 3가지 대안을 같은 기준으�
 - 함께 쓰면 좋은 패턴:
   - [출력 틀 지정하기 · Template](/prompt-patterns/template/): 각 대안을 "장점 / 단점 / 추천 대상" 고정 틀로 출력하게 하면 한눈에 비교하기 좋습니다.
   - [스스로 점검하게 하기 · Reflection](/prompt-patterns/reflection/): 비교 결과에서 AI가 특정 선택지에 치우친 가정을 하지 않았는지 점검하게 할 수 있습니다.
-- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고, 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [비교와 분석](/prompt-snippets/compare-analyze/) · [선택할 때 무엇을 포기해야 하는지 확인](/prompt-snippets/evaluate-tradeoff/)
+- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고, 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [비교와 분석](/prompt-snippets/compare-analyze/) · [트레이드오프 · 포기할 것 확인](/prompt-snippets/evaluate-tradeoff/)
 - 꼭 확인할 점: AI가 만든 결과는 그대로 믿지 말고 반드시 직접 확인하세요. 학비, 연봉, 채용 시장, 정책 조건은 공식 자료와 최신 현황을 함께 확인해야 합니다.

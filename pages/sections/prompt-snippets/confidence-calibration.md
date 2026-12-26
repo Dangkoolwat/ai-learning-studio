@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-confidence-calibration
-title: 확신도 보정: 내 확신 점검하기
+title: 확신도 보정 · 내 확신 점검
 description: 내 판단이나 예측에 붙인 확신도(%)가 실제 근거에 비해 지나치게 높거나 낮지 않은지 반례와 실패 시나리오로 점검합니다. (확신도 보정 / Calibration)
 type: static-prompt
 source: Sarah Lichtenstein, Baruch Fischhoff & Lawrence D. Phillips(1977/1982), Calibration of Probabilities: The State of the Art to 1980 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -79,7 +79,7 @@ description: 하나의 낙관적 숫자 대신 낙관·기본·보수 3구간과
 
 ## 함께 사용하면 좋은 프롬프트
 
-[확신도 보정: 내 확신 점검하기](/prompt-snippets/confidence-calibration/) ➔ [의사결정 일지: 판단 근거와 예상 결과 남기기](/prompt-snippets/decision-journal/) ➔ [미리 실패했다고 생각해 보기](/prompt-snippets/pre-mortem/)
+[확신도 보정 · 내 확신 점검](/prompt-snippets/confidence-calibration/) ➔ [의사결정 일지 · 판단 근거 기록](/prompt-snippets/decision-journal/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/)
 
 ---
 

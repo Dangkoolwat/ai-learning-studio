@@ -132,7 +132,7 @@ JSON · Markdown · Templates
   - `page-registry.json` & `navigation.json` 제목/설명문 동기화 (`core/data_consistency.py`)
   - 신규 이미지 추가 시 `python3 scripts/optimize_images.py --replace` 실행 필수 (WebP 변환, 최대 1MB)
   - 프롬프트 적합성 진단: `python3 scripts/audit_prompts.py`
-- **한글 문장 윤문 의무 (`humanize-korean`)**: 페이지를 새롭게 생성하거나 기존 페이지를 업데이트할 때는 예외 없이 `humanize-korean` 스킬(`SKILL.md`)을 거쳐 본문·제목·소개 문장(`description`)의 번역투, 이중 피동, 영어식 완료형(`~해 왔습니다`), 연결어미 뒤 쉼표, `~적인` 남발 등 AI 티 패턴을 점검하고 읽기 편한 우리말로 다듬습니다. (단, `references/` 대용량 파일은 정밀 감사 요청 시에만 열람하며, 스킬 미설치 환경에서는 동일 기준을 수동 적용 후 로그에 명시)
+- **한글 문장 윤문 의무 (`humanize-korean`)**: 페이지를 새롭게 생성하거나 기존 페이지를 업데이트할 때는 예외 없이 `humanize-korean` 스킬(`SKILL.md`)을 거쳐 본문·제목·소개 문장(`description`)의 번역투, 이중 피동, 영어식 완료형(`~해 왔습니다`), 연결어미 뒤 쉼표, `~적인` 남발 등 AI 티 패턴을 점검하고 읽기 편한 우리말로 다듬습니다. 특히 인물·소개글에서는 `그는`·`그의`·`그가`·`그를`·`그녀는` 같은 3인칭 대명사를 사용하지 않고 자연스럽게 주어를 생략하거나 이름·역할·구체적 명사로 풀어 씁니다. (단, `references/` 대용량 파일은 정밀 감사 요청 시에만 열람하며, 스킬 미설치 환경에서는 동일 기준을 수동 적용 후 로그에 명시)
 
 
 

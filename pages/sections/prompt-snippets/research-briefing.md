@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-research-briefing
-title: 공식 자료 vs 외부 평가 분리 리서치 브리핑
+title: 리서치 브리핑 · 공식·외부 분리
 description: 기업·제품·정책을 조사할 때 공식 자료(1차 자료)와 외부 평가(2차 자료), 기준일, 확인 필요 항목을 섞지 않고 정리합니다. (리서치 브리핑)
 type: static-prompt
 source: 정보 리터러시 원전 · Sam Wineburg & Sarah McGrew, "Lateral reading and the nature of expertise", Teachers College Record (2019, 초판 2017). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -129,7 +129,7 @@ description: 직접 복사해 온 여러 자료를 붙여 넣어 문서 속 공�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[공식 자료 vs 외부 평가 분리 리서치 브리핑](/prompt-snippets/research-briefing/) ➔ [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/) ➔ [할루시네이션 줄이기](/prompt-snippets/reduce-hallucination/) ➔ [비교와 분석](/prompt-snippets/compare-analyze/)
+[리서치 브리핑 · 공식·외부 분리](/prompt-snippets/research-briefing/) ➔ [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/) ➔ [할루시네이션 줄이기](/prompt-snippets/reduce-hallucination/) ➔ [비교와 분석](/prompt-snippets/compare-analyze/)
 
 ---
 

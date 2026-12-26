@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-ai-delegation-matrix
-title: AI 위임 판단 매트릭스: 맡길 일과 직접 연습할 일 나누기
+title: AI 위임 · 맡길 일·할 일 분리
 description: 핵심 역량 여부와 실수 파급력 두 축으로 AI에게 맡길 일, 먼저 생각할 일, 직접 연습할 일을 4칸으로 분류합니다.
 type: static-prompt
 source: 역량 중요도·실수 파급력 2×2 위임 분류 기준(Sauryansh, @sauryalogs, 2026) 및 인지 위임(Risko & Gilbert, 2016) 연구 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -114,7 +114,7 @@ description: 최근 일주일간 AI에 맡긴 일을 진단해 과도한 위임�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[아이젠하워 매트릭스: 긴급도와 중요도로 할 일 분류하기](/prompt-snippets/eisenhower-matrix/) ➔ [TRV 3단계 루틴: 먼저 생각하고, 스파링하고, 닫고 검증하기](/prompt-snippets/think-refine-validate/) ➔ [TRV 사고 파트너 (초안 먼저 받는 스파링 코치)](/ai-assistant/trv-thinking-partner/)
+[아이젠하워 · 긴급·중요 분류](/prompt-snippets/eisenhower-matrix/) ➔ [TRV 루틴 · 3단계 사고 검증](/prompt-snippets/think-refine-validate/) ➔ [TRV 사고 파트너 (초안 먼저 받는 스파링 코치)](/ai-assistant/trv-thinking-partner/)
 
 ---
 

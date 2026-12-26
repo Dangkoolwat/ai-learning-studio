@@ -24,7 +24,7 @@ source: Farnam Street, First Principles Thinking 원리 참고 · 한국형 가�
 - 결과를 보고 어떤 생각을 유지하거나 바꿨나요?
 - 다음에는 무엇을 하나 바꿔서 언제 다시 확인할 건가요?
 
-[그다음 영향까지 생각하기](/prompt-snippets/second-order-effect/)로 내 선택이 다른 사람에게 미칠 영향을 살펴보거나 [KPT 회고](/prompt-snippets/kpt-retrospective/)로 다음 시도를 준비할 수 있습니다.
+[2차 효과 · 그다음 영향 보기](/prompt-snippets/second-order-effect/)로 내 선택이 다른 사람에게 미칠 영향을 살펴보거나 [KPT 회고](/prompt-snippets/kpt-retrospective/)로 다음 시도를 준비할 수 있습니다.
 
 **생각의 원칙** · 작은 시험으로 알게 된 범위까지만 결론을 내리고 다음 행동을 정하세요.
 
@@ -69,10 +69,10 @@ source: Farnam Street, First Principles Thinking 원리 참고 · 한국형 가�
 | 프롬프트 | 활용 목적 |
 | --- | --- |
 | [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/) | 문제에 대한 정보 정리 |
-| [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/) | 숨은 전제 발견 |
+| [숨은 가정 찾기 (제1원리 사고)](/prompt-snippets/audit-assumptions/) | 숨은 전제 발견 |
 | [5 Whys](/prompt-snippets/five-whys/) | 반복되는 문제의 원인 탐색 |
 | [다른 관점에서 생각하기](/prompt-snippets/change-perspective/) | 새로운 해결 방법 탐색 |
-| [그다음 영향까지 생각하기](/prompt-snippets/second-order-effect/) | 해결책의 후속 영향 검토 |
+| [2차 효과 · 그다음 영향 보기](/prompt-snippets/second-order-effect/) | 해결책의 후속 영향 검토 |
 | [사전 부검(Pre-mortem)](/prompt-snippets/pre-mortem/) | 실행 전 실패 가능성 점검 |
 | [KPT 회고](/prompt-snippets/kpt-retrospective/) | 실행 결과 분석 및 개선 |
 

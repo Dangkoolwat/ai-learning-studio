@@ -78,7 +78,7 @@ description: 계획이 완전히 실패했다고 가정하고 가장 치명적�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[내가 놓친 부분 찾기](/prompt-snippets/find-missing/) ➔ [미리 실패했다고 생각해 보기](/prompt-snippets/pre-mortem/) ➔ [결과를 더 좋게 만들기](/prompt-snippets/improve-results/)
+[내가 놓친 부분 찾기](/prompt-snippets/find-missing/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/) ➔ [결과를 더 좋게 만들기](/prompt-snippets/improve-results/)
 
 ---
 

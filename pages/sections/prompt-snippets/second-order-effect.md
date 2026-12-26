@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-second-order-effect
-title: 그다음 영향까지 생각하기
+title: 2차 효과 · 그다음 영향 보기
 description: 당장의 결과뿐만 아니라 그 결과에 이어서 생길 수 있는 2차·3차 연쇄 파급효과까지 짚어봅니다. (2차적 사고 / Second-Order Thinking)
 type: static-prompt
 source: 연쇄 결과를 살피는 사고법 해설 · Farnam Street, The Law of Unintended Consequences. 프롬프트는 AI Learning Studio 작성.
@@ -67,7 +67,7 @@ description: 특정 선택의 연쇄적 영향과 부작용을 깊이 분석합�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[선택할 때 무엇을 포기해야 하는지 확인](/prompt-snippets/evaluate-tradeoff/) ➔ [그다음 영향까지 생각하기](/prompt-snippets/second-order-effect/) ➔ [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/)
+[트레이드오프 · 포기할 것 확인](/prompt-snippets/evaluate-tradeoff/) ➔ [2차 효과 · 그다음 영향 보기](/prompt-snippets/second-order-effect/) ➔ [숨은 가정 찾기 (제1원리 사고)](/prompt-snippets/audit-assumptions/)
 
 ---
 

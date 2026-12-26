@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-ai-sycophancy-check
-title: AI 동조 경계: 내 편 드는 답 걷어내기
+title: AI 동조 경계 · 아첨 걷어내기
 description: 내 의견에 기분 좋게 맞장구치는 AI의 동조 편향을 걷어내고 약점, 숨은 전제, 정반대 대안부터 먼저 끌어냅니다. (AI 동조 편향 / Sycophancy)
 type: static-prompt
 source: Mrinank Sharma et al.(2023/ICLR 2024), Towards Understanding Sycophancy in Language Models 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -83,7 +83,7 @@ description: 내가 선호하는 쪽을 밝히지 않고 두 대안의 장단점
 
 ## 함께 사용하면 좋은 프롬프트
 
-[AI 동조 경계: 내 편 드는 답 걷어내기](/prompt-snippets/ai-sycophancy-check/) ➔ [반대 의견 들어보기](/prompt-snippets/listen-opposing/) ➔ [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/)
+[AI 동조 경계 · 아첨 걷어내기](/prompt-snippets/ai-sycophancy-check/) ➔ [기획안 허점 직언 (조선 사간원)](/prompt-snippets/saganwon-red-teaming/) ➔ [반대 의견 듣기 (악마의 변호인)](/prompt-snippets/listen-opposing/) ➔ [숨은 가정 찾기 (제1원리 사고)](/prompt-snippets/audit-assumptions/)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-kpt-retrospective
-title: KPT 회고: 다음 행동 정하기
+title: KPT 회고 · 다음 행동 정하기
 description: 유지할 점(Keep)-아쉬운 점(Problem)-다음 시도(Try) 3단계로 실행력 있는 회고 작성 (KPT 회고)
 type: static-prompt
 source: KPT 실무서 · 天野勝, 《LEADER’s KPT》(すばる舎, 2019, ISBN 9784799107515). 만약–그러면 계획 연구 · P. M. Gollwitzer·V. Brandstätter, Implementation Intentions and Effective Goal Pursuit (1997). 프롬프트는 AI Learning Studio 작성.
@@ -134,7 +134,7 @@ description: 고른 행동이 막히는 순간에 실행할 작은 대안을 정
 
 ## 함께 사용하면 좋은 프롬프트
 
-[KPT 회고: 다음 행동 정하기](/prompt-snippets/kpt-retrospective/) ➔ [경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/) ➔ [파레토 80/20: 가장 중요한 일부터 추리기](/prompt-snippets/pareto-priority/)
+[KPT 회고 · 다음 행동 정하기](/prompt-snippets/kpt-retrospective/) ➔ [경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/) ➔ [파레토 80/20 · 핵심 우선순위](/prompt-snippets/pareto-priority/)
 
 ---
 

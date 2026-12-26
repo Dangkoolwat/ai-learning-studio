@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-detect-biases
-title: 내 판단이 한쪽으로 치우쳤는지 확인
+title: 판단 편향 점검 · 치우침 찾기
 description: 내 글이나 생각에 선입견이나 편향이 섞여 있는지 단정하지 않고 확인합니다.
 type: static-prompt
 source: 판단 편향 배경 연구 · Amos Tversky·Daniel Kahneman, Judgment under Uncertainty: Heuristics and Biases (1974, DOI 10.1126/science.185.4157.1124). 프롬프트는 AI Learning Studio 작성.
@@ -67,7 +67,7 @@ description: 특정 글이나 주장에 숨은 치우침을 근거와 함께 분
 
 ## 함께 사용하면 좋은 프롬프트
 
-[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [내 판단이 한쪽으로 치우쳤는지 확인](/prompt-snippets/detect-biases/) ➔ [반대 의견 들어보기](/prompt-snippets/listen-opposing/)
+[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [판단 편향 점검 · 치우침 찾기](/prompt-snippets/detect-biases/) ➔ [반대 의견 듣기 (악마의 변호인)](/prompt-snippets/listen-opposing/)
 
 ---
 

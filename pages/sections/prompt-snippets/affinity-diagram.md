@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-affinity-diagram
-title: 친화도법 (Affinity Diagram): 비슷한 생각끼리 묶어 추리기
+title: 친화도법 · 생각 묶기 (KJ법)
 description: 머릿속 생각이나 회의 메모를 순서 없이 쏟아낸 뒤 비슷한 항목끼리 묶고 묶음 이름을 붙여 핵심 주제를 추립니다. (친화도법 / Affinity Diagram · KJ법)
 type: static-prompt
 source: 사고법 원전 · Jiro Kawakita (川喜田二郎), 《発想法(발상법)》 (1967, KJ Method). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -126,7 +126,7 @@ description: 여러 사람의 의견이나 후기를 친화도법으로 묶어 �
 
 ## 함께 사용하면 좋은 프롬프트
 
-[친화도법 (Affinity Diagram): 비슷한 생각끼리 묶어 추리기](/prompt-snippets/affinity-diagram/) ➔ [갭 분석 (Gap Analysis): 바라는 모습과 현재 차이 보기](/prompt-snippets/gap-analysis/) ➔ [파레토 80/20: 가장 중요한 일부터 추리기](/prompt-snippets/pareto-priority/) ➔ [만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/)
+[친화도법 · 생각 묶기 (KJ법)](/prompt-snippets/affinity-diagram/) ➔ [갭 분석 · 목표와 현재 차이](/prompt-snippets/gap-analysis/) ➔ [파레토 80/20 · 핵심 우선순위](/prompt-snippets/pareto-priority/) ➔ [만다라트 64칸 (오타니 쇼헤이)](/prompt-snippets/mandalart/)
 
 ---
 

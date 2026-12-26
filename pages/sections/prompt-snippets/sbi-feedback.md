@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-sbi-feedback
-title: SBI 피드백 공식: 기분 상하지 않게 피드백하기
+title: SBI · 기분 안 상하는 피드백
 description: 협업 리뷰·수정 요청·칭찬을 상황-행동-영향 순의 객관적 언어로 전달 (SBI 피드백)
 type: static-prompt
 source: 개발 기관 · Center for Creative Leadership, Leadership Models for Development, “Situation – Behavior – Impact (SBI)”. 프롬프트는 AI Learning Studio 작성.
@@ -124,7 +124,7 @@ description: 보내기 전 내 메시지에 상대를 자극할 표현이 섞여
 
 ## 함께 사용하면 좋은 프롬프트
 
-[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [SBI 피드백 공식: 기분 상하지 않게 피드백하기](/prompt-snippets/sbi-feedback/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
+[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [SBI · 기분 안 상하는 피드백](/prompt-snippets/sbi-feedback/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
 
 ---
 

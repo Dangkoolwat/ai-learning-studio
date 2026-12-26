@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-effective-feedback
-title: 피드백 제대로 요청하기: 칭찬 대신 고칠 지점 받기
+title: 피드백 요청 · 칭찬 빼고 받기
 description: “괜찮아?” 대신 과제·과정·자기조절 수준으로 질문을 바꿔, 칭찬만 돌아오는 피드백을 바로 고칠 수 있는 구체적 지점으로 바꿉니다. (피드백 4수준 / Feedback Levels)
 type: static-prompt
 source: John Hattie & Helen Timperley(2007), The Power of Feedback, Review of Educational Research · Benedikt Wisniewski, Klaus Zierer & John Hattie(2020), The Power of Feedback Revisited, Frontiers in Psychology 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -80,7 +80,7 @@ description: 동료나 AI에게 받은 피드백을 과제·과정·자기조절
 
 ## 함께 사용하면 좋은 프롬프트
 
-[피드백 제대로 요청하기](/prompt-snippets/effective-feedback/) ➔ [AI 동조 경계: 내 편 드는 답 걷어내기](/prompt-snippets/ai-sycophancy-check/) ➔ [예측-결과 차이 회고: 3줄로 다음 행동 정하기](/prompt-snippets/prediction-gap-review/)
+[피드백 제대로 요청하기](/prompt-snippets/effective-feedback/) ➔ [AI 동조 경계 · 아첨 걷어내기](/prompt-snippets/ai-sycophancy-check/) ➔ [예측 차이 회고 · 3줄 다음 행동](/prompt-snippets/prediction-gap-review/)
 
 ---
 

@@ -48,7 +48,7 @@ description: 쉽고 짧은 요약 결합
 
 ## 함께 사용하면 좋은 프롬프트
 
-[요약과 핵심 정리](/prompt-snippets/summarize-core/) ➔ [설명 수준 바꾸기](/prompt-snippets/change-level/) ➔ [보기 쉽게 정리하기](/prompt-snippets/format-clearly/)
+[요약과 핵심 정리](/prompt-snippets/summarize-core/) ➔ [설명 수준 바꾸기 (파인만 기법)](/prompt-snippets/change-level/) ➔ [보기 쉽게 정리하기](/prompt-snippets/format-clearly/)
 
 ---
 

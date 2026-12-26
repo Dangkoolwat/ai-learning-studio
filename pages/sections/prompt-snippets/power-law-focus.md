@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-power-law-focus
-title: 멱법칙 & 강점 집중 전략: 평균 경쟁 벗어나 한 점 돌파하기
+title: 멱법칙 · 강점 한 점 돌파
 description: 평균이 중요한 영역과 소수의 극값이 결과를 좌우하는 영역을 구분하고 약점 메우기 대신 뾰족한 강점과 소규모 탐색 후 집중 전략을 세웁니다. (멱법칙 · 롱테일 / Power Law & Asymmetric Focus)
 type: static-prompt
 source: 개념 유래 · Vilfredo Pareto(1896), Cours d'économie politique · Chris Anderson(2006), The Long Tail · Nassim Nicholas Taleb(2007), The Black Swan (Mediocristan vs. Extremistan). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -84,8 +84,8 @@ description: 작은 실험 여러 개를 빠르게 돌려 신호를 확인하고
 
 ## 함께 사용하면 좋은 프롬프트
 
-- [파레토 80/20: 가장 중요한 일부터 추리기](/prompt-snippets/pareto-priority/): 당장 오늘·이번 주 할 일 목록에서 먼저 끝낼 핵심 20%부터 빠르게 골라낼 때
-- [안티프래질 & 바벨 전략: 흔들릴수록 강해지는 90/10 설계](/prompt-snippets/antifragile-barbell/): 탐색 실험을 안전 기반(90%)을 해치지 않는 범위(10%) 안에서 설계하고 싶을 때
+- [파레토 80/20 · 핵심 우선순위](/prompt-snippets/pareto-priority/): 당장 오늘·이번 주 할 일 목록에서 먼저 끝낼 핵심 20%부터 빠르게 골라낼 때
+- [바벨·안티프래질 (나심 탈레브)](/prompt-snippets/antifragile-barbell/): 탐색 실험을 안전 기반(90%)을 해치지 않는 범위(10%) 안에서 설계하고 싶을 때
 - [경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/): 이미 겪은 일과 노하우에서 나만의 뾰족한 강점 재료를 먼저 찾고 싶을 때
 
 ---

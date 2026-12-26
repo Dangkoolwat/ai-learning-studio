@@ -64,7 +64,7 @@ description: 내 선택에 맞장구치지 못하게 조건을 걸고 가장 치
 4. 내가 맞게 잡은 핵심 1가지
 ```
 
-칭찬 차단 한 줄 프롬프트와 A·B 블라인드 비교 템플릿은 [AI 동조 경계: 내 편 드는 답 걷어내기](/prompt-snippets/ai-sycophancy-check/), 반대 관점을 더 깊게 파고들려면 [반대 의견 들어보기 (악마의 변호인)](/prompt-snippets/listen-opposing/)도 함께 써 보세요.
+칭찬 차단 한 줄 프롬프트와 A·B 블라인드 비교 템플릿은 [AI 동조 경계 · 아첨 걷어내기](/prompt-snippets/ai-sycophancy-check/), 반대 관점을 더 깊게 파고들려면 [반대 의견 들어보기 (악마의 변호인)](/prompt-snippets/listen-opposing/)도 함께 써 보세요.
 
 무엇을 AI에 맡기고 무엇을 직접 연습할지 가르는 기준은 [AI 위임 판단 매트릭스](/prompt-snippets/ai-delegation-matrix/), 60초 초안부터 채팅창 닫기 전 검증까지 한 번에 익히려면 [TRV 3단계 루틴](/prompt-snippets/think-refine-validate/)과 [TRV 사고 파트너 지침서](/ai-assistant/trv-thinking-partner/)를 이어서 활용해 보세요.
 

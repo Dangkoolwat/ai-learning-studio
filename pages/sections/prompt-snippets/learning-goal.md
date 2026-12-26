@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-learning-goal
-title: 학습 목표 (Learning Goal): 성과 부담 내려놓기
+title: 학습 목표 · 성과 부담 줄이기
 description: 처음 해 보거나 복잡한 일에서 성과 숫자 대신 익히고 알아볼 점을 구체적으로 정해 출발합니다. (학습 목표 / Learning Goal)
 type: static-prompt
 source: 조직행동학 원전 · Gerard H. Seijts & Gary P. Latham, "Learning versus performance goals: When should each be used?", Academy of Management Executive (2005). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -122,7 +122,7 @@ description: 내가 맡은 일에서 익숙한 구간과 낯선 구간을 나누
 
 ## 함께 사용하면 좋은 프롬프트
 
-[학습 목표 (Learning Goal): 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [개인용 OKR: 방향과 핵심 결과, 할 일을 깔끔하게 나누기](/prompt-snippets/personal-okr/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획](/prompt-snippets/woop-if-then/)
+[학습 목표 · 성과 부담 줄이기](/prompt-snippets/learning-goal/) ➔ [SMART · 측정 가능한 목표](/prompt-snippets/smart-goals/) ➔ [개인 OKR · 목표와 핵심 결과](/prompt-snippets/personal-okr/) ➔ [WOOP 대응 계획 (If-Then)](/prompt-snippets/woop-if-then/)
 
 ---
 

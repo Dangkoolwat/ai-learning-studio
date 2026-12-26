@@ -49,7 +49,7 @@ description: 계획 속에 숨은 전제를 뽑아내어 없애도 되는 군더
 3. 절대 빼면 안 되는 핵심 뼈대와 가장 단순한 첫 확인 방법 1가지
 ```
 
-더 가볍게 한 줄 점검만 하고 싶다면 [오컴의 면도날: 복잡한 가정·절차 덜어내기](/prompt-snippets/occams-razor/)와 [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/)를 이어서 써 보세요.
+더 가볍게 한 줄 점검만 하고 싶다면 [오컴의 면도날 · 가정 덜어내기](/prompt-snippets/occams-razor/)와 [숨은 가정 찾기 (제1원리 사고)](/prompt-snippets/audit-assumptions/)를 이어서 써 보세요.
 
 **생각의 원칙** · 좋은 계획은 더할 것이 없는 계획이 아니라 빼도 될 것을 먼저 덜어낸 계획입니다.
 

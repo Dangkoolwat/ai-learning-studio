@@ -50,7 +50,7 @@ description: 막연한 확신이나 포기를 현실적인 확률 범위, 성공
 3. 잘 안 됐을 때를 대비해 미리 준비할 가벼운 백업 계획 1가지
 ```
 
-내 확신도가 근거에 비해 지나치게 높거나 낮은지 보정하려면 [확신도 보정: 내 확신 점검하기](/prompt-snippets/confidence-calibration/)와 [외부 관점과 기준율](/prompt-snippets/outside-view-baserate/)을 함께 써 보세요.
+내 확신도가 근거에 비해 지나치게 높거나 낮은지 보정하려면 [확신도 보정 · 내 확신 점검](/prompt-snippets/confidence-calibration/)과 [외부 관점과 기준율](/prompt-snippets/outside-view-baserate/)을 함께 써 보세요.
 
 **생각의 원칙** · “된다, 안 된다” 대신 “지금 내 근거로는 몇 퍼센트쯤일까?”라고 한 번만 바꿔 물어봅니다.
 

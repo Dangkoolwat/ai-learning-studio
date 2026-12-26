@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-scamper
-title: 기존 아이디어 바꿔 보기 · SCAMPER
+title: SCAMPER · 아이디어 변형
 description: 기존 초안의 요소를 바꾸거나 결합하고 순서를 뒤집어 대안을 만듭니다.
 type: static-prompt
 source: 방법론 원전 · Robert F. Eberle, 《SCAMPER》(1971). 후속 합본판 · Bob Eberle, Prufrock Press, 2008 (DOI 10.4324/9781003423560). 프롬프트와 실습 예시는 AI Learning Studio 작성.

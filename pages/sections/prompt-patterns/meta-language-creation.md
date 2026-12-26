@@ -120,5 +120,5 @@ description: 반복 업무·학습에 바로 쓸 나만의 단축어 규칙을 �
 - 함께 쓰면 좋은 패턴:
   - [출력 틀 지정하기 · Template](/prompt-patterns/template/): 단축어 하나를 실행할 때마다 정해진 출력 틀이 나오도록 결합하면 생산성이 극대화됩니다.
   - [대화 맥락 지정하기 · Context Manager](/prompt-patterns/context-manager/): 긴 대화에서 단축어 규칙이 흐려질 때 맥락 규칙을 다시 상기시켜 일관성을 유지할 수 있습니다.
-- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고, 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [글 다듬기](/prompt-snippets/refine-text/) · [설명 수준 바꾸기](/prompt-snippets/change-level/)
+- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고, 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [글 다듬기](/prompt-snippets/refine-text/) · [설명 수준 바꾸기 (파인만 기법)](/prompt-snippets/change-level/)
 - 꼭 확인할 점: AI가 만든 결과는 그대로 믿지 말고 반드시 직접 확인하세요. 단축어로 빠르게 만든 초안이라도 중요한 수치, 공식 용어, 대외 발송 문구는 꼭 한 번 더 검토하세요.

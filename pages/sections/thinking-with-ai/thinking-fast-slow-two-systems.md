@@ -56,7 +56,7 @@ description: 머릿속에 즉시 떠오른 결론과 이유를 적어 넣고, �
 3. 지금 당장 결정하지 않고 하루 미뤄도 되는지 판단 기준 1가지
 ```
 
-내 판단에 치우침이 섞였는지 근거 문장으로 확인하려면 [내 판단이 한쪽으로 치우쳤는지 확인](/prompt-snippets/detect-biases/), AI가 내 편만 드는 답변을 걷어내려면 [AI 동조 경계: 내 편 드는 답 걷어내기](/prompt-snippets/ai-sycophancy-check/)를 이어서 써 보세요.
+내 판단에 치우침이 섞였는지 근거 문장으로 확인하려면 [판단 편향 점검 · 치우침 찾기](/prompt-snippets/detect-biases/), AI가 내 편만 드는 답변을 걷어내려면 [AI 동조 경계 · 아첨 걷어내기](/prompt-snippets/ai-sycophancy-check/)를 이어서 써 보세요.
 
 **생각의 원칙** · 답이 너무 빠르고 당연하게 느껴질 때 “내가 따져 본 답인가, 그냥 떠오른 답인가?”를 먼저 묻습니다.
 

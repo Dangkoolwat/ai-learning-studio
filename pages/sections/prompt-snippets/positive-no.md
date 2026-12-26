@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-positive-no
-title: 거절·일정 조율 공식: 관계 상하지 않게 선 긋기
+title: 거절 공식 · 부드럽게 선 긋기
 description: 무리한 부탁을 거절하거나 마감·업무 범위를 조율할 때 확인·공감-한계·사유-대안 3단계로 정중하고 분명한 초안을 작성합니다. (긍정적 거절 / Positive No)
 type: static-prompt
 source: 협상학 원전 · William Ury, The Power of a Positive No (2007). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -126,7 +126,7 @@ description: 변명이 길거나 결론이 애매한 초안을 확인-사유-대
 
 ## 함께 사용하면 좋은 프롬프트
 
-[SBI 피드백 공식: 기분 상하지 않게 피드백하기](/prompt-snippets/sbi-feedback/) ➔ [거절·일정 조율 공식: 관계 상하지 않게 선 긋기](/prompt-snippets/positive-no/) ➔ [PREP 법칙: 결론부터 깔끔하게 말하고 쓰기](/prompt-snippets/prep-framework/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
+[SBI · 기분 안 상하는 피드백](/prompt-snippets/sbi-feedback/) ➔ [거절 공식 · 부드럽게 선 긋기](/prompt-snippets/positive-no/) ➔ [PREP · 결론부터 말하기](/prompt-snippets/prep-framework/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
 
 ---
 

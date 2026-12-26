@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-woop-if-then
-title: WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획
+title: WOOP 대응 계획 (If-Then)
 description: 바람과 기대 결과에 내적 장애물과 상황별 대응(If-Then)을 묶어 실천력을 높입니다. (WOOP · 실행 의도)
 type: static-prompt
 source: 심리학 연구 · Gabriele Oettingen, Rethinking Positive Thinking (2014) · Peter M. Gollwitzer, Implementation Intentions (1999) · WOOP 공식 안내(woopmylife.org). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -130,7 +130,7 @@ description: 목표는 분명한데 특정 상황에서 자꾸 미루게 될 때
 
 ## 함께 사용하면 좋은 프롬프트
 
-[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/) ➔ [KPT 회고: 다음 행동 정하기](/prompt-snippets/kpt-retrospective/)
+[만다라트 64칸 (오타니 쇼헤이)](/prompt-snippets/mandalart/) ➔ [WOOP 대응 계획 (If-Then)](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/) ➔ [KPT 회고 · 다음 행동 정하기](/prompt-snippets/kpt-retrospective/)
 
 ---
 

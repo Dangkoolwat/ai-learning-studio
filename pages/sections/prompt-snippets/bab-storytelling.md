@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-bab-storytelling
-title: BAB 법칙: 변화를 보여주는 3단 스토리텔링
+title: BAB · 3단 변화 스토리
 description: 자소서·회고·후기·나눔을 변화 전-변화 후-계기의 공감 스토리로 구성 (BAB 법칙)
 type: static-prompt
 source: BAB 활용 사례 · Kevan Lee, Storytelling frameworks, “Before – After – Bridge”. 프롬프트는 AI Learning Studio 작성.
@@ -108,7 +108,7 @@ description: 이미 쓴 자소서나 후기에서 과장된 표현을 줄이고 
 
 ## 함께 사용하면 좋은 프롬프트
 
-[경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/) ➔ [BAB 법칙: 변화를 보여주는 3단 스토리텔링](/prompt-snippets/bab-storytelling/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
+[경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/) ➔ [BAB · 3단 변화 스토리](/prompt-snippets/bab-storytelling/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
 
 ---
 

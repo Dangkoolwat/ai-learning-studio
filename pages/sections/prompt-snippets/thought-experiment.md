@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-thought-experiment
-title: 극단 조건·무지의 베일로 규칙 시험하기 · 사고 실험
+title: 사고 실험 · 공정성 (무지의 베일)
 description: 실행하기 전에 머릿속 모의실험으로 규칙의 공정성과 숨은 취약점을 점검합니다. (사고 실험 · 무지의 베일 / Thought Experiment)
 type: static-prompt
 source: 무지의 베일(Veil of Ignorance) · John Rawls, A Theory of Justice (Harvard University Press, 1971). 사고 실험 해설과 프롬프트는 AI Learning Studio 작성.
@@ -104,8 +104,8 @@ description: 원하는 사고 실험 렌즈를 고르고 규칙·계획을 입�
 
 ## 함께 사용하면 좋은 프롬프트
 
-- [미리 실패했다고 생각해 보기](/prompt-snippets/pre-mortem/): 사고 실험에서 찾은 취약점을 프로젝트 전체의 실패 예방 시나리오로 넓혀 보세요.
-- [그다음 영향까지 생각하기](/prompt-snippets/second-order-effect/): 규칙이 바뀐 뒤 사람들이 어떻게 반응할지 2차·3차 연쇄 변화를 추적합니다.
+- [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/): 사고 실험에서 찾은 취약점을 프로젝트 전체의 실패 예방 시나리오로 넓혀 보세요.
+- [2차 효과 · 그다음 영향 보기](/prompt-snippets/second-order-effect/): 규칙이 바뀐 뒤 사람들이 어떻게 반응할지 2차·3차 연쇄 변화를 추적합니다.
 - [12. 계획을 믿기 전에 작게 시험하기](/thinking-with-ai/first-principles-experiment/): 머릿속 사고 실험을 마친 뒤 실제 현장에서 작게 검증하는 단계로 이어 보세요.
 
 ---

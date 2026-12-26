@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-elevator-pitch
-title: 30초 엘리베이터 피치로 압축하기
+title: 엘리베이터 피치 · 30초 압축
 description: 긴 내용을 30초 안에 전달할 핵심 메시지와 첫 문장으로 압축
 type: static-prompt
 source: 엘리베이터 피치 실습 자료 · University of Florida Career Connections Center, Elevator Pitch Guide. 프롬프트는 AI Learning Studio 작성.
@@ -56,7 +56,7 @@ description: 메신저나 슬랙 보고용 한 줄 핵심 메시지 도출
 
 ## 함께 사용하면 좋은 프롬프트
 
-[핵심만 요약하기](/prompt-snippets/summarize-core/) ➔ [30초 엘리베이터 피치로 압축하기](/prompt-snippets/elevator-pitch/) ➔ [결과를 더 좋게 만들기](/prompt-snippets/improve-results/)
+[핵심만 요약하기](/prompt-snippets/summarize-core/) ➔ [엘리베이터 피치 · 30초 압축](/prompt-snippets/elevator-pitch/) ➔ [결과를 더 좋게 만들기](/prompt-snippets/improve-results/)
 
 ---
 

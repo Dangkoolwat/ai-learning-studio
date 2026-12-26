@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-gap-analysis
-title: 갭 분석 (Gap Analysis): 바라는 모습과 현재 차이 보기
+title: 갭 분석 · 목표와 현재 차이
 description: 바라는 모습(To-Be)을 먼저 그린 뒤 현재 상태(As-Is)와 나란히 비교해 줄여야 할 차이(Gap)와 첫 행동을 찾습니다. (갭 분석 / Gap Analysis)
 type: static-prompt
 source: 전략경영 원전 · H. Igor Ansoff, Corporate Strategy (1965). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -128,7 +128,7 @@ description: 지원하려는 공고나 자격 요건과 내 현재 경험을 대
 
 ## 함께 사용하면 좋은 프롬프트
 
-[친화도법 (Affinity Diagram): 비슷한 생각끼리 묶어 추리기](/prompt-snippets/affinity-diagram/) ➔ [갭 분석 (Gap Analysis): 바라는 모습과 현재 차이 보기](/prompt-snippets/gap-analysis/) ➔ [학습 목표 (Learning Goal): 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/)
+[친화도법 · 생각 묶기 (KJ법)](/prompt-snippets/affinity-diagram/) ➔ [갭 분석 · 목표와 현재 차이](/prompt-snippets/gap-analysis/) ➔ [학습 목표 · 성과 부담 줄이기](/prompt-snippets/learning-goal/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/)
 
 ---
 

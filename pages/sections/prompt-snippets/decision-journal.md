@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-decision-journal
-title: 의사결정 일지: 판단 근거와 예상 결과 남기기
+title: 의사결정 일지 · 판단 근거 기록
 description: 결정을 내리는 순간의 근거, 예상 결과, 확신도, 감정 상태를 기록해 사후 합리화를 막고 판단력을 키웁니다. (의사결정 일지 / Decision Journal)
 type: static-prompt
 source: 사후 확신 편향 관련 설명 · Daniel Kahneman, Thinking, Fast and Slow (2011). 의사결정 일지 작성 및 구조화 양식 참고 · Farnam Street (Shane Parrish). 판단 과정과 결과의 분리 · Annie Duke, Thinking in Bets (2018). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -155,8 +155,8 @@ description: 결정 영역과 재검토 시점을 고르고 고민 메모를 넣
 
 ## 함께 사용하면 좋은 프롬프트
 
-- [KPT 회고: 다음 행동 정하기](/prompt-snippets/kpt-retrospective/): 결정 후 일정 기간이 지나 실제 실행 결과를 돌아볼 때 함께 쓰세요.
-- [선택할 때 무엇을 포기해야 하는지 확인](/prompt-snippets/evaluate-tradeoff/): 의사결정 일지의 '포기한 대안' 칸을 깊이 채우고 싶을 때 유용합니다.
+- [KPT 회고 · 다음 행동 정하기](/prompt-snippets/kpt-retrospective/): 결정 후 일정 기간이 지나 실제 실행 결과를 돌아볼 때 함께 쓰세요.
+- [트레이드오프 · 포기할 것 확인](/prompt-snippets/evaluate-tradeoff/): 의사결정 일지의 '포기한 대안' 칸을 깊이 채우고 싶을 때 유용합니다.
 - [19. 종이 한 장에 내 생각 펼치기](/thinking-with-ai/first-principles-worksheet/): 문제 분석 워크시트와 함께 활용하면 결정 전후 기록이 하나로 이어집니다.
 
 ---

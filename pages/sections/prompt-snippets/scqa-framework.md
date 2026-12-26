@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-scqa-framework
-title: SCQA 프레임워크: 논리적인 기획·보고 도입부
+title: SCQA · 논리적 보고 도입부
 description: 기획안·제안서·발표 오프닝을 상황-문제-질문-해결책의 논리 흐름으로 설계 (SCQA 프레임워크)
 type: static-prompt
 source: 기반 저작 · Barbara Minto, The Pyramid Principle (한국어판 《논리의 기술》). 저자의 SCQ Framework 설명. 프롬프트는 AI Learning Studio 작성.
@@ -131,7 +131,7 @@ description: 시간이 부족한 임원·고객에게 결론(A)을 첫 문장에
 
 ## 함께 사용하면 좋은 프롬프트
 
-[내가 놓친 부분 찾기](/prompt-snippets/find-missing/) ➔ [피라미드 원칙: 결론 먼저 세우고 3기둥으로 보고하기](/prompt-snippets/pyramid-principle/) ➔ [30초 엘리베이터 피치로 압축하기](/prompt-snippets/elevator-pitch/)
+[내가 놓친 부분 찾기](/prompt-snippets/find-missing/) ➔ [피라미드 원칙 보고 (바바라 민토)](/prompt-snippets/pyramid-principle/) ➔ [엘리베이터 피치 · 30초 압축](/prompt-snippets/elevator-pitch/)
 
 ---
 

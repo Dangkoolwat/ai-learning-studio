@@ -53,7 +53,7 @@ description: 내가 잡은 최선 일정(내부 관점)을 비슷한 사례의 �
 3. 완충 기간을 반영한 현실 일정안과, 지금 당장 실패를 가정해 미리 막아야 할 위험 2가지
 ```
 
-비슷한 사례의 기준율과 평균 소요 기간을 빠르게 점검하려면 [외부 관점과 기준율: 비슷한 사례의 실제 확률·기간부터 보기](/prompt-snippets/outside-view-baserate/), 실패 시나리오를 본격적으로 돌려 보려면 [미리 실패했다고 생각해 보기](/prompt-snippets/pre-mortem/)와 [계획의 안전마진 점검하기 · 안전마진](/prompt-snippets/margin-of-safety/)을 이어서 활용해 보세요.
+비슷한 사례의 기준율과 평균 소요 기간을 빠르게 점검하려면 [외부 관점 기준율 (대니얼 카너먼)](/prompt-snippets/outside-view-baserate/), 실패 시나리오를 본격적으로 돌려 보려면 [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/)와 [안전마진 점검 (벤저민 그레이엄)](/prompt-snippets/margin-of-safety/)을 이어서 활용해 보세요.
 
 **생각의 원칙** · 일정을 잡기 전에 내 할 일 목록보다 “비슷한 일 3개가 실제로 얼마나 걸렸는가?”부터 기준선으로 삼습니다.
 

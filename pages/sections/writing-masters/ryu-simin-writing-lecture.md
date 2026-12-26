@@ -119,7 +119,7 @@ description: 읽은 글이나 내 초안에서 핵심 주장과 근거 3가지�
 
 # 함께 사용하면 좋은 프롬프트
 
-[조지 오웰: 명료한 글쓰기 6가지 규칙](/writing-masters/george-orwell-clear-writing/) ➔ [유시민: 글쓰기 특강](/writing-masters/ryu-simin-writing-lecture/) ➔ [PREP 법칙: 결론부터 깔끔하게 말하고 쓰기](/prompt-snippets/prep-framework/)
+[조지 오웰: 명료한 글쓰기 6가지 규칙](/writing-masters/george-orwell-clear-writing/) ➔ [유시민: 글쓰기 특강](/writing-masters/ryu-simin-writing-lecture/) ➔ [PREP · 결론부터 말하기](/prompt-snippets/prep-framework/)
 
 ---
 

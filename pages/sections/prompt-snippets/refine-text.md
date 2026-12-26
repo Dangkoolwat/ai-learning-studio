@@ -48,7 +48,7 @@ description: 힘 있는 문장으로 교정
 
 ## 함께 사용하면 좋은 프롬프트
 
-[글 다듬기](/prompt-snippets/refine-text/) ➔ [설명 수준 바꾸기](/prompt-snippets/change-level/) ➔ [이어서 작업하기](/prompt-snippets/continue-work/)
+[글 다듬기](/prompt-snippets/refine-text/) ➔ [설명 수준 바꾸기 (파인만 기법)](/prompt-snippets/change-level/) ➔ [이어서 작업하기](/prompt-snippets/continue-work/)
 
 ---
 

@@ -111,7 +111,7 @@ description: 완성한 실무 글이 읽는 사람의 필요에 맞는지 예상
 
 # 함께 사용하면 좋은 프롬프트
 
-[정약용: 초서(抄書) 글쓰기](/writing-masters/jeong-yakyong-choseo/) ➔ [유시민: 글쓰기 특강](/writing-masters/ryu-simin-writing-lecture/) ➔ [강원국: 말하듯 쓰는 실무 글쓰기](/writing-masters/kang-wonguk-practical-writing/)
+[정약용: 초서(抄書) 글쓰기 및 안설(按說)](/writing-masters/jeong-yakyong-choseo/) ➔ [유시민: 글쓰기 특강](/writing-masters/ryu-simin-writing-lecture/) ➔ [강원국: 말하듯 쓰는 실무 글쓰기](/writing-masters/kang-wonguk-practical-writing/)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-prediction-gap-review
-title: 예측-결과 차이 회고: 3줄로 다음 행동 정하기
+title: 예측 차이 회고 · 3줄 다음 행동
 description: 시작 전에 결과를 숫자로 예측하고 끝난 뒤 실제와 비교해, 빗나간 이유와 잘된 것·안 된 것·다음 행동 3줄 회고로 내 감각을 보정합니다. (예측 보정 · 성찰 회고 / Prediction & Reflection)
 type: static-prompt
 source: John L. Nietfeld, Li Cao & Jason W. Osborne(2006), Metacognition and Learning · Tyler M. Miller & Lisa Geraci(2011), Metacognition and Learning · Giada Di Stefano, Francesca Gino, Gary P. Pisano & Bradley R. Staats(2016), Making Experience Count, Harvard Business School Working Paper 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -84,7 +84,7 @@ description: 주별 예측과 실제 기록에서 차이의 추세를 보고, �
 
 ## 함께 사용하면 좋은 프롬프트
 
-[예측-결과 차이 회고](/prompt-snippets/prediction-gap-review/) ➔ [확신도 보정: 내 확신 점검하기](/prompt-snippets/confidence-calibration/) ➔ [계획·점검·회고: 3단계 메타인지 체크](/prompt-snippets/metacognitive-loop/)
+[예측-결과 차이 회고](/prompt-snippets/prediction-gap-review/) ➔ [확신도 보정 · 내 확신 점검](/prompt-snippets/confidence-calibration/) ➔ [메타인지 루프 · 계획·점검·회고](/prompt-snippets/metacognitive-loop/)
 
 ---
 

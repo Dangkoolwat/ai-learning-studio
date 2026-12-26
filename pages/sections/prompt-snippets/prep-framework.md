@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-prep-framework
-title: PREP 법칙: 결론부터 깔끔하게 말하고 쓰기
+title: PREP · 결론부터 말하기
 description: 면접 답변·업무 보고·회의 발언을 결론-이유-사례-재강조 순의 두괄식으로 정리 (PREP 법칙)
 type: static-prompt
 source: PREP의 초기 활용 문헌 · Toastmasters International, The Toastmaster, 1984년 11월호, 즉흥 말하기의 Point–Reason–Example–Point 설명. 프롬프트는 AI Learning Studio 작성.
@@ -114,7 +114,7 @@ description: 이미 쓴 보고 메시지나 면접 답변에서 결론이 흐린
 
 ## 함께 사용하면 좋은 프롬프트
 
-[30초 엘리베이터 피치로 압축하기](/prompt-snippets/elevator-pitch/) ➔ [PREP 법칙: 결론부터 깔끔하게 말하고 쓰기](/prompt-snippets/prep-framework/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
+[엘리베이터 피치 · 30초 압축](/prompt-snippets/elevator-pitch/) ➔ [PREP · 결론부터 말하기](/prompt-snippets/prep-framework/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
 
 ---
 

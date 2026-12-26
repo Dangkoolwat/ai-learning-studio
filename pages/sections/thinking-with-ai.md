@@ -256,9 +256,9 @@ MIT 시스템 다이내믹스 연구자 도넬라 메도스(Donella H. Meadows)�
 # 필요한 질문만 바로 골라 쓰려면
 
 - [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/)로 뒤섞인 생각을 정리하세요.
-- [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/)로 계획 속 숨은 전제를 점검하세요.
-- [계획의 안전마진 점검하기 · 안전마진](/prompt-snippets/margin-of-safety/)으로 계획과 AI 답변의 오류에 대비하세요.
-- [여러 편향이 겹쳤는지 멈춰 보기 · 롤라팔루자 점검](/prompt-snippets/lollapalooza-check/)으로 성급한 결정을 멈추세요.
+- [숨은 가정 찾기 (제1원리 사고)](/prompt-snippets/audit-assumptions/)로 계획 속 숨은 전제를 점검하세요.
+- [안전마진 점검 (벤저민 그레이엄)](/prompt-snippets/margin-of-safety/)으로 계획과 AI 답변의 오류에 대비하세요.
+- [롤라팔루자 편향 점검 (찰리 멍거)](/prompt-snippets/lollapalooza-check/)로 성급한 결정을 멈추세요.
 - [앵커링 걷어내기](/prompt-snippets/anchoring-reset/), [외부 관점과 기준율](/prompt-snippets/outside-view-baserate/), [프레이밍 뒤집기](/prompt-snippets/framing-flip/)로 숫자·일정·표현의 착시를 걸러 내세요.
 - [오컴의 면도날](/prompt-snippets/occams-razor/), [베이즈 업데이트 & 기댓값](/prompt-snippets/bayesian-expected-value/), [안티프래질 & 바벨 전략](/prompt-snippets/antifragile-barbell/), [멱법칙 & 강점 집중 전략](/prompt-snippets/power-law-focus/)으로 불확실한 선택을 점검하세요.
 

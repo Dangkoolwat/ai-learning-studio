@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-grow-coaching
-title: GROW 코칭 대화: 막막할 때 4단계 질문으로 방향 잡기
+title: GROW 코칭 · 4단계 방향 잡기
 description: 목표(Goal)·현실(Reality)·선택지(Options)·실행 의지(Will) 4단계 질문으로 막막한 고민을 정리하고 첫 행동을 고릅니다. (GROW 코칭 모델)
 type: static-prompt
 source: 코칭 원전 · John Whitmore, Coaching for Performance (1992) · Graham Alexander & Alan Fine (1980s GROW Model). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -136,7 +136,7 @@ description: 대화를 길게 나누기 어려울 때 두서없이 적은 고민
 
 ## 함께 사용하면 좋은 프롬프트
 
-[GROW 코칭 대화: 막막할 때 4단계 질문으로 방향 잡기](/prompt-snippets/grow-coaching/) ➔ [학습 목표 (Learning Goal): 성과 부담 내려놓기](/prompt-snippets/learning-goal/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획](/prompt-snippets/woop-if-then/)
+[GROW 코칭 · 4단계 방향 잡기](/prompt-snippets/grow-coaching/) ➔ [학습 목표 · 성과 부담 줄이기](/prompt-snippets/learning-goal/) ➔ [SMART · 측정 가능한 목표](/prompt-snippets/smart-goals/) ➔ [WOOP 대응 계획 (If-Then)](/prompt-snippets/woop-if-then/)
 
 ---
 

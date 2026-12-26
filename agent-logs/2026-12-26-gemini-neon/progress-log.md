@@ -424,3 +424,209 @@
   - `python3 scripts/audit_prompts.py --strict`: exit 0 (278 markdown pages, 122 images, 오류 0, 경고 0).
   - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 26.869s`, `OK (skipped=5)`).
 - 미수행: 브라우저 검증 (사용자 리뷰 중 중단 요청 유지), `git commit` / `git push` (별도 지시 대기).
+
+### 사명대사 연계 콘텐츠 3편 추가 (거장 글쓰기·프롬프트 한 스푼·협상 리허설 코치) (2026-12-26)
+
+- 신규 생성 (3편, 전 파일 `static-prompt`·역사적 사실(1604~1605년 일본 사행·후시미성 도쿠가와 이에야스 회담·조선인 포로 3,000여 명 송환·1607년 조선통신사 물꼬) 및 전승 시 문답(`石上難生草~` ↔ `我本靑山鶴~`) 정사/야사 구분 수록·`humanize-korean` 윤문 완료):
+  1. `pages/sections/writing-masters/samyeong-daesa-reframing.md` (`사명대사: 불리한 판을 뒤집는 품격 있는 응수`, order 263, 8카드 구조)
+  2. `pages/sections/prompt-snippets/frame-reversal-reply.md` (`프레임 역전 응수: 압박·도발에 품격 있게 선 긋기`, order 264, `📣 설득 & 말하기·쓰기 공식` 그룹)
+  3. `pages/sections/ai-assistant/negotiation-rehearsal-coach.md` (`기싸움·압박 협상 리허설 코치`, order 265, ChatGPT/Claude Projects·Gemini Skills 상시 지침서)
+- 수정 동기화 (5개):
+  - `data/navigation.json`: 3개 항목 추가 (`writing-masters` 선조 그룹 역대순 2번 위치, `prompt-snippets` 설득 공식 그룹, `ai-assistant` 말미).
+  - `data/page-registry.json`: `order: 263~265` 등록(총 281 pages, 3중 title/description 동기화).
+  - `pages/sections/writing-masters.md`, `pages/sections/prompt-snippets.md`, `docs/writing-masters-roadmap.md` 동기화.
+- 독립 검증 및 재검증 루프 (`6157c70c-4332-4faf-a9c3-9bdab8379cd7`):
+  - 1차 검증 `FAIL`: `samyeong-daesa-reframing.md` 118행 자유 입력 칩 내부 `/`가 드롭다운 구분자로 오파싱된 결함 1건 + `humanize-korean` C-11 연결어미 쉼표 2건 지적.
+  - 수정 반영 후 재빌드 및 재검증 결과 `Independent Higher-Tier PASS` (`data-type="text"` 자유 입력 칩 정상 렌더링 확인).
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (281 pages, 132 assets, 281 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (281 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 27.845s`, `OK (skipped=5)`).
+- 미수행: 브라우저 자동 검증 (사용자 요청으로 중단, 로컬 프리뷰 서버 `http://localhost:8765` 유지로 직접 확인 지원), `git commit` / `git push` (별도 지시 대기).
+- `[차기 참고 메모]`: `docs/writing-masters-roadmap.md` 10·12·75행의 기존 소제목 표현(`한국 선조 5부작`)은 사명대사 편 추가로 총 6항목이 되었으므로 차기 로드맵 정리 시 갱신 권장.
+
+### `writing-masters` 7개 파일 3인칭 대명사(`그는`·`그의`·`그가`) 일괄 교정 (2026-12-26)
+
+- 사용자 피드백 및 승인("전부 수정해")에 따라 `pages/sections/writing-masters/` 전체 7개 파일 9곳의 번역투 3인칭 대명사를 자연스러운 우리말(명사 복원·주어 생략·구체 주어 치환)로 일괄 교정:
+  - `samyeong-daesa-reframing.md` (13행 `그의` -> `사명대사의` + 후속 중복 주어 정리)
+  - `george-orwell-clear-writing.md` (11행 `그의 통찰` -> `통찰`)
+  - `hemingway-iceberg.md` (33행 `그가` -> `헤밍웨이가`, 53행 `그는 무척 슬펐다` -> `'무척 슬펐다'`)
+  - `kim-hoon-fact-prose.md` (65행 `그는` 2건 -> `병사는`)
+  - `kim-jeonghui-debate-letter.md` (11행 `그의 진면목` -> `추사의 진면목`)
+  - `lee-deokmu-imokgusimseo.md` (11행 `그의 유고` -> `유고`)
+  - `vonnegut-story-rules.md` (40행 `그가 바라는 것` -> `응원할 인물이 무엇을 바라고 ~`)
+- 검증 증적:
+  - `pages/sections/writing-masters/*.md` 3인칭 대명사 패턴 스캔: 0건 (`Total hits: 0`).
+  - `python3 scripts/build.py`: exit 0 (281 pages, 132 assets, 281 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (281 markdown pages, 122 images, 오류 0, 경고 0).
+
+### 정책 문서 업데이트: 인물·소개글 3인칭 대명사(`그는`·`그의`·`그가`) 사용 금지 규칙 반영 (2026-12-26)
+
+- 사용자 명시 승인("2개 파일 작업해")에 따라 반영 (`2 files changed, +2/-1`):
+  - `AGENTS.md` (7장 `한글 문장 윤문 의무`): 인물·소개글에서 `그는`·`그의`·`그가`·`그를`·`그녀는` 등 3인칭 대명사 사용 금지 및 주어 생략·이름/역할/구체적 명사 대체 원칙 명시.
+  - `docs/content-guidelines.md` (4장 `한국어 문장 윤문 규칙`): `인물·소개글 3인칭 대명사 금지` 항목 신설.
+- 검증 증적:
+  - `git diff --stat -- AGENTS.md docs/content-guidelines.md`: 2 files changed, +2/-1.
+  - `python3 scripts/build.py`: exit 0 (281 pages, 132 assets, 281 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (281 markdown pages, 122 images, 오류 0, 경고 0).
+
+### 방안 A 반영: 기존 3편 프롬프트 보강(안설·용어 합의·사간원 레드티밍) + 소크라테스 산파술 튜터 신규 추가 (2026-12-26)
+
+- 보강 (기존 3편, 3인칭 대명사 0건·`humanize-korean` 윤문 준수):
+  1. `pages/sections/writing-masters/jeong-yakyong-choseo.md`: `안설(按說)` 설명 보강, 리서치 분석 추가 프롬프트(`다산의 초서·안설(按說) 방식으로 방대한 자료 분석하기`) 1블록 추가, 82행 자유 입력 칩 내부 `/` -> `,` 교정.
+  2. `pages/sections/writing-masters/joseon-letter-debate.md`: 사단칠정 서신 토론식 연쇄 질문 프롬프트(`핵심 용어 3가지 정의부터 합의하며 이어 가는 서신 토론`) 1블록 추가.
+  3. `pages/sections/prompt-snippets/ai-sycophancy-check.md`: 조선시대 경연(經筵)·사간원(司諫院) 직언 제도 해설 + `조선 사간원 대사간 방식의 기획안 직언 검토 (레드티밍)` 추가 프롬프트(환각 방지 `'확인 필요'`·사극 말투 금지 포함) 및 `source` 보강.
+- 신규 생성 (1편) 및 데이터 동기화 (2개):
+  - `pages/sections/ai-assistant/socratic-maieutics-tutor.md` (`소크라테스 산파술 학습 튜터`, order 266, `Active Recall 코치` 역할 분담 안내, 무한 문답 탈출구 2회 막힘/힌트·5~6턴 요약·현대어 대화체 포함).
+  - `data/navigation.json`, `data/page-registry.json` (총 282 pages, 3-way 동기화).
+- 독립 검증 및 재검증 루프 (`54765149-408f-411c-94fb-3c6be7463d43`):
+  - 1차 검증 `FAIL`: `jeong-yakyong-choseo.md` 신규 블록의 `[기준 발췌]`·`[안설(按說)]`·`[예외 기록]` 대괄호 입력 칩 오파싱 + 신규 문장 S1 3건 지적.
+  - 콜론 표기(`1. 기준 발췌:` 등) 전환 및 S1 3건 해소 후 재빌드·재검증 결과 `Independent Higher-Tier PASS`.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (282 pages, 132 assets, 282 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (282 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 28.997s`, `OK (skipped=5)`).
+- 미수행: 브라우저 자동 검증 (사용자 직접 확인 유지, 로컬 프리뷰 `http://localhost:8765`), `git commit` / `git push` (별도 지시 대기).
+- `[차기 참고 메모]`: `jeong-yakyong-choseo.md` 기존 대표 프롬프트 L84의 `[원문 발췌·출처(제목·자료 번호)]`, `[내 생각 채울 칸(동의·반박·현장 사례)]` 인라인 대괄호 칩 파싱은 차기 정비 시 확인 권장.
+
+### 사간원 레드티밍 독립 페이지 신설 및 `안설(按說)` 상세 설명 보충 (2026-12-26)
+
+- 사용자 피드백 및 선택 반영:
+  - 신규 생성 (`pages/sections/prompt-snippets/saganwon-red-teaming.md`, `order: 267`, `🔍 검토 & 문제 찾기`): 조선시대 경연(經筵)·사간원(司諫院)·대사간(간쟁·봉박·언로 보호) 해설 + 실전 예제 2종 + 바로 붙여 쓰는 한 줄/대표/추가(삼사 3각 검증·봉박 심사) 프롬프트 구성.
+  - 분리·동기화: `ai-sycophancy-check.md`에서 사간원 블록 제거 및 상호 링크 연결, `data/navigation.json`·`data/page-registry.json`(총 283 pages)·`pages/sections/prompt-snippets.md` 동기화.
+  - 보충 설명: `pages/sections/writing-masters/jeong-yakyong-choseo.md`에 `## 안설(按說) 방식이란 무엇인가요?` 상세 해설 추가.
+- 검증 증적:
+  - 독립 상위 검증(`54765149-408f-411c-94fb-3c6be7463d43`): **PASS** (3인칭 대명사·볼드·S1·인라인 칩 오파싱 0건, 독립 `prompt-item__source` 확인).
+  - `python3 scripts/build.py`: exit 0 (283 pages, 132 assets, 283 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (283 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 27.822s`, `OK (skipped=5)`).
+
+### 4개 페이지 읽기 쉬운 연결·부연설명 보강 (2026-12-26)
+
+- 사용자 피드백 및 승인("진행")에 따라 역사 설명 외에 "왜 이 페이지의 연장선에서 이걸 넣었는지·원래 어떤 쓰임인지" 쉬운 일상 문장으로 부연설명 보강 (신규 보강 구간 3인칭 대명사·볼드·S1 0건):
+  - `pages/sections/writing-masters/joseon-letter-debate.md`: `## 글쓰기 전부터 개념 뜻을 맞춰 두는 서신 토론` 연결 문단 추가.
+  - `pages/sections/writing-masters/jeong-yakyong-choseo.md`: `## 왜 초서 글쓰기 연장선에서 '안설(按說)'을 함께 보나요?`로 보완해 초서-안설의 실무 연결 설명 강화.
+  - `pages/sections/prompt-snippets/saganwon-red-teaming.md`: 도입부에 `AI 동조 경계` 연장선 안내 추가 + 추가 프롬프트 2종(`삼사 3각 검증`, `봉박 최종 점검`) 앞에 각각 `##` 소제목과 쉬운 연결 설명 추가.
+  - `pages/sections/ai-assistant/socratic-maieutics-tutor.md`: 도입부에 산파술의 일상 원리 및 `Active Recall 코치`와의 연장선 안내 보강.
+  - 추가 분리(독립 카드화): `jeong-yakyong-choseo.md`(`안설`), `joseon-letter-debate.md`(`서신 토론`), `saganwon-red-teaming.md`(`삼사 3각 교차 검증`, `봉박 최종 점검`)을 각각 `---` + `#` 독립 `.practice-step-card`로 분리 (카드 수 9 / 9 / 8 확인).
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (283 pages, 132 assets, 283 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (283 markdown pages, 122 images, 오류 0, 경고 0).
+
+### `다산 안설(按說) 리서치` 독립 페이지 신설 및 정약용 논문 비교 표 추가 (2026-12-26)
+
+- 사용자 피드백 및 승인("진행")에 따라 반영:
+  - 보강 (`pages/sections/writing-masters/jeong-yakyong-choseo.md`): 독립 안설 카드에 다산의 기록 단계 ↔ 현대 학술 논문·보고서 구조 1:1 비교 표 추가 및 신규 `anseol-research-analysis` 상호 링크 연결.
+  - 신규 생성 (`pages/sections/prompt-snippets/anseol-research-analysis.md`, `order: 268`, `🔍 검토 & 문제 찾기`): 총 8개 독립 카드, 논문 비교 표, 바로 붙여 쓰는 한 줄 / 대표(논문·보고서 1편 정밀 분석) / 교차 안설 비교표 / 논문형 1장 리서치 노트 구성.
+  - 동기화: `data/navigation.json`, `data/page-registry.json` (총 284 pages), `pages/sections/prompt-snippets.md`.
+- 검증 증적:
+  - 독립 상위 검증(`54765149-408f-411c-94fb-3c6be7463d43`): **PASS** (3인칭 대명사·볼드·S1·인라인 칩 오파싱 0건, 독립 카드 및 독립 `prompt-item__source` 확인).
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 28.753s`, `OK (skipped=5)`).
+- `[차기 참고 메모]`: `saganwon-red-teaming.md` Card 1의 도입부(L10)와 말미(L25)에서 "AI 동조 편향으로 단점을 슬쩍 넘기기 쉽다"는 취지가 한 번 겹쳐 차기 문장 다듬기 시 압축 참고.
+
+### `1카드 = 1배지` 레이아웃 분리 및 정약용 메뉴·제목 통일 (2026-12-26)
+
+- 사용자 스크린샷·피드백 및 승인("진행")에 따라 반영 (총 11개 파일):
+  - `1카드 = 1배지` 분리 (3개 파일): `anseol-research-analysis.md`, `saganwon-red-teaming.md`, `frame-reversal-reply.md`에서 `# 📌 상황별 실전 예제`와 `# 언제 사용하나요?` 앞에 각각 `---` 경계선 추가 (중복 배지 카드 0건 확인).
+  - 정약용 제목 3중 동기화 및 링크 통일 (`정약용: 초서(抄書) 글쓰기` -> `정약용: 초서(抄書) 글쓰기 및 안설(按說)`): `data/navigation.json`, `data/page-registry.json`, `jeong-yakyong-choseo.md`, `writing-masters.md`, `anseol-research-analysis.md`(조사 `를` -> `을` 함께 교정), `joseon-letter-debate.md`, `kang-wonguk-practical-writing.md`, `lee-deokmu-imokgusimseo.md`, `docs/writing-masters-roadmap.md`.
+- 검증 증적:
+  - `1카드 = 1배지` 전수 스캔: 중복 배지 0건 (`Total multi-badge cards: 0`).
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+
+### 정약용 편 소개 문구(`description`) 및 허브 요약에 안설(按說) 반영 (2026-12-26)
+
+- 사용자 피드백 및 승인("수정")에 따라 반영 (4개 파일):
+  - 3중 `description` 동기화 (`jeong-yakyong-choseo.md`, `data/navigation.json`, `data/page-registry.json`): `목적을 먼저 세우고 방대한 자료에서 핵심만 가려 뽑는 초서와 원문 아래 내 의견을 따로 붙여 쓰는 안설(按說) 글쓰기를 익힙니다.`
+  - 허브 요약 보강 (`pages/sections/writing-masters.md`): 선조 비교표(`정약용 (초서·안설)`) 및 고민별 바로 가기 문구에 원문·해석 분리 내용 반영.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+
+### `joseon-letter-debate.md` 추가 프롬프트 보충설명 추가 (2026-12-26)
+
+- 사용자 피드백 및 승인("진행")에 따라 반영:
+  - `pages/sections/writing-masters/joseon-letter-debate.md`: `# 추가 프롬프트` 바로 아래(프롬프트 박스 위)에 2차 반론 왕복 점검 취지와 사용법을 담은 안내 문단 2개 추가.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+
+### `frame-reversal-reply` 어색한 나이 수식 제거 및 2편 제목 축약·동기화 (2026-12-26)
+
+- 사용자 피드백 및 승인("전부 진행")에 따라 반영 (8개 파일):
+  - `pages/sections/prompt-snippets/frame-reversal-reply.md`: `예순하나의 사명대사 유정(惟政)을` -> `사명대사 유정(惟政)을` (번역투 관형격 제거).
+  - 안설 리서치 제목 축약 (`다산 안설(按說) 리서치: 원문과 AI 해석 분리하기`): `anseol-research-analysis.md`, `navigation.json`, `page-registry.json`, `jeong-yakyong-choseo.md` 교차 링크 동기화.
+  - 사간원 페이지 제목 축약 (`사간원 직언: 칭찬 빼고 기획안 허점 찾기`): `saganwon-red-teaming.md`, `navigation.json`, `page-registry.json`, `ai-sycophancy-check.md`, `anseol-research-analysis.md`, `prompt-snippets.md` 교차 링크 동기화.
+- 검증 증적:
+  - 구 제목·구 문구 잔존 검색(`grep`): 0건.
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+
+### `프롬프트 한 스푼` 99개 메뉴 10그룹 재분류 및 스타일 2 타이틀 일괄 개편 (2026-12-26)
+
+- 1단계 검토표 아티팩트(`prompt-snippets-reorg-plan.md`) 승인(`Proceed`)에 따라 2단계 실행:
+  - `data/navigation.json`: `prompt-snippets` 99개 항목을 10개 균형 그룹(`8, 10, 7, 10, 10, 12, 11, 12, 13, 6`)으로 재배치 및 77개 `label` 갱신 (URL 변경 0건).
+  - `data/page-registry.json` & `pages/sections/prompt-snippets/*.md`: 77개 `title` 3중 동기화.
+  - 전체 교차 링크 동기화(`pages/**/*.md`): 정확 일치 구 제목 링크 252건 갱신 및 후행 한국어 조사 12건 자동 교정.
+  - `pages/sections/prompt-snippets.md`: `목적별 프롬프트 가이드맵 (10개 분류)` 개편 및 신규 구간 `humanize-korean` 준수.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 30.513s`, `OK (skipped=5)`).
+  - 독립 상위 검증(`b35e52d3-b951-4b45-931c-f6d2d45438cb`, `research`/`pro`): 구조·3중 동기화·조사 104/104·내부 링크·`dist/` 렌더링 전원 일치 확인. 단, 승인표 내 글자 수 오계산으로 6개 타이틀이 공백 포함 19~20자(`5 Whys · 5번 물어 원인 찾기` 등)이며 `prompt-snippets.md` 미수정 상단부 기존 C-11 쉼표 7건이 남아 엄격 기준 `FAIL` 판정(사용자 확인 후 필요 시 추가 정리 예정).
+
+### `프롬프트 한 스푼` 29편 끝 괄호(한국 고전·풀네임 인물·핵심 기법) 보강 및 허브 윤문 (2026-12-26)
+
+- 사용자 승인("1번하고 2. 나머지도 출처나 사람을 명시하니 훨씬 더 좋은 듯. 진행해줘")에 따라 반영:
+  - 한국 고전 3편 끝 괄호 통일: `프레임 역전 응수 (사명대사)`, `안설 · 원문과 해석 분리 (정약용)`, `기획안 허점 직언 (조선 사간원)`.
+  - 핵심 이론·풀네임 인물·기업 출처 26편 추가 보강 (`파인만 기법`, `악마의 변호인`, `제1원리 사고`, `무지의 베일`, `5M1E`, `KJ법`, `TOWS`, `도요타`, `벤저민 그레이엄`, `워런 버핏`, `찰리 멍거`, `나심 탈레브`, `바바라 민토`, `도넬라 메도스`, `일론 머스크`, `오타니 쇼헤이`, `맥킨지`, `마이클 포터`, `피터 센게`, `에드워드 드 보노`, `대니얼 카너먼`, `If-Then`). 99편 전원 공백 포함 20자 이하 달성.
+  - 3중 동기화(`navigation.json`, `page-registry.json`, `pages/sections/prompt-snippets/*.md`) + 교차 링크 119건 갱신 + 후행 한국어 조사 10건 자동 교정 + `pages/sections/prompt-snippets.md` 상단 기존 C-11 쉼표 7건 정리.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 26.803s`, `OK (skipped=5)`).
+  - 독립 상위 검증(`b35e52d3-b951-4b45-931c-f6d2d45438cb`, `research`/`pro`): **PASS** (99편 전원 `<= 20자`, 3중 동기화 불일치 0건, 조사 125/125 오류 0건, `prompt-snippets.md` C-11 쉼표 0건, 깨진 링크 0건, `dist/` 사이드바 10그룹·99항목 정상 출력 확인).
+
+### `하늘·비·우산 보고 (맥킨지)` 소개 페이지 전면 보강 (2026-12-26)
+
+- 사용자 요청 및 승인("진행")에 따라 `pages/sections/prompt-snippets/sky-rain-umbrella.md` 보강:
+  - 카드 1(비하인드 스토리·유명해진 계기: 1980년대 초 맥킨지 일본 지사 사내 암호 유래, 사이토 요시노리 2001·와타나베 겐 2007 대중화) 및 카드 2(보고·AI·메뉴 연결 3관점 + 망하는 보고 3유형 비교표 `.lesson-table`) 신설.
+  - 헤딩 `#`/`##` 정규화, 11개 독립 카드(`1카드 = 1배지`) 분리, 추가 프롬프트 2종 보충설명 추가, `[추가 확인 필요]` 오파싱 방지 교정, `humanize-korean` 윤문.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+  - `dist/prompt-snippets/sky-rain-umbrella/index.html`: 11개 카드, `.lesson-table` 1개, 독립 `prompt-item__source`, 칩 6개 정상 렌더링 확인.
+
+### `MECE`·`의미 나무`·`가설 주도`·`빙산 모델` 4편 스토리·예제·표 전면 보강 (2026-12-26)
+
+- 사용자 승인("전부 진행")에 따라 `pages/sections/prompt-snippets/` 4편 보강:
+  - `mece-breakdown.md`: 바바라 민토(1963 맥킨지 최초 여성 MBA·'미스' 발음 일화) 스토리 + 3관점 + 잘못된 분류 비교표 + 11개 독립 카드.
+  - `semantic-tree.md`: 일론 머스크(2015 Reddit AMA)와 오수벨(1968 유의미 학습)의 정확한 관계 정리 + MECE(가로) vs 의미 나무(세로) 비교 + 3층 표 + 실전 예제 3종 신설 + 9개 독립 카드.
+  - `hypothesis-driven.md`: "바다를 다 끓이지 마라"·이선 라시엘(1999) 스토리 + 맥킨지 3부작 시리즈 연결 + 비교표 + 11개 독립 카드.
+  - `iceberg-model.md`: MIT 시스템 사고 학파 3인(제이 포레스터 → 피터 센게 → 마이클 굿맨, 도넬라 메도스 연결) 계보 + 4층 표 + 실전 예제 3종 신설 + 9개 독립 카드.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 images, 오류 0, 경고 0).
+  - 4편 `dist/` HTML 카드·`.lesson-table`·독립 `source`·C-11 쉼표 0건·3인칭 대명사 0건 확인.
+
+
+### `프롬프트 한 스푼` 36편 추가 스토리텔링 보강 (누적 41편 완료) 및 `*"..."*` 이탤릭 버그 수정 (2026-12-26)
+
+- 사용자 승인("전부 업데이트하라", "전부 보강해줘") 및 제보(`semantic-tree.md` `*"..."*` 깨짐)에 따라 일괄 반영:
+  - **1차 추가 17편 + 기존 5편 교정 (총 22편 배치)**:
+    - 시스템 사고 3편(`fixes-that-fail`, `feedback-loops`, `leverage-points`), 행동경제학·심리 5편(`question-substitution`, `anchoring-reset`, `framing-flip`, `self-distancing`, `outside-view-baserate`), 창의·발상 4편(`lateral-thinking`, `beginners-mind`, `janusian-thinking`, `negative-capability`), 확률·전략 5편(`occams-razor`, `bayesian-expected-value`, `antifragile-barbell`, `porters-five-forces`, `value-chain-analysis`).
+    - 독립 검증 지적사항 및 이탤릭 깨짐 일괄 수정: `semantic-tree.md`, `mece-breakdown.md`, `negative-capability.md` 3곳의 `*"..."*` 단일 별표 인용 버그 제거(전체 99편 0건 확인), `outside-view-baserate.md` 인용 연도 `1979` 및 저자명 순서(`대니얼 카너먼·아모스 트버스키`) 정정, 잔존 C-11 쉼표·조사·`~것입니다` 어미 제거.
+  - **2차 추가 19편 (4개 시리즈 전편 보강)**:
+    - 시리즈 1 버핏·멍거 세상 지혜 5편(`margin-of-safety`, `hammer-bias`, `circle-of-competence`, `lollapalooza-check`, `follow-incentives`) — 자유입력 `"[...]"` 내 `/` 오파싱 3건 및 em dash(`—`) 1건 교정 포함.
+    - 시리즈 2 과학·철학·탐구 5편(`change-level`, `listen-opposing`, `pre-mortem`, `audit-assumptions`, `explanatory-depth-check`).
+    - 시리즈 3 공장·경영 고전 프레임워크 5편(`pyramid-principle`, `five-whys`, `fishbone-root-cause`, `dynamic-swot`, `bcg-resource-matrix`) — 맨 `[확인 필요]`/`[검증 필요]` 오파싱 2건 및 구 링크 2건 교정 포함.
+    - 시리즈 4 목표·실행의 대가들 4편(`pareto-priority`, `eisenhower-matrix`, `personal-okr`, `mandalart`) — 마크다운 파이프 표 전환(`.lesson-table` 정상 렌더링), `퇴고하기` -> `문장 다듬기`, 구 링크 4건 동기화 포함.
+  - **3중 메타데이터 동기화**: `hammer-bias`, `circle-of-competence`, `pre-mortem`의 `description` C-11 쉼표 제거분을 `data/navigation.json` 및 `data/page-registry.json`에 동일 반영.
+- 검증 증적:
+  - `python3 scripts/build.py`: exit 0 (284 pages, 132 assets, 284 routes).
+  - `python3 scripts/audit_prompts.py --strict`: exit 0 (284 markdown pages, 122 image assets, 오류 0, 경고 0).
+  - `python3 -m unittest discover -s tests -p "test_*.py"`: exit 0 (`Ran 112 tests in 26.822s`, `OK (skipped=5)`).
+  - 독립 상위 검증(`b35e52d3-b951-4b45-931c-f6d2d45438cb`, `research`/`pro`): 1차 검수에서 C-11 쉼표 5건 적출 후 전량 수정·재빌드 → 2차 재검증 **PASS** (41편 전수 기준 Blocking 결함 0건, `<table class="lesson-table">` 41/41, `&lt;table` 0건, `*"..."*` 0건, 인라인 칩 188개 오류 0건, 3-way 메타 불일치 0건, 깨진 링크 0건, 역사적 인물·연도·저서 웹 교차 확인 오류 0건).
+- 미수행: 브라우저 자동 검수 (사용자 명시 중단 요청 준수 — 로컬 서버 `http://localhost:8765` 실행 유지), `git commit` / `git push` (별도 지시 대기).

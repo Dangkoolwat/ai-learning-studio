@@ -46,7 +46,7 @@ AI Learning Studio는 강의 밖에서도 스스로 충분히 연습할 수 있�
 
 어디부터 볼지 막막하다면 [프롬프트 단계별 체험하기](/ai-practice/)부터 가볍게 열어 보세요. 짧은 요청을 구체적인 프롬프트로 다듬는 감각만 한 번 익혀 두면 다른 메뉴의 프롬프트도 내 목적에 맞게 얼마든지 고쳐 쓸 수 있습니다.
 
-공부하다가 막힌 내용을 바로 물어보고 싶다면 [설명 수준 바꾸기](/prompt-snippets/change-level/)나 [1:1 Active Recall 학습 코치](/ai-assistant/active-recall-tutor/)부터 써 보셔도 좋습니다.
+공부하다가 막힌 내용을 바로 물어보고 싶다면 [설명 수준 바꾸기 (파인만 기법)](/prompt-snippets/change-level/)이나 [1:1 Active Recall 학습 코치](/ai-assistant/active-recall-tutor/)부터 써 보셔도 좋습니다.
 
 ## 꼭 기억할 점
 

@@ -13,7 +13,7 @@ source: TRV(Think·Refine·Validate) 3단계 습관(Sauryansh, @sauryalogs, 2026
 
 이 지침서를 ChatGPT Projects, Claude Projects, Gemini 스킬(Skills)에 한 번 등록해 두면 AI가 대필 대신 사고 순서를 지켜 주는 파트너로 바뀝니다. 내가 60초짜리 거친 초안을 먼저 건네기 전에는 완성본을 바로 써 주지 않고, 초안이 들어오면 반론 스파링과 채팅창 닫기 전 검증 체크까지 순서대로 이끌어 줍니다.
 
-지침을 따로 등록하지 않고 지금 당장 1회용으로만 써 보고 싶다면 [TRV 3단계 루틴: 먼저 생각하고, 스파링하고, 닫고 검증하기](/prompt-snippets/think-refine-validate/)를 먼저 열어 보세요. 공부한 내용을 퀴즈로 꺼내 보는 암기 훈련은 [1:1 Active Recall 학습 코치](/ai-assistant/active-recall-tutor/)와 나눠 쓰면 역할이 깔끔합니다.
+지침을 따로 등록하지 않고 지금 당장 1회용으로만 써 보고 싶다면 [TRV 루틴 · 3단계 사고 검증](/prompt-snippets/think-refine-validate/)을 먼저 열어 보세요. 공부한 내용을 퀴즈로 꺼내 보는 암기 훈련은 [1:1 Active Recall 학습 코치](/ai-assistant/active-recall-tutor/)와 나눠 쓰면 역할이 깔끔합니다.
 
 ---
 
@@ -100,6 +100,6 @@ description: 60초 초안을 먼저 받은 뒤 반론 스파링과 채팅창 닫
 
 ## 💡 활용 팁 및 심화 연결
 
-- 어떤 일을 위임 모드로 넘기고 어떤 일을 TRV로 다룰지 헷갈릴 때는 [AI 위임 판단 매트릭스: 맡길 일과 직접 연습할 일 나누기](/prompt-snippets/ai-delegation-matrix/)로 먼저 기준을 잡아 보세요.
+- 어떤 일을 위임 모드로 넘기고 어떤 일을 TRV로 다룰지 헷갈릴 때는 [AI 위임 · 맡길 일·할 일 분리](/prompt-snippets/ai-delegation-matrix/)로 먼저 기준을 잡아 보세요.
 - AI 동조 편향과 최신 학습 연구의 자세한 배경은 [07. AI가 내 편만 들 때 경계하기](/thinking-with-ai/metacognition-sycophancy/)에서 확인할 수 있습니다.
 - 여러 사고 틀 중 지금 고민에 맞는 렌즈를 골라 교차 진단받고 싶다면 [10가지 사고 모델 의사결정 파트너](/ai-assistant/mental-model-advisor/)와 함께 등록해 쓰면 좋습니다.

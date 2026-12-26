@@ -58,7 +58,7 @@ description: 다양한 판단 기준으로 장단점과 쟁점을 입체 분석�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [여러 관점에서 다시 보기](/prompt-snippets/multiple-perspectives/) ➔ [선택할 때 무엇을 포기해야 하는지 확인](/prompt-snippets/evaluate-tradeoff/)
+[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [여러 관점에서 다시 보기](/prompt-snippets/multiple-perspectives/) ➔ [트레이드오프 · 포기할 것 확인](/prompt-snippets/evaluate-tradeoff/)
 
 ---
 

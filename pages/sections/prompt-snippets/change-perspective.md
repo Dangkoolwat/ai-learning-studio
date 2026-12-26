@@ -54,7 +54,7 @@ description: 특정 내용을 붙여 넣고 구체적인 피드백을 받습니�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [여러 관점에서 다시 보기](/prompt-snippets/multiple-perspectives/) ➔ [반대 의견 들어보기](/prompt-snippets/listen-opposing/)
+[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [여러 관점에서 다시 보기](/prompt-snippets/multiple-perspectives/) ➔ [반대 의견 듣기 (악마의 변호인)](/prompt-snippets/listen-opposing/)
 
 ---
 

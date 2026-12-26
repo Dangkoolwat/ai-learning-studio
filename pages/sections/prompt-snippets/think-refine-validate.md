@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-think-refine-validate
-title: TRV 3단계 루틴: 먼저 생각하고, 스파링하고, 닫고 검증하기
+title: TRV 루틴 · 3단계 사고 검증
 description: 60초 내 초안 작성(Think), 반론 스파링(Refine), 채팅창 닫고 말로 방어·출처 확인(Validate) 순서로 AI를 사고 파트너로 씁니다.
 type: static-prompt
 source: TRV(Think·Refine·Validate) 3단계 습관(Sauryansh, @sauryalogs, 2026), 생성 효과(Bertsch et al., 2007), AI 학습·동조 편향 연구(Bastani et al., 2025; Shen & Tamkin, 2026; Cheng et al., 2026) 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -115,7 +115,7 @@ description: 최종 문안에서 내가 말로 설명할 확인 질문과 원출
 
 ## 함께 사용하면 좋은 프롬프트
 
-[AI 위임 판단 매트릭스: 맡길 일과 직접 연습할 일 나누기](/prompt-snippets/ai-delegation-matrix/) ➔ [AI 동조 경계: 내 편 드는 답 걷어내기](/prompt-snippets/ai-sycophancy-check/) ➔ [설명 깊이 점검: 내 말로 빈틈 찾기](/prompt-snippets/explanatory-depth-check/)
+[AI 위임 · 맡길 일·할 일 분리](/prompt-snippets/ai-delegation-matrix/) ➔ [AI 동조 경계 · 아첨 걷어내기](/prompt-snippets/ai-sycophancy-check/) ➔ [설명 깊이 · 내 말로 빈틈 찾기](/prompt-snippets/explanatory-depth-check/)
 
 ---
 

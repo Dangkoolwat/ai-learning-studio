@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-smart-goals
-title: SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기
+title: SMART · 측정 가능한 목표
 description: 추상적인 계획을 구체성·측정 가능성·달성 가능성·관련성·기한 5가지 기준으로 다듬습니다. (SMART 목표)
 type: static-prompt
 source: 경영학 원전 · George T. Doran, "There's a S.M.A.R.T. way to write management's goals and objectives", Management Review Vol. 70, No. 11 (1981). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -127,7 +127,7 @@ description: 적어 둔 목표 문장의 빈틈과 무리한 조건을 찾아 �
 
 ## 함께 사용하면 좋은 프롬프트
 
-[만다라트: 큰 목표를 64개 실천 행동으로 쪼개기](/prompt-snippets/mandalart/) ➔ [SMART 목표: 막연한 다짐을 확인 가능한 목표로 바꾸기](/prompt-snippets/smart-goals/) ➔ [WOOP & 실행 의도 (If-Then): 작심삼일 막는 대응 계획](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/)
+[만다라트 64칸 (오타니 쇼헤이)](/prompt-snippets/mandalart/) ➔ [SMART · 측정 가능한 목표](/prompt-snippets/smart-goals/) ➔ [WOOP 대응 계획 (If-Then)](/prompt-snippets/woop-if-then/) ➔ [마감에서 거꾸로 계획하기](/prompt-snippets/backward-planning/)
 
 ---
 

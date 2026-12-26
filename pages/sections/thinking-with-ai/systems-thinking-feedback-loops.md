@@ -55,7 +55,7 @@ description: 현재 상황을 키우는 증폭 고리와 원래대로 되돌리�
 3. 고리 바꾸기 개입점 2가지: 악순환 고리를 끊을 지점 1곳과, 작은 선순환 첫 바퀴를 돌릴 현실적 행동 1가지를 제안해 줘.
 ```
 
-한 줄 루프 진단과 작은 선순환 설계 변형을 바로 복사해 쓰려면 [강화·균형 루프: 악순환 끊고 선순환 만들기](/prompt-snippets/feedback-loops/), 새 습관의 저항을 줄이는 설계는 [습관 설계 3종 (Habit Stacking · Temptation Bundling · Fresh Start Effect)](/prompt-snippets/habit-design/)도 함께 참고해 보세요.
+한 줄 루프 진단과 작은 선순환 설계 변형을 바로 복사해 쓰려면 [강화·균형 루프 · 악순환 끊기](/prompt-snippets/feedback-loops/), 새 습관의 저항을 줄이는 설계는 [습관 설계 3종 (Habit Stacking · Temptation Bundling · Fresh Start Effect)](/prompt-snippets/habit-design/)도 함께 참고해 보세요.
 
 **생각의 원칙** · 직선으로만 보던 문제를 동그란 고리로 그려 보면, 어디를 끊고 어디를 밀어야 할지 보입니다.
 

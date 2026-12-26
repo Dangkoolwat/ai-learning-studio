@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-star-framework
-title: STAR 기법: 경험과 성과를 객관적으로 증명하기
+title: STAR · 경험과 성과 증명
 description: 면접 답변·경력기술서·성과 보고를 상황-과제-행동-결과 순으로 구조화 (STAR 기법)
 type: static-prompt
 source: STAR 면접 답변 실습 자료 · U.S. Department of Labor, TEAMS Interview Skills Participant Guide (2026), “The STAR Method”. 프롬프트는 AI Learning Studio 작성.
@@ -128,7 +128,7 @@ description: 이미 쓴 자소서나 경력기술서에서 '내가 한 행동'�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/) ➔ [STAR 기법: 경험과 성과를 객관적으로 증명하기](/prompt-snippets/star-framework/) ➔ [PREP 법칙: 결론부터 깔끔하게 말하고 쓰기](/prompt-snippets/prep-framework/)
+[경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/) ➔ [STAR · 경험과 성과 증명](/prompt-snippets/star-framework/) ➔ [PREP · 결론부터 말하기](/prompt-snippets/prep-framework/)
 
 ---
 

@@ -129,7 +129,7 @@ description: 내가 쓴 글이나 AI 요약 속 숫자·비교 표현이 원본 
 
 ## 함께 사용하면 좋은 프롬프트
 
-[공식 자료 vs 외부 평가 분리 리서치 브리핑](/prompt-snippets/research-briefing/) ➔ [문서·표 주장과 수치 대조하기](/prompt-snippets/cross-check-docs/) ➔ [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/) ➔ [할루시네이션 줄이기](/prompt-snippets/reduce-hallucination/)
+[리서치 브리핑 · 공식·외부 분리](/prompt-snippets/research-briefing/) ➔ [문서·표 주장과 수치 대조하기](/prompt-snippets/cross-check-docs/) ➔ [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/) ➔ [할루시네이션 줄이기](/prompt-snippets/reduce-hallucination/)
 
 ---
 

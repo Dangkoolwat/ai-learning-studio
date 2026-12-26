@@ -50,7 +50,7 @@ description: 생활과 본업을 지키는 안전판과 실패해도 배움이 �
 3. 실패해도 남는 자산(최악의 경우)과 잘될 때의 확장 가능성(최선의 경우) 비교
 ```
 
-실험에 쓸 시간을 어디서 덜어 올지 따지려면 [선택할 때 무엇을 포기해야 하는지 확인](/prompt-snippets/evaluate-tradeoff/)과 [안티프래질 & 바벨 전략](/prompt-snippets/antifragile-barbell/)을 함께 참고하세요.
+실험에 쓸 시간을 어디서 덜어 올지 따지려면 [트레이드오프 · 포기할 것 확인](/prompt-snippets/evaluate-tradeoff/)과 [안티프래질 & 바벨 전략](/prompt-snippets/antifragile-barbell/)을 함께 참고하세요.
 
 **생각의 원칙** · 과감한 10% 실험을 오래 이어 가는 진짜 힘은 단단하게 지켜 둔 90% 안전판에서 나옵니다.
 

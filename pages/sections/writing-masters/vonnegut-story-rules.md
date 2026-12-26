@@ -37,7 +37,7 @@ source: 커트 보니것(Kurt Vonnegut), 단편집 《Bagombo Snuff Box》(1999)
 소설 쓰는 법이라고 해서 창작자에게만 필요한 이야기가 아닙니다. 블로그 글이나 에세이, 자기소개서, 기획안, 발표 대본도 결국 바쁜 낯선 사람이 시간을 내어 읽어 주는 글이니까요. 보니것에게서는 문장의 멋이 아니라 독자를 붙잡아 두는 글의 뼈대를 배웁니다.
 
 - 도입과 속도: 서론을 길게 끌지 않고 결말에 가까운 지점에서 바로 이야기를 여는 감각
-- 인물과 장면: 응원할 인물과 그가 바라는 것, 실제로 부딪힌 시련을 숨기지 않고 보여 주어 흐름을 앞으로 미는 힘
+- 인물과 장면: 응원할 인물이 무엇을 바라고 어떤 시련에 부딪혔는지 숨기지 않고 보여 주어 흐름을 앞으로 미는 힘
 - 독자와 정보 배치: 막연한 다수가 아니라 단 한 사람을 향해 쓰며 결론이나 배경 정보를 아끼지 말고 초반에 시원하게 꺼내 놓는 구성
 
 ## 영어와 한국어의 차이는 이렇게 걸렀습니다
@@ -148,7 +148,7 @@ description: 막연한 독자를 한 사람으로 좁혀 말투, 용어, 예시�
 
 # 함께 사용하면 좋은 프롬프트
 
-[BAB 법칙: 변화를 보여주는 3단 스토리텔링](/prompt-snippets/bab-storytelling/) ➔ [어니스트 헤밍웨이: 빙산 이론](/writing-masters/hemingway-iceberg/) ➔ [이오덕: 우리글 바로 쓰기](/writing-masters/lee-odeok-korean-writing/)
+[BAB · 3단 변화 스토리](/prompt-snippets/bab-storytelling/) ➔ [어니스트 헤밍웨이: 빙산 이론](/writing-masters/hemingway-iceberg/) ➔ [이오덕: 우리글 바로 쓰기](/writing-masters/lee-odeok-korean-writing/)
 
 ---
 

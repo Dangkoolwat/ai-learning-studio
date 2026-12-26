@@ -44,7 +44,7 @@ source: Mrinank Sharma et al. (2023, Sycophancy 연구), Farnam Street 참고 ·
 
 **생각의 원칙** · 내 생각을 지지하는 자료와 함께, 생각을 바꾸게 할 증거도 찾아보세요.
 
-- [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/)로 계획 속 숨은 전제를 점검해 보세요.
+- [숨은 가정 찾기 (제1원리 사고)](/prompt-snippets/audit-assumptions/)로 계획 속 숨은 전제를 점검해 보세요.
 - [숨은 편향 찾기](/prompt-snippets/detect-biases/)로 내 판단이 한쪽으로 기울지 않았는지 확인할 수 있습니다.
 
 ---

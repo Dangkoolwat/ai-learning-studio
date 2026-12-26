@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-multi-angle-expansion
-title: 여러 사고법으로 아이디어 확장하기
+title: 다각도 발상 · 아이디어 확장
 description: 문제를 비틀어 다시 정의하고, 다른 분야의 원리를 빌려와 뻔하지 않은 돌파구를 찾습니다. (다각도 사고 확장 / Multi-Angle Expansion)
 type: static-prompt
 source: Threads (@7goldpig7)
@@ -107,7 +107,7 @@ description: 문제 재정의와 이종 결합을 순차적으로 거쳐 구체�
 
 ## 함께 사용하면 좋은 프롬프트
 
-[여러 관점에서 다시 보기](/prompt-snippets/multiple-perspectives/) ➔ [여러 사고법으로 아이디어 확장하기](/prompt-snippets/multi-angle-expansion/) ➔ [내가 당연하다고 생각한 가정 찾기](/prompt-snippets/audit-assumptions/)
+[여러 관점에서 다시 보기](/prompt-snippets/multiple-perspectives/) ➔ [다각도 발상 · 아이디어 확장](/prompt-snippets/multi-angle-expansion/) ➔ [숨은 가정 찾기 (제1원리 사고)](/prompt-snippets/audit-assumptions/)
 
 ---
 

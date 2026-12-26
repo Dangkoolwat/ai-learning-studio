@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-reflect-myself
-title: AI에게 비친 내 생각과 결정 패턴
+title: 내 패턴 회고 · AI로 돌아보기
 description: 대화 내용을 바탕으로 내가 자주 보이는 생각과 결정 패턴을 한 걸음 떨어져 돌아보기
 type: static-prompt
 source: 자체제작
@@ -83,7 +83,7 @@ description: 최근 고민 중인 결정에 대해 간과하고 있는 시각 �
 
 ## 함께 사용하면 좋은 프롬프트
 
-[내 판단이 한쪽으로 치우쳤는지 확인](/prompt-snippets/detect-biases/) ➔ [상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/)
+[판단 편향 점검 · 치우침 찾기](/prompt-snippets/detect-biases/) ➔ [상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [경험을 나만의 자산으로 바꾸기](/prompt-snippets/experience-to-asset/)
 
 ---
 

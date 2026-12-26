@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-pasona-persuasion
-title: 파소나 법칙: 읽는 사람을 행동하게 만드는 글
+title: 파소나 법칙 · 행동 유도 글쓰기
 description: 소개글·안내문·제안서를 문제 공감부터 행동 유도까지 6단계 설득 흐름으로 재구성 (신 PASONA 법칙)
 type: static-prompt
 source: 신 PASONA 원전 · 神田昌典(간다 마사노리), 《稼ぐ言葉の法則》(ダイヤモンド社, 2016). 한국어판 《돈이 되는 말의 법칙》(2018). 일본 국립국회도서관 서지 ID 027081971. 프롬프트는 AI Learning Studio 작성.
@@ -132,12 +132,12 @@ description: 이미 쓴 안내문이나 제안서에서 빠진 설득 단계와 
 
 ## 함께 사용하면 좋은 프롬프트
 
-[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [파소나 법칙: 읽는 사람을 행동하게 만드는 글](/prompt-snippets/pasona-persuasion/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
+[상대방 입장에서 다시 보기](/prompt-snippets/change-perspective/) ➔ [파소나 법칙 · 행동 유도 글쓰기](/prompt-snippets/pasona-persuasion/) ➔ [글 다듬기](/prompt-snippets/refine-text/)
 
 ---
 
 ## 💡 AI 활용 TIP
 
 - AI에게 신 PASONA가 더 잘 맞는 이유: AI에게 단순히 "설득력 있게 써 줘" 또는 구 PASONA로 요청하면 "지금 놓치면 후회합니다!" 같은 과장된 광고 문구가 나오기 쉽습니다. 신 PASONA의 공감(Affinity)과 구체적 제안(Offer)을 명시하면 실무 제안서나 안내문에도 바로 쓸 수 있는 자연스러운 설득 문장이 나옵니다.
-- 30초 엘리베이터 피치 및 다른 공식과의 차이: [30초 엘리베이터 피치로 압축하기](/prompt-snippets/elevator-pitch/)는 30초 구두 브리핑에, [PREP 법칙](/prompt-snippets/prep-framework/)은 짧은 두괄식 보고·면접 답변에, [BAB 법칙](/prompt-snippets/bab-storytelling/)은 경험·변화 스토리텔링에, [SCQA 프레임워크](/prompt-snippets/scqa-framework/)는 논리적인 기획·보고 도입부에 적합합니다. 파소나 법칙은 독자가 글을 끝까지 읽고 신청·승인·회신 같은 실제 행동을 하도록 이끄는 상세 설득 구조에 가장 강합니다.
+- 30초 엘리베이터 피치 및 다른 공식과의 차이: [엘리베이터 피치 · 30초 압축](/prompt-snippets/elevator-pitch/)은 30초 구두 브리핑에, [PREP 법칙](/prompt-snippets/prep-framework/)은 짧은 두괄식 보고·면접 답변에, [BAB 법칙](/prompt-snippets/bab-storytelling/)은 경험·변화 스토리텔링에, [SCQA 프레임워크](/prompt-snippets/scqa-framework/)는 논리적인 기획·보고 도입부에 적합합니다. 파소나 법칙은 독자가 글을 끝까지 읽고 신청·승인·회신 같은 실제 행동을 하도록 이끄는 상세 설득 구조에 가장 강합니다.
 - N(한정) 단계 실무 응용법: 일반 업무 제안서나 공지글에서는 "선착순 10명" 같은 상업적 한정이 어색할 수 있습니다. 이럴 때는 "이런 팀에 특히 추천합니다"처럼 적합한 대상을 좁히거나, "이번 분기 일정에 반영하려면 금요일까지 검토가 필요합니다"처럼 시점과 이유를 제시하면 설득력이 높아집니다.

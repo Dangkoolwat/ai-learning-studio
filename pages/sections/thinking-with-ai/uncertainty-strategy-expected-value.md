@@ -50,7 +50,7 @@ description: 선택지의 승률·손익비·감당 가능한 손실을 비교�
 3. 지금 상태에서 가장 현명한 다음 행동 기준 1가지
 ```
 
-더 자세한 확률 갱신과 회고 표가 필요하면 [베이즈 업데이트 & 기댓값: 새 증거로 확률 고치기](/prompt-snippets/bayesian-expected-value/)와 [의사결정 일지](/prompt-snippets/decision-journal/)를 함께 활용해 보세요.
+더 자세한 확률 갱신과 회고 표가 필요하면 [베이즈·기댓값 · 확률 갱신](/prompt-snippets/bayesian-expected-value/)과 [의사결정 일지](/prompt-snippets/decision-journal/)를 함께 활용해 보세요.
 
 **생각의 원칙** · 좋은 결정은 결과가 좋았던 결정이 아니라 감당 가능한 손실 안에서 합리적인 확률과 근거로 고른 결정입니다.
 

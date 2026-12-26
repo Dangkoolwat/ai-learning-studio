@@ -51,7 +51,7 @@ description: 현재 판단과 확신도(%)를 적으면 근거의 강도와 내 
 3. 확신도를 그대로 유지하거나 낮추기 전에 지금 바로 확인해야 할 질문 2개
 ```
 
-한 줄 과신 점검과 3단계 범위 추정 프롬프트는 [확신도 보정: 내 확신 점검하기](/prompt-snippets/confidence-calibration/), 결정 순간의 근거와 확신도를 꾸준히 기록해 두려면 [의사결정 일지](/prompt-snippets/decision-journal/)도 함께 써 보세요.
+한 줄 과신 점검과 3단계 범위 추정 프롬프트는 [확신도 보정 · 내 확신 점검](/prompt-snippets/confidence-calibration/), 결정 순간의 근거와 확신도를 꾸준히 기록해 두려면 [의사결정 일지](/prompt-snippets/decision-journal/)도 함께 써 보세요.
 
 **생각의 원칙** · 확신의 크기보다 ‘내가 말한 확률과 실제 결과가 얼마나 맞는가’가 진짜 실력입니다.
 

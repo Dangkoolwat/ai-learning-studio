@@ -127,5 +127,5 @@ description: 기존 계획에 새 변경 조건을 넣었을 때 생기는 충�
 - 함께 쓰면 좋은 패턴:
   - [모호한 조건 짚어내기 · Specification Disambiguation](/prompt-patterns/specification-disambiguation/): 변경 요청 자체에 애매한 표현이 섞여 있다면 먼저 모호함을 푼 뒤 영향 시뮬레이션을 돌리는 순서가 정확합니다.
   - [다른 방법 비교하기 · Alternative Approaches](/prompt-patterns/alternative-approaches/): 시뮬레이션 결과 충돌이 너무 크다면 같은 목표를 더 적은 비용으로 이루는 다른 대안을 이어서 비교해 볼 수 있습니다.
-- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [그다음 영향까지 생각하기](/prompt-snippets/second-order-effect/) · [미리 실패했다고 생각해 보기](/prompt-snippets/pre-mortem/)
+- 바로 쓰는 실전 연결: 원리는 패턴 연습에서 익히고 실무에서 바로 복붙할 때는 프롬프트 한 스푼을 활용하세요. → [2차 효과 · 그다음 영향 보기](/prompt-snippets/second-order-effect/) · [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/)
 - 꼭 확인할 점: 실제 비용, 대관 규정, 계약 취소 수수료, 법적 고지 의무는 AI가 정확히 알 수 없습니다. 시뮬레이션에서 뽑힌 항목을 체크리스트로 삼아 실제 담당자나 공식 규정으로 꼭 확인하세요.

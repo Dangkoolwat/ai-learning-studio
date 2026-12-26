@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-hanlons-razor
-title: 악의 대신 오해·상황부터 확인하기 · 한론의 면도날
+title: 한론의 면도날 · 악의 대신 오해
 description: 상대가 일부러 그랬다고 단정하기 전에 실수, 오해, 상황 요인부터 점검하고 정중한 확인 질문을 만듭니다. (한론의 면도날 / Hanlon's Razor)
 type: static-prompt
 source: 개념 유래 · Robert J. Hanlon, Arthur Bloch 편저 《Murphy's Law Book Two》(1980). 유사 선행 표현 · Robert A. Heinlein, Logic of Empire (1941). 해설과 프롬프트는 AI Learning Studio 작성.
@@ -108,10 +108,10 @@ description: 상황 유형과 상대 관계를 선택하고 겪은 일을 붙여
 
 ## 함께 사용하면 좋은 프롬프트
 
-- [오컴의 면도날: 복잡한 가정·절차 덜어내기](/prompt-snippets/occams-razor/): 문제 원인을 복잡하게 엮기 전에 가장 적은 가정으로 설명되는 핵심 원인부터 추리고 싶을 때
+- [오컴의 면도날 · 가정 덜어내기](/prompt-snippets/occams-razor/): 문제 원인을 복잡하게 엮기 전에 가장 적은 가정으로 설명되는 핵심 원인부터 추리고 싶을 때
 - [사실·추측·질문으로 나누기](/prompt-snippets/facts-and-assumptions/): 감정이나 해석을 걷어내고 확인된 관찰과 질문만 따로 뽑아낼 때 함께 쓰세요.
-- [SBI 피드백 공식: 기분 상하지 않게 피드백하기](/prompt-snippets/sbi-feedback/): 확인 결과 실제로 업무 개선 요청이 필요할 때 사실과 영향을 차분히 전달하는 데 유용합니다.
-- [내 판단이 한쪽으로 치우쳤는지 확인](/prompt-snippets/detect-biases/): 내 생각이 한쪽 방향으로만 기울어 있지 않은지 점검해 보세요.
+- [SBI · 기분 안 상하는 피드백](/prompt-snippets/sbi-feedback/): 확인 결과 실제로 업무 개선 요청이 필요할 때 사실과 영향을 차분히 전달하는 데 유용합니다.
+- [판단 편향 점검 · 치우침 찾기](/prompt-snippets/detect-biases/): 내 생각이 한쪽 방향으로만 기울어 있지 않은지 점검해 보세요.
 
 ---
 

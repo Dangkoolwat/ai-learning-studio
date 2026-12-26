@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-metacognitive-loop
-title: 계획·점검·회고: 3단계 메타인지 체크
+title: 메타인지 루프 · 계획·점검·회고
 description: 작업 시작 전 계획, 진행 중 중간 점검, 완료 후 회고와 조정 3단계 질문으로 일과 학습의 방향을 바로잡습니다. (자기조절 학습 / Self-Regulation)
 type: static-prompt
 source: Barry J. Zimmerman(2002), Becoming a Self-Regulated Learner: An Overview, Theory Into Practice · Gregory Schraw & David Moshman(1995), Metacognitive Theories 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -83,7 +83,7 @@ description: 이번 주에 착각했던 판단, AI에 기대어 넘긴 순간, �
 
 ## 함께 사용하면 좋은 프롬프트
 
-[계획·점검·회고: 3단계 메타인지 체크](/prompt-snippets/metacognitive-loop/) ➔ [KPT 회고: 다음 행동 정하기](/prompt-snippets/kpt-retrospective/) ➔ [의사결정 일지: 판단 근거와 예상 결과 남기기](/prompt-snippets/decision-journal/)
+[메타인지 루프 · 계획·점검·회고](/prompt-snippets/metacognitive-loop/) ➔ [KPT 회고 · 다음 행동 정하기](/prompt-snippets/kpt-retrospective/) ➔ [의사결정 일지 · 판단 근거 기록](/prompt-snippets/decision-journal/)
 
 ---
 
