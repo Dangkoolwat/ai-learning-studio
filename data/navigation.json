@@ -813,6 +813,30 @@
           "group": "⚖️ 의사결정 & 비즈니스 전략"
         },
         {
+          "id": "prompt-snippets-blue-ocean-errc",
+          "label": "블루오션 ERRC 그리드",
+          "description": "업계가 당연하게 여기는 요소를 제거·감소·증가·창조 4칸으로 다시 짜 경쟁 대신 새 차별화안을 만듭니다. (블루오션 전략 · 김위찬·르네 마보안)",
+          "route": "/prompt-snippets/blue-ocean-errc/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-hwajaeng-mediation",
+          "label": "화쟁(和諍) 중재 분석 (원효대사)",
+          "description": "서로 맞서는 두 주장이 각각 참이 되는 조건과 숨은 기준 차이를 짚어 내고, 두 기준을 함께 살리는 상위 통합안을 찾습니다. (원효대사 화쟁(和諍) 사상)",
+          "route": "/prompt-snippets/hwajaeng-mediation/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-baduk-51-percent",
+          "label": "돌부처 이창호 9단 '51%와 두터움'",
+          "description": "한 방의 대박·완벽주의(100:0 난전) 대신 미세한 51% 우위와 실패 타격이 적은 두터운 수를 쌓아 이기는 전략으로 판을 다시 짭니다. (이창호 9단 바둑 철학)",
+          "route": "/prompt-snippets/baduk-51-percent/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-backward-planning",
           "label": "마감에서 거꾸로 계획하기",
           "description": "완성 조건부터 거슬러 올라가 필요한 준비와 오늘 시작할 일을 정합니다.",
@@ -956,6 +980,14 @@
           "description": "시작 전에 결과를 숫자로 예측하고 끝난 뒤 실제와 비교해, 빗나간 이유와 잘된 것·안 된 것·다음 행동 3줄 회고로 내 감각을 보정합니다. (예측 보정 · 성찰 회고 / Prediction & Reflection)",
           "route": "/prompt-snippets/prediction-gap-review/",
           "group": "🪞 회고 & 경험 자산화"
+        },
+        {
+          "id": "prompt-snippets-jingbirok-postmortem",
+          "label": "징비록(懲毖錄) 실패 회고 (류성룡)",
+          "description": "큰 실수나 실패 뒤 변명 대신 사실 기록, 나의 판단과 구조적 허점(懲), 재발 방지 장치(毖) 3단계로 정리해 같은 사고를 막습니다. (서애 류성룡 《징비록(懲毖錄)》)",
+          "route": "/prompt-snippets/jingbirok-postmortem/",
+          "group": "🪞 회고 & 경험 자산화",
+          "featured": true
         }
       ]
     },

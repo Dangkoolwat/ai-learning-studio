@@ -3705,6 +3705,58 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-blue-ocean-errc",
+      "title": "블루오션 ERRC 그리드",
+      "description": "업계가 당연하게 여기는 요소를 제거·감소·증가·창조 4칸으로 다시 짜 경쟁 대신 새 차별화안을 만듭니다. (블루오션 전략 · 김위찬·르네 마보안)",
+      "route": "/prompt-snippets/blue-ocean-errc/",
+      "source": "pages/sections/prompt-snippets/blue-ocean-errc.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 270,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-hwajaeng-mediation",
+      "title": "화쟁(和諍) 중재 분석 (원효대사)",
+      "description": "서로 맞서는 두 주장이 각각 참이 되는 조건과 숨은 기준 차이를 짚어 내고, 두 기준을 함께 살리는 상위 통합안을 찾습니다. (원효대사 화쟁(和諍) 사상)",
+      "route": "/prompt-snippets/hwajaeng-mediation/",
+      "source": "pages/sections/prompt-snippets/hwajaeng-mediation.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 271,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-baduk-51-percent",
+      "title": "돌부처 이창호 9단 '51%와 두터움'",
+      "description": "한 방의 대박·완벽주의(100:0 난전) 대신 미세한 51% 우위와 실패 타격이 적은 두터운 수를 쌓아 이기는 전략으로 판을 다시 짭니다. (이창호 9단 바둑 철학)",
+      "route": "/prompt-snippets/baduk-51-percent/",
+      "source": "pages/sections/prompt-snippets/baduk-51-percent.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 272,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-jingbirok-postmortem",
+      "title": "징비록(懲毖錄) 실패 회고 (류성룡)",
+      "description": "큰 실수나 실패 뒤 변명 대신 사실 기록, 나의 판단과 구조적 허점(懲), 재발 방지 장치(毖) 3단계로 정리해 같은 사고를 막습니다. (서애 류성룡 《징비록(懲毖錄)》)",
+      "route": "/prompt-snippets/jingbirok-postmortem/",
+      "source": "pages/sections/prompt-snippets/jingbirok-postmortem.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 273,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }
