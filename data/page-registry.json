@@ -3629,6 +3629,19 @@
       "lang": "ko"
     },
     {
+      "id": "writing-masters-sejong-hunminjeongeum",
+      "title": "세종대왕과 훈민정음: 쉬운 글쓰기",
+      "description": "훈민정음의 창제 취지에서 출발해 읽는 사람이 이해하고 스스로 행동할 수 있는 글을 연습합니다.",
+      "route": "/writing-masters/sejong-hunminjeongeum/",
+      "source": "pages/sections/writing-masters/sejong-hunminjeongeum.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 269,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "prompt-snippets-frame-reversal-reply",
       "title": "프레임 역전 응수 (사명대사)",
       "description": "상대가 씌운 불리한 전제에 끌려가지 않고 전제 걷어내기-기준 세우기-실리 제안 3단계로 품격 있게 응수하는 초안을 작성합니다.",

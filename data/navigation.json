@@ -1878,6 +1878,13 @@
           "group": "🌍 해외 거장 · 구조와 장면"
         },
         {
+          "id": "writing-masters-sejong-hunminjeongeum",
+          "label": "세종대왕과 훈민정음: 쉬운 글쓰기",
+          "description": "훈민정음의 창제 취지에서 출발해 읽는 사람이 이해하고 스스로 행동할 수 있는 글을 연습합니다.",
+          "route": "/writing-masters/sejong-hunminjeongeum/",
+          "group": "📜 선조 · 고전의 지혜"
+        },
+        {
           "id": "writing-masters-joseon-letter-debate",
           "label": "조선 선비들의 서간 논변: 질문과 반례 검증",
           "description": "16세기 선비들의 편지 논변처럼 집요한 질문과 반례 검증으로 AI 초안의 허점과 환각을 걸러 냅니다.",
