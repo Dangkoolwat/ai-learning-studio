@@ -42,3 +42,10 @@
 - `data/navigation.json`: `🪞 회고 & 경험 자산화` 그룹(`prediction-gap-review` 직후)에 추가 (`featured: true`)
 - `data/page-registry.json`: `order: 273` 등록 및 제목·설명문 동기화
 - `docs/prompt-snippets-kr-cn-techniques.md`: 징비록 항목 및 P4 진행 현황 표 완료 처리
+
+## 기승전결(起承轉結) 4단 구성 추가
+- `pages/sections/prompt-snippets/gi-seung-jeon-gyeol.md` (신규): `static-prompt` 유형, 당나라 한시 절구(絶句)·맹호연 《춘효(春曉)》 유래와 '기-승-승-결' 실패 진단, PREP·SCQA·피라미드 원칙과 용도 비교 반영
+- `assets/images/prompt-snippets/gi-seung-jeon-gyeol/concept.webp` (신규): Pillow + `AppleSDGothicNeo.ttc`로 정밀 렌더링 (51.9KB, `전(轉)` 카드 강조)
+- `data/navigation.json`: `📣 말하기 · 설득 · 응수` 그룹(`frame-reversal-reply` 직후)에 추가 (`featured: true`)
+- `data/page-registry.json`: `order: 274` 등록 및 제목·설명문 동기화
+- `docs/prompt-snippets-kr-cn-techniques.md`: 기승전결 항목 완료 처리

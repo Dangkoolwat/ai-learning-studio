@@ -352,6 +352,14 @@
           "group": "📣 말하기 · 설득 · 응수"
         },
         {
+          "id": "prompt-snippets-gi-seung-jeon-gyeol",
+          "label": "기승전결(起承轉結) 4단 구성",
+          "description": "흔히 쓰지만 제대로 하기는 어려운 기승전결(起承轉結)에서 특히 핵심인 '전(轉)' 전환점을 의도적으로 설계해 끝까지 읽히는 글과 발표를 만듭니다.",
+          "route": "/prompt-snippets/gi-seung-jeon-gyeol/",
+          "group": "📣 말하기 · 설득 · 응수",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-review-answers",
           "label": "AI 답변 검토하기",
           "description": "AI가 작성한 내용의 논리적 오류나 누락 확인",
