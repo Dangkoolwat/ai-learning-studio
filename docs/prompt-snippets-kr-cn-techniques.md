@@ -2,6 +2,7 @@
 
 작성일: 2026-12-27
 상태: 후보 선정 완료, 페이지 작성 전 (모든 항목 미착수)
+관련 문서: [thinking-with-ai-eastern-ideas.md](thinking-with-ai-eastern-ideas.md) (AI와 함께 생각하기 동양 사고법 아이디어, 확장 후보와 출처 검증 메모)
 
 ## 배경
 
