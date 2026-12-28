@@ -1955,6 +1955,13 @@
           "group": "📜 선조 · 고전의 지혜"
         },
         {
+          "id": "writing-masters-park-jiwon-observation",
+          "label": "연암 박지원: 상투어를 관찰의 장면으로",
+          "description": "뻔한 표현을 살피고 직접 보고 들은 사실을 바탕으로 생생한 문장을 쓰는 연습을 합니다.",
+          "route": "/writing-masters/park-jiwon-observation/",
+          "group": "📜 선조 · 고전의 지혜"
+        },
+        {
           "id": "writing-masters-lee-deokmu-imokgusimseo",
           "label": "이덕무: 이목구심서(耳目口心書)와 초미세 메모",
           "description": "귀·눈·입·마음으로 포착한 사소한 일상을 즉시 메모해 AI가 흉내 낼 수 없는 나만의 디테일을 심습니다.",

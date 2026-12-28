@@ -66,6 +66,7 @@
   - slug 제안: `beopgo-changsin`
   - 그룹: `💡 발상 전환 & 아이디어`
   - 핵심: 지켜야 할 본질과 관성 형식을 분리하고 본질을 살린 새 버전을 설계한다.
+  - 참고: [연암 박지원 글쓰기 편](/writing-masters/park-jiwon-observation/)은 상투어와 관찰을 다루며, 이 리뉴얼 분석 기획은 별도 미완성 항목이다.
   - 담당/날짜:
 - [ ] 세종 공법(貢法) 여론조사·시범 검증
   - slug 제안: `gongbeop-pilot-check`

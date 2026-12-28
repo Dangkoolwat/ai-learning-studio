@@ -3785,6 +3785,19 @@
       "lang": "ko"
     },
     {
+      "id": "writing-masters-park-jiwon-observation",
+      "title": "연암 박지원: 상투어를 관찰의 장면으로",
+      "description": "뻔한 표현을 살피고 직접 보고 들은 사실을 바탕으로 생생한 문장을 쓰는 연습을 합니다.",
+      "route": "/writing-masters/park-jiwon-observation/",
+      "source": "pages/sections/writing-masters/park-jiwon-observation.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 275,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "prompt-snippets-gi-seung-jeon-gyeol",
       "title": "기승전결(起承轉結) 4단 구성",
       "description": "흔히 쓰지만 제대로 하기는 어려운 기승전결(起承轉結)에서 특히 핵심인 '전(轉)' 전환점을 의도적으로 설계해 끝까지 읽히는 글과 발표를 만듭니다.",
