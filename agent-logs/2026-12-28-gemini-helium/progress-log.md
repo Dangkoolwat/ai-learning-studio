@@ -43,3 +43,32 @@
 - `docs/prompt-page-guidelines.md`: 4절에 프롬프트 내부 `[핵심 원리]`·`[작성 규칙]` 명시 원칙(의무) 추가
 - `docs/prompt-snippets-kr-cn-techniques.md`: 이근 교수 항목 `[x]` 체크
 - `optimize_images.py --replace` 실행 중 함께 변환된 `assets/images/og-cover.png`는 `core/build_pipeline.py:490` 참조 보호를 위해 즉시 원상 복구 (`og-cover.webp` 삭제)
+
+## 1차 배치(10개 페이지 · 38개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `hwajaeng-mediation`, `jingbirok-postmortem`, `baduk-51-percent`, `anseol-research-analysis`, `frame-reversal-reply`, `saganwon-red-teaming`, `gi-seung-jeon-gyeol`, `change-level`, `scamper`, `detect-biases`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 38/38 (100%), 명시적 규칙 헤더 37/38 (`gi-seung-jeon-gyeol` 4번은 번호 목록 1~3으로 구성됨)
+
+## 2차 배치(10개 페이지 · 30개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `lollapalooza-check`, `hammer-bias`, `follow-incentives`, `negative-capability`, `janusian-thinking`, `antifragile-barbell`, `circle-of-competence`, `margin-of-safety`, `outside-view-baserate`, `bayesian-expected-value`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 30/30 (100%), 명시적 규칙 헤더 30/30 (100%)
+- 누적 완료: **22 / 106개 페이지**
+
+## 3차 배치(10개 페이지 · 31개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `hanlons-razor`, `occams-razor`, `steelman`, `self-distancing`, `semantic-tree`, `thought-experiment`, `leverage-points`, `fixes-that-fail`, `power-law-focus`, `question-substitution`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 31/31 (100%), 명시적 규칙 헤더 31/31 (100%)
+- 누적 완료: **32 / 106개 페이지**
+
+## 4차 배치(10개 페이지 · 39개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `blue-ocean-errc`, `dynamic-swot`, `porters-five-forces`, `value-chain-analysis`, `bcg-resource-matrix`, `pyramid-principle`, `scqa-framework`, `mece-breakdown`, `pasona-persuasion`, `fishbone-root-cause`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 39/39 (100%), 명시적 규칙 헤더 39/39 (100%)
+- 누적 완료: **42 / 106개 페이지**
+
+## 5차 배치(10개 페이지 · 40개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `five-whys`, `affinity-diagram`, `mandalart`, `woop-if-then`, `grow-coaching`, `sky-rain-umbrella`, `kpt-retrospective`, `eisenhower-matrix`, `hypothesis-driven`, `iceberg-model`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 40/40 (100%), 명시적 규칙 헤더 40/40 (100%)
+- 누적 완료: **52 / 106개 페이지**
