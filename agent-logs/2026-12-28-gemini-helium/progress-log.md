@@ -72,3 +72,44 @@
 - 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
 - 커버리지: `[핵심 원리]` 40/40 (100%), 명시적 규칙 헤더 40/40 (100%)
 - 누적 완료: **52 / 106개 페이지**
+
+## 6차 배치(10개 페이지 · 32개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `ai-delegation-matrix`, `ai-sycophancy-check`, `anchoring-reset`, `ask-better`, `audit-assumptions`, `bab-storytelling`, `backward-planning`, `beginners-mind`, `change-perspective`, `compare-analyze`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 32/32 (100%), 명시적 규칙 헤더 32/32 (100%)
+- 누적 완료: **62 / 106개 페이지**
+
+## 7차 배치(10개 페이지 · 34개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `confidence-calibration`, `continue-work`, `cross-check-docs`, `decision-journal`, `diagnose-first`, `effective-feedback`, `elevator-pitch`, `evaluate-tradeoff`, `experience-to-asset`, `explanatory-depth-check`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 34/34 (100%), 명시적 규칙 헤더 34/34 (100%)
+- 누적 완료: **72 / 106개 페이지**
+
+## 8차 배치(10개 페이지 · 34개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `facts-and-assumptions`, `feedback-loops`, `find-missing`, `find-problem`, `format-clearly`, `framing-flip`, `gap-analysis`, `get-ideas`, `habit-design`, `improve-results`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 34/34 (100%), 명시적 규칙 헤더 34/34 (100%)
+- 누적 완료: **82 / 106개 페이지**
+
+## 9차 배치(10개 페이지 · 31개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `lateral-thinking`, `learning-goal`, `listen-opposing`, `metacognitive-loop`, `multi-angle-expansion`, `multiple-perspectives`, `pareto-priority`, `personal-okr`, `positive-no`, `pre-mortem`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 31/31 (100%), 명시적 규칙 헤더 31/31 (100%)
+- 누적 완료: **92 / 106개 페이지**
+
+## 10차 배치(10개 페이지 · 35개 프롬프트) `[핵심 원리]`·`[작성 규칙]` 보강 완료
+- 대상: `prediction-gap-review`, `prep-framework`, `reduce-hallucination`, `refine-text`, `reflect-myself`, `research-briefing`, `reuse-content`, `review-answers`, `sbi-feedback`, `second-order-effect`
+- 검증: `python3 scripts/build.py` (exit code 0, Pages 292, Assets 143, Routes 292), `python3 scripts/audit_prompts.py` (exit code 0, 경고 0건)
+- 커버리지: `[핵심 원리]` 35/35 (100%), 명시적 규칙 헤더 35/35 (100%)
+- 누적 완료: **102 / 106개 페이지**
+
+## 11차 마무리(4개 페이지 · 14개 프롬프트 + `gi-seung-jeon-gyeol` 4번 라벨) 완료
+- 대상: `smart-goals`, `star-framework`, `summarize-core`, `think-refine-validate`, `gi-seung-jeon-gyeol`(4번 `[작성 규칙]` 라벨 통일)
+- 전체 전수 검증 결과:
+  - `TOTAL PAGES`: **106 / 106**
+  - `TOTAL PROMPT BLOCKS`: **368**
+  - `PRINCIPLE COVERAGE`: **368 / 368 (100.0%)**
+  - `RULES COVERAGE`: **368 / 368 (100.0%)**
+  - `MISSING ITEMS`: **0**
+- `python3 scripts/build.py`: exit code `0` (Pages: 292, Assets: 143, Routes: 292)
+- `python3 scripts/audit_prompts.py`: exit code `0` (경고 0건)
