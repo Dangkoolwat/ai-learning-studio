@@ -21,7 +21,7 @@
 | [ ] | [만다라트 64칸](../pages/sections/prompt-snippets/mandalart.md) | 9×9 목표 지도. 중심 목표 → 8개 영역 → 영역별 8개 행동으로 펼쳐지는 과정. |
 | [ ] | [아이젠하워 · 긴급·중요 분류](../pages/sections/prompt-snippets/eisenhower-matrix.md) | 긴급도와 중요도를 축으로 한 4사분면. 각 칸에 생활 속 할 일 한 가지. |
 | [ ] | [AI 위임 · 맡길 일·할 일 분리](../pages/sections/prompt-snippets/ai-delegation-matrix.md) | 핵심 역량 여부와 실수 파급력을 축으로 한 4사분면. 직접 연습·먼저 생각·위임·위임 후 검증을 구분. |
-| [ ] | [BCG 매트릭스 · 시간·자원 배분](../pages/sections/prompt-snippets/bcg-resource-matrix.md) | 스타·젖소·물음표·개의 축과 개인 활동에 적용한 가상 사례를 담은 4사분면. |
+| [ ] | [BCG 매트릭스 · 시간·자원 배분](../pages/sections/prompt-snippets/bcg-resource-matrix.md) | 기업 원형과 개인 응용의 두 축·가상 사례를 각각 4사분면으로 제작. 프롬프트 복사 기능 확인 대기. |
 | [ ] | [동적 SWOT · 전략(TOWS)](../pages/sections/prompt-snippets/dynamic-swot.md) | 강점·약점과 기회·위협을 교차해 SO·WO·ST·WT 전략을 만드는 매트릭스. |
 | [ ] | [포터 5요인 · 산업 수익 구조](../pages/sections/prompt-snippets/porters-five-forces.md) | 가운데 산업과 기존 경쟁자·신규 진입자·대체재·공급자·구매자의 관계도. |
 | [ ] | [피라미드 원칙 보고](../pages/sections/prompt-snippets/pyramid-principle.md) | 결론, 주요 근거, 자료와 사례가 연결되는 피라미드. |

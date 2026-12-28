@@ -3785,6 +3785,19 @@
       "lang": "ko"
     },
     {
+      "id": "writing-masters-montaigne-thinking-essays",
+      "title": "몽테뉴: 질문하며 생각을 살피는 글쓰기",
+      "description": "섣불리 결론을 정하기보다 경험과 질문을 따라 내 생각을 살피고 우리말로 정리합니다.",
+      "route": "/writing-masters/montaigne-thinking-essays/",
+      "source": "pages/sections/writing-masters/montaigne-thinking-essays.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 276,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "writing-masters-park-jiwon-observation",
       "title": "연암 박지원: 상투어를 관찰의 장면으로",
       "description": "뻔한 표현을 살피고 직접 보고 들은 사실을 바탕으로 생생한 문장을 쓰는 연습을 합니다.",
