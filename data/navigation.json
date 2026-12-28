@@ -799,6 +799,13 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-catch-up-strategy",
+          "label": "추격·도약의 세 가지 경로",
+          "description": "선발자의 길을 따라가기, 중간 단계를 건너뛰기, 새 길을 개척하기 가운데 지금 상황에 맞는 추격 전략을 고르고 첫 검증 실험을 설계합니다.",
+          "route": "/prompt-snippets/catch-up-strategy/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략"
+        },
+        {
           "id": "prompt-snippets-dynamic-swot",
           "label": "동적 SWOT · 전략 (TOWS)",
           "description": "단순 장단점 나열에서 끝내지 않고 내부 강약점과 외부 기회·위협을 교차해 공격·보완·방어·철수 실행안을 뽑아냅니다. (동적 SWOT · TOWS 매트릭스)",
