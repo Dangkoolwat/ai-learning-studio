@@ -2316,6 +2316,19 @@
       "lang": "ko"
     },
     {
+      "id": "prompt-snippets-tanker-bypass",
+      "title": "‘해봤어?’ 병목 우회 (정주영)",
+      "description": "정면 돌파가 막혔을 때 치명적인 병목 1개를 찾고, 다른 분야의 놀고 있는 자산으로 우회해 작은 실험으로 뚫어내는 사고법입니다.",
+      "route": "/prompt-snippets/tanker-bypass/",
+      "source": "pages/sections/prompt-snippets/tanker-bypass.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 163,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "thinking-with-ai-metacognition",
       "title": "메타인지 · 내 생각을 바라보는 힘",
       "description": "AI의 매끄러운 답변 앞에서 안다는 착각을 깨고 내가 진짜 이해했는지 점검하는 메타인지 사고법을 익힙니다.",

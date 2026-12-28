@@ -807,6 +807,14 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-tanker-bypass",
+          "label": "‘해봤어?’ 병목 우회 (정주영)",
+          "description": "정면 돌파가 막혔을 때 치명적인 병목 1개를 찾고, 다른 분야의 놀고 있는 자산으로 우회해 작은 실험으로 뚫어내는 사고법입니다.",
+          "route": "/prompt-snippets/tanker-bypass/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "featured": true
+        },
+        {
           "id": "prompt-snippets-dynamic-swot",
           "label": "동적 SWOT · 전략 (TOWS)",
           "description": "단순 장단점 나열에서 끝내지 않고 내부 강약점과 외부 기회·위협을 교차해 공격·보완·방어·철수 실행안을 뽑아냅니다. (동적 SWOT · TOWS 매트릭스)",

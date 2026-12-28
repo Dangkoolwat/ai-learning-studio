@@ -29,3 +29,17 @@
 - `python3 scripts/build.py`: exit code `0` (Pages: 291, Assets: 141, Routes: 291)
 - `python3 scripts/audit_prompts.py`: exit code `0` (경고 0건, 291개 마크다운 페이지·131개 이미지 에셋 통과)
 - 미수정: 공통 템플릿·CSS·JS (최종 단계에서 `page-registry.json`, `navigation.json` 제목·`featured` 동기화 반영)
+
+## 추가 작업: ‘해봤어?’ 병목 우회 (정주영) 신규 페이지 생성
+- 신규 파일: `pages/sections/prompt-snippets/tanker-bypass.md` (`type: static-prompt`, `registry_id: prompt-snippets-tanker-bypass`)
+- 메타데이터 동기화: `data/page-registry.json` (`order: 163`), `data/navigation.json` (`프롬프트 한 스푼` → `⚖️ 의사결정 & 비즈니스 전략`, `"featured": true`)
+- 사실 확인: `워터바야호` → `워터베이호(Clear Water Bay)` 정정, 22만 6,000톤급(길이 322m·폭 45m·높이 27m), 1984년 서산 A지구 마지막 270m, 초속 8m 급류, 45개월 → 9개월, 약 280억 원 절감, “해봤어?” 세부 어록은 회고·구술 전승으로 구분 표기
+- 구성: `---` 독립 카드 분리(서산 간척지 스토리, 3원리 비교표, AI 시대 일상 예제 표, 균형 잡힌 주의점, 언제 사용할까, 대표 프롬프트 2종, 추가 프롬프트 2종, 함께 쓰면 좋은 프롬프트, `💡 AI 활용 TIP`)
+
+## 추가 작업: 개념도 2종 제작·WebP 최적화·삽입 + 가이드 업데이트
+- `assets/images/prompt-snippets/tanker-bypass/concept.webp` (39.2KB): 정면 돌파(초속 8m 급류) vs 병목 우회(유조선 공법) 2단 비교 도해
+- `assets/images/prompt-snippets/catch-up-strategy/concept.webp` (46.9KB): 경로추종 · 경로생략 · 경로창출 3카드 도해
+- `tanker-bypass.md`: 직접 인용문 서술형 수정, 참고 문구 겸손하게 완화, 프롬프트 4종 `[핵심 원리]`·`[작성 규칙]` 보강
+- `docs/prompt-page-guidelines.md`: 4절에 프롬프트 내부 `[핵심 원리]`·`[작성 규칙]` 명시 원칙(의무) 추가
+- `docs/prompt-snippets-kr-cn-techniques.md`: 이근 교수 항목 `[x]` 체크
+- `optimize_images.py --replace` 실행 중 함께 변환된 `assets/images/og-cover.png`는 `core/build_pipeline.py:490` 참조 보호를 위해 즉시 원상 복구 (`og-cover.webp` 삭제)
