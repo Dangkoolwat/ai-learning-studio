@@ -808,7 +808,7 @@
         },
         {
           "id": "prompt-snippets-tanker-bypass",
-          "label": "‘해봤어?’ 병목 우회 (정주영)",
+          "label": "‘해봤어?’ 유조선 공법 (정주영)",
           "description": "정면 돌파가 막혔을 때 치명적인 병목 1개를 찾고, 다른 분야의 놀고 있는 자산으로 우회해 작은 실험으로 뚫어내는 사고법입니다.",
           "route": "/prompt-snippets/tanker-bypass/",
           "group": "⚖️ 의사결정 & 비즈니스 전략",
