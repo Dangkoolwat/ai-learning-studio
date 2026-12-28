@@ -113,3 +113,11 @@
   - `MISSING ITEMS`: **0**
 - `python3 scripts/build.py`: exit code `0` (Pages: 292, Assets: 143, Routes: 292)
 - `python3 scripts/audit_prompts.py`: exit code `0` (경고 0건)
+
+## 추가 점검: `거장에게 배우는 글쓰기 원칙` (18개 페이지 · 39개 프롬프트)
+- 전체 검토 결과: 대부분 구체적 규칙·금지 사항·출력 기준이 이미 잘 들어가 있어 일괄 보강 불필요
+- 실익 있는 2곳만 다듬음:
+  - `pages/sections/writing-masters/sejong-hunminjeongeum.md` 2번 (`[핵심 원리]` + `[작성 규칙]` 3각도 질문 명시)
+  - `pages/sections/writing-masters/kim-jeonghui-debate-letter.md` 2번 (‘지음의 편지’ `[핵심 원리]` 1줄 추가)
+- `python3 scripts/build.py`: exit code `0` (Pages: 292, Assets: 143, Routes: 292)
+- `python3 scripts/audit_prompts.py`: exit code `0` (경고 0건)
