@@ -3,7 +3,7 @@ registry_id: writing-masters-eunyu-writing-frontline
 title: 은유 작가: 글쓰기의 최전선
 description: 거창한 주장이나 남의 말 대신 내가 겪은 경험에서 글을 시작하도록 초안을 점검합니다.
 type: static-prompt
-source: 은유, 《글쓰기의 최전선》(메멘토, 2015 / 2022 개정판). 책이 강조한 글쓰기 태도를 AI Learning Studio가 초안 점검 기준으로 재구성했으며, 원문 인용은 없습니다. 정확한 내용은 원전과 정식 출간본을 확인하세요.
+source: 은유, 《글쓰기의 최전선》(메멘토, 2015 / 2022 개정판). 책이 강조한 글쓰기 원칙을 AI Learning Studio가 초안 점검 기준으로 재구성했으며, 원문 인용은 없습니다. 정확한 내용은 원전과 정식 출간본을 확인하세요.
 ---
 
 # 은유 작가는 어떤 작가인가요?

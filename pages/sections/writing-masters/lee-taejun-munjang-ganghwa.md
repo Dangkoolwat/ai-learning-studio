@@ -3,7 +3,7 @@ registry_id: writing-masters-lee-taejun-munjang-ganghwa
 title: 이태준: 문장강화(文章講話)
 description: 소리 내어 읽었을 때 막히는 곳을 찾고 꼭 필요한 낱말만 남겨 문장을 매끄럽게 다듬습니다.
 type: static-prompt
-source: 이태준(李泰俊), 《문장강화》(文章講話, 1940). 책의 핵심 태도를 AI Learning Studio가 글쓰기 점검 기준으로 재구성했으며, 원문 인용은 없습니다. 정확한 내용은 원전과 정식 출간본을 확인하세요.
+source: 이태준(李泰俊), 《문장강화》(文章講話, 1940). 책의 핵심 원칙을 AI Learning Studio가 글쓰기 점검 기준으로 재구성했으며, 원문 인용은 없습니다. 정확한 내용은 원전과 정식 출간본을 확인하세요.
 ---
 
 # 이태준은 어떤 작가인가요?
