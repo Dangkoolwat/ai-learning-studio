@@ -711,6 +711,13 @@
           "group": "💡 발상 전환 & 아이디어"
         },
         {
+          "id": "prompt-snippets-beopgo-changsin",
+          "label": "법고창신(法古創新).기존방식개선(박지원)",
+          "description": "익숙한 수업이나 일하는 방식에서 좋은 점은 살리고 불편한 점은 새롭게 바꿔 봅니다.",
+          "route": "/prompt-snippets/beopgo-changsin/",
+          "group": "💡 발상 전환 & 아이디어"
+        },
+        {
           "id": "prompt-snippets-janusian-thinking",
           "label": "야누스 사고 · 상반된 생각 품기",
           "description": "서로 반대되는 두 생각 중 하나를 성급히 고르지 않고 둘 다 참이라고 놓아 양쪽을 함께 만족시키는 제3의 해결책을 찾습니다. (야누스적 사고 / Janusian Thinking)",

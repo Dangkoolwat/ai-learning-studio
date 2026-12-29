@@ -3811,6 +3811,19 @@
       "lang": "ko"
     },
     {
+      "id": "prompt-snippets-beopgo-changsin",
+      "title": "법고창신(法古創新).기존방식개선(박지원)",
+      "description": "익숙한 수업이나 일하는 방식에서 좋은 점은 살리고 불편한 점은 새롭게 바꿔 봅니다.",
+      "route": "/prompt-snippets/beopgo-changsin/",
+      "source": "pages/sections/prompt-snippets/beopgo-changsin.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 278,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "prompt-snippets-gi-seung-jeon-gyeol",
       "title": "기승전결(起承轉結) 4단 구성",
       "description": "흔히 쓰지만 제대로 하기는 어려운 기승전결(起承轉結)에서 특히 핵심인 '전(轉)' 전환점을 의도적으로 설계해 끝까지 읽히는 글과 발표를 만듭니다.",
