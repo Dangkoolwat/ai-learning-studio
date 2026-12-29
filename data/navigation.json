@@ -296,7 +296,7 @@
         {
           "id": "prompt-snippets-pyramid-principle",
           "label": "피라미드 원칙 보고 (바바라 민토)",
-          "description": "긴 보고서·제안서·발표 자료를 결론 선행, 상위 요약, 3~4개 논리 기둥 구조로 정리합니다. (피라미드 원칙 / Pyramid Principle)",
+          "description": "보고서나 발표에서 결론을 먼저 말하고, 그 이유와 뒷받침하는 자료를 차례로 정리합니다. (피라미드 원칙 / Pyramid Principle)",
           "route": "/prompt-snippets/pyramid-principle/",
           "group": "📣 말하기 · 설득 · 응수",
           "featured": true
@@ -824,7 +824,7 @@
         {
           "id": "prompt-snippets-dynamic-swot",
           "label": "동적 SWOT · 전략 (TOWS)",
-          "description": "단순 장단점 나열에서 끝내지 않고 내부 강약점과 외부 기회·위협을 교차해 공격·보완·방어·철수 실행안을 뽑아냅니다. (동적 SWOT · TOWS 매트릭스)",
+          "description": "내 강점·약점과 바깥의 기회·위협을 함께 살펴보고 상황에 맞는 행동을 정합니다. (동적 SWOT · TOWS 매트릭스)",
           "route": "/prompt-snippets/dynamic-swot/",
           "group": "⚖️ 의사결정 & 비즈니스 전략",
           "featured": true
@@ -832,7 +832,7 @@
         {
           "id": "prompt-snippets-porters-five-forces",
           "label": "포터 5요인 · 산업 수익 구조",
-          "description": "기존 경쟁자뿐 아니라 공급자·구매자 협상력, 대체재, 신규 진입 장벽 5가지 힘으로 사업과 기획의 수익성 구조를 점검합니다. (포터의 5가지 경쟁 요인 / Porter's Five Forces)",
+          "description": "기존 경쟁자뿐 아니라 공급자·구매자 협상력, 대체재, 신규 진입 위협 5가지 힘으로 사업과 기획의 수익성 구조를 점검합니다. (포터의 5가지 경쟁 요인 / Porter's Five Forces)",
           "route": "/prompt-snippets/porters-five-forces/",
           "group": "⚖️ 의사결정 & 비즈니스 전략"
         },

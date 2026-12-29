@@ -1,7 +1,8 @@
 # 프롬프트 한 스푼 · 개념도 및 인포그래픽 제작 체크리스트
 
 > **작성일:** 2026-12-27\
-> **상태:** 후보 정리 및 첫 시안 반영 중. 피시본·만다라트·AI 위임 그림을 페이지에 넣고 모바일 화면을 확인함. 복사 기능의 실제 동작은 미확인.\
+> **최종 업데이트:** 2026-12-29\
+> **상태:** 총 11개 페이지(이미지 13장)에 개념도 반영됨. 체크리스트 내 1순위 4개(피시본·만다라트·AI 위임·BCG)는 반영 완료(프롬프트 복사 등 최종 검증 대기), 체크리스트 외 7개 페이지 추가 반영, `하늘·비·우산` 이미지는 파일만 로컬에 있고 본문 미연결 상태.\
 > **목적:** 프롬프트에 담긴 기법을 글과 그림으로 이해한 뒤 자신의 상황에 맞게 활용할 수 있도록 돕기.
 
 ## 이 문서를 사용하는 방법
@@ -11,20 +12,20 @@
 - 첫 시안은 **피시본, 만다라트, AI 위임 매트릭스**를 추천합니다. 원인도·격자·사분면을 각각 시험하며 그림의 정보량과 읽기 쉬운 글자 크기를 정합니다.
 - 첫 시안 진행: 세 페이지에 개념도를 반영하고 390px 모바일 화면을 확인했습니다. 만다라트에는 오타니 사례를 설명하는 별도 그림도 추가했습니다. 프롬프트 복사 기능의 실제 동작은 아직 확인하지 않아 항목은 미완료로 남깁니다.
 - 한 장에 모든 설명을 넣기보다 구조와 관계를 우선 보여 줍니다. 글과 이미지가 서로 보완하도록 기존 예시와 연결합니다.
-- 기준일에 `prompt-snippets` 상세 페이지 99개에서 이미지 참조를 찾지 못했습니다. 이후 작업 전에는 현재 파일 상태를 다시 확인합니다.
+- 2026-12-29 기준 `pages/sections/prompt-snippets/`(총 107개 문서) 중 **11개 페이지에 이미지 13장**이 연결되어 있으며, `sky-rain-umbrella/concept.webp` 1장은 로컬 미추적·본문 미연결 상태입니다. 이후 작업 전에는 현재 파일 상태를 다시 확인합니다.
 
 ## 1순위 · 구조가 핵심인 개념
 
 | 완료 | 페이지 | 추천 형태와 표현할 내용 |
 | --- | --- | --- |
-| [ ] | [피시본 · 원인 펼치기](../pages/sections/prompt-snippets/fishbone-root-cause.md) | 생선뼈 원인도. 문제를 오른쪽에 놓고 사람·도구·정보·절차·환경의 원인 후보를 갈래로 표시. 5M1E의 여섯 범주와 다섯 갈래 간소화의 차이를 본문에 설명. |
-| [ ] | [만다라트 64칸](../pages/sections/prompt-snippets/mandalart.md) | 9×9 목표 지도. 중심 목표 → 8개 영역 → 영역별 8개 행동으로 펼쳐지는 과정. |
-| [ ] | [아이젠하워 · 긴급·중요 분류](../pages/sections/prompt-snippets/eisenhower-matrix.md) | 긴급도와 중요도를 축으로 한 4사분면. 각 칸에 생활 속 할 일 한 가지. |
-| [ ] | [AI 위임 · 맡길 일·할 일 분리](../pages/sections/prompt-snippets/ai-delegation-matrix.md) | 핵심 역량 여부와 실수 파급력을 축으로 한 4사분면. 직접 연습·먼저 생각·위임·위임 후 검증을 구분. |
-| [ ] | [BCG 매트릭스 · 시간·자원 배분](../pages/sections/prompt-snippets/bcg-resource-matrix.md) | 기업 원형과 개인 응용의 두 축·가상 사례를 각각 4사분면으로 제작. 프롬프트 복사 기능 확인 대기. |
-| [ ] | [동적 SWOT · 전략(TOWS)](../pages/sections/prompt-snippets/dynamic-swot.md) | 강점·약점과 기회·위협을 교차해 SO·WO·ST·WT 전략을 만드는 매트릭스. |
-| [ ] | [포터 5요인 · 산업 수익 구조](../pages/sections/prompt-snippets/porters-five-forces.md) | 가운데 산업과 기존 경쟁자·신규 진입자·대체재·공급자·구매자의 관계도. |
-| [ ] | [피라미드 원칙 보고](../pages/sections/prompt-snippets/pyramid-principle.md) | 결론, 주요 근거, 자료와 사례가 연결되는 피라미드. |
+| [ ] | [피시본 · 원인 펼치기](../pages/sections/prompt-snippets/fishbone-root-cause.md) | 생선뼈 원인도. 문제를 오른쪽에 놓고 사람·도구·정보·절차·환경의 원인 후보를 갈래로 표시. 5M1E의 여섯 범주와 다섯 갈래 간소화의 차이를 본문에 설명. *(이미지 반영됨 `concept.webp`, 최종 검증 대기)* |
+| [ ] | [만다라트 64칸](../pages/sections/prompt-snippets/mandalart.md) | 9×9 목표 지도. 중심 목표 → 8개 영역 → 영역별 8개 행동으로 펼쳐지는 과정. *(이미지 반영됨 `concept.webp`·`ohtani-story.webp`, 최종 검증 대기)* |
+| [ ] | [아이젠하워 · 긴급·중요 분류](../pages/sections/prompt-snippets/eisenhower-matrix.md) | 긴급도·중요도 4사분면 도식과 생활 예시 표 반영. 브라우저 화면·복사 기능 확인 대기. |
+| [ ] | [AI 위임 · 맡길 일·할 일 분리](../pages/sections/prompt-snippets/ai-delegation-matrix.md) | 핵심 역량 여부와 실수 파급력을 축으로 한 4사분면. 직접 연습·먼저 생각·위임·위임 후 검증을 구분. *(이미지 반영됨 `concept.webp`, 최종 검증 대기)* |
+| [ ] | [BCG 매트릭스 · 시간·자원 배분](../pages/sections/prompt-snippets/bcg-resource-matrix.md) | 기업 원형과 개인 응용의 두 축·가상 사례를 각각 4사분면으로 제작. *(이미지 반영됨 `business-matrix.webp`·`personal-matrix.webp`, 프롬프트 복사 기능 확인 대기)* |
+| [ ] | [동적 SWOT · 전략(TOWS)](../pages/sections/prompt-snippets/dynamic-swot.md) | 교차 매트릭스 도식과 가상 수업 사례 반영. 브라우저 화면·복사 기능 확인 대기. |
+| [ ] | [포터 5요인 · 산업 수익 구조](../pages/sections/prompt-snippets/porters-five-forces.md) | 산업 안의 경쟁과 네 외부 요인 관계도, 가상 카페 사례 반영. 브라우저 화면·복사 기능 확인 대기. |
+| [ ] | [피라미드 원칙 보고](../pages/sections/prompt-snippets/pyramid-principle.md) | 결론·근거·자료를 잇는 도식과 가상 수업 사례 반영. 브라우저 화면·복사 기능 확인 대기. |
 | [ ] | [MECE · 중복 없이 쪼개기](../pages/sections/prompt-snippets/mece-breakdown.md) | 겹침·누락이 있는 분류와 하나의 기준으로 나눈 분류를 비교. |
 | [ ] | [의미 나무 학습법](../pages/sections/prompt-snippets/semantic-tree.md) | 핵심 원리, 하위 개념, 세부 사실의 연결을 나무로 표현. |
 | [ ] | [빙산 모델 분석](../pages/sections/prompt-snippets/iceberg-model.md) | 수면 위 사건과 아래의 패턴·구조·생각의 틀을 한 사례로 연결. |
@@ -47,7 +48,7 @@
 | [ ] | [마감에서 거꾸로 계획하기](../pages/sections/prompt-snippets/backward-planning.md) | 마감일에서 오늘까지 거꾸로 이어지는 일정표. |
 | [ ] | [갭 분석](../pages/sections/prompt-snippets/gap-analysis.md) | 현재와 목표를 같은 기준으로 비교하고 차이를 메우는 행동 표시. |
 | [ ] | [사실·추측·질문으로 나누기](../pages/sections/prompt-snippets/facts-and-assumptions.md) | 하나의 상황 메모에서 확인된 사실·추측·확인할 질문을 구분. |
-| [ ] | [하늘·비·우산 보고](../pages/sections/prompt-snippets/sky-rain-umbrella.md) | 관찰한 사실 → 해석 → 제안 행동을 같은 업무 사례로 연결. |
+| [ ] | [하늘·비·우산 보고](../pages/sections/prompt-snippets/sky-rain-umbrella.md) | 관찰한 사실 → 해석 → 제안 행동을 같은 업무 사례로 연결. *(로컬 `assets/images/prompt-snippets/sky-rain-umbrella/concept.webp` 미추적 파일 존재, 본문 미연결)* |
 | [ ] | [PREP · 결론부터 말하기](../pages/sections/prompt-snippets/prep-framework.md) | 결론·이유·사례·결론을 짧은 문장에 표시. |
 | [ ] | [SCQA · 논리적 보고 도입부](../pages/sections/prompt-snippets/scqa-framework.md) | 상황 → 변화·문제 → 질문 → 답변으로 이어지는 도입부. |
 | [ ] | [STAR · 경험과 성과 증명](../pages/sections/prompt-snippets/star-framework.md) | 하나의 면접 답변에서 상황·과제·행동·결과를 구분. |
@@ -70,6 +71,20 @@
 | [ ] | [2차 효과](../pages/sections/prompt-snippets/second-order-effect.md) | 하나의 결정 뒤에 단기·후속 결과가 갈라져 나오는 지도. |
 | [ ] | [베이즈·기댓값](../pages/sections/prompt-snippets/bayesian-expected-value.md) | 새 증거에 따른 판단 갱신과 선택 결과 비교를 구분해 표현. |
 | [ ] | [바벨·안티프래질](../pages/sections/prompt-snippets/antifragile-barbell.md) | 취약·강건·안티프래질의 차이와 바벨 전략을 별도 영역에 표현. |
+
+## 체크리스트 외 추가 반영 완료 (7개)
+
+초기 체크리스트 작성 이후 별도로 개념도(`concept.webp`)를 제작해 페이지에 연결한 항목입니다.
+
+| 상태 | 페이지 | 이미지 파일 |
+| --- | --- | --- |
+| 반영됨 | [블루오션 ERRC 그리드](../pages/sections/prompt-snippets/blue-ocean-errc.md) | `assets/images/prompt-snippets/blue-ocean-errc/concept.webp` |
+| 반영됨 | [돌부처 이창호 9단 '51%와 두터움'](../pages/sections/prompt-snippets/baduk-51-percent.md) | `assets/images/prompt-snippets/baduk-51-percent/concept.webp` |
+| 반영됨 | [기승전결(起承轉結) 4단 구성](../pages/sections/prompt-snippets/gi-seung-jeon-gyeol.md) | `assets/images/prompt-snippets/gi-seung-jeon-gyeol/concept.webp` |
+| 반영됨 | [징비록(懲毖錄) 실패 회고 (류성룡)](../pages/sections/prompt-snippets/jingbirok-postmortem.md) | `assets/images/prompt-snippets/jingbirok-postmortem/concept.webp` |
+| 반영됨 | [화쟁(和諍) 중재 분석 (원효대사)](../pages/sections/prompt-snippets/hwajaeng-mediation.md) | `assets/images/prompt-snippets/hwajaeng-mediation/concept.webp` |
+| 반영됨 | [‘해봤어?’ 유조선 공법 (정주영)](../pages/sections/prompt-snippets/tanker-bypass.md) | `assets/images/prompt-snippets/tanker-bypass/concept.webp` |
+| 반영됨 | [추격·도약의 세 가지 경로 (이근)](../pages/sections/prompt-snippets/catch-up-strategy.md) | `assets/images/prompt-snippets/catch-up-strategy/concept.webp` |
 
 ## 기존 개념도 확인
 
