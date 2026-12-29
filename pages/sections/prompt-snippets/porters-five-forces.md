@@ -28,7 +28,7 @@ source: 마이클 포터(Michael E. Porter), 《How Competitive Forces Shape Str
 
 ## 한눈에 보는 포터의 5가지 힘
 
-![포터의 5요인 관계도. 가운데는 산업 안의 기존 경쟁이고, 주변의 신규 진입·공급자·구매자·대체재가 각각 가운데를 향해 연결됩니다.](/assets/images/prompt-snippets/porters-five-forces/concept.webp)
+![포터의 5요인 관계도. 가운데 기존 경쟁(가게)을 향해 위쪽 신규 진입(열린 문), 아래쪽 대체재(교체 화살표), 왼쪽 공급자(상자), 오른쪽 구매자(장바구니)가 각각 화살표로 모입니다.](/assets/images/prompt-snippets/porters-five-forces/concept.webp)
 
 가운데는 한 회사가 아니라 같은 산업 안에서 벌어지는 기존 업체들의 경쟁입니다. 주변의 네 요인까지 합쳐 모두 다섯 가지입니다. 예를 들어 카페를 살필 때 옆 카페뿐 아니라 원두 공급업체, 손님, 새로 문을 여는 가게, 집에서 마시는 커피도 함께 봅니다.
 

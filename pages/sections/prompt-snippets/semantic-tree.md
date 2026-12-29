@@ -34,7 +34,7 @@ source: David P. Ausubel(1968), 《Educational Psychology: A Cognitive View》(�
 
 ## 한눈에 보는 의미 나무 3층 구조
 
-![의미 나무 3층 구조 도식. 아래에서 위로 줄기(핵심 원리), 가지(하위 개념), 잎사귀(세부 사실) 순서로 쌓아 올리며, 왼쪽 위쪽 화살표가 공부하는 방향을 보여 줍니다.](/assets/images/prompt-snippets/semantic-tree/concept.webp)
+![의미 나무 3층 구조 도식. 왼쪽 위쪽 화살표에 공부 순서가 표시되고 오른쪽 나무는 아래에서 위로 핵심 원리(줄기), 하위 개념(가지), 세부 사실(잎사귀) 순서로 이어집니다.](/assets/images/prompt-snippets/semantic-tree/concept.webp)
 
 화살표 방향처럼 핵심 원리(줄기)를 살핀 뒤 하위 개념(가지)과 세부 사실(잎사귀)을 연결해 볼 수 있습니다. 공부하다가 새 사실을 알게 되면 줄기와 가지도 다시 고칠 수 있습니다.
 
