@@ -1014,7 +1014,7 @@
         },
         {
           "id": "prompt-snippets-jingbirok-postmortem",
-          "label": "징비록(懲毖錄) 실패 회고 (서애 류성룡)",
+          "label": "징비록(懲毖錄) 실패 회고 (류성룡)",
           "description": "큰 실수나 실패 뒤 변명 대신 사실 기록, 나의 판단과 구조적 허점(懲), 재발 방지 장치(毖) 3단계로 정리해 같은 사고를 막습니다. (서애 류성룡 《징비록(懲毖錄)》)",
           "route": "/prompt-snippets/jingbirok-postmortem/",
           "group": "🪞 회고 & 경험 자산화",
