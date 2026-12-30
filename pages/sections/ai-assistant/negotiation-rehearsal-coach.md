@@ -97,6 +97,6 @@ description: 상대방 역할로 압박 질문을 먼저 던지고 감정 통제
 
 # 💡 활용 팁 및 심화 연결
 
-- 리허설을 시작하기 전에 사명대사의 프레임 역전 원리를 먼저 읽고 싶다면 [사명대사: 불리한 판을 뒤집는 품격 있는 응수](/writing-masters/samyeong-daesa-reframing/)를 살펴보세요.
+- 리허설을 시작하기 전에 사명대사의 프레임 역전 원리를 먼저 읽고 싶다면 [사명대사: 판을 뒤집는 품격 있는 응수](/writing-masters/samyeong-daesa-reframing/)를 살펴보세요.
 - 말로 연습하는 대신 이메일이나 메신저 답장 초안이 바로 필요하다면 [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/)가 더 빠릅니다.
 - 내 논리의 허점을 먼저 점검받고 싶다면 [TRV 사고 파트너 (초안 먼저 받는 스파링 코치)](/ai-assistant/trv-thinking-partner/)와 번갈아 활용해 보세요.

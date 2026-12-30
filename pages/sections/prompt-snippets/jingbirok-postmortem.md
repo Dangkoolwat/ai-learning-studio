@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-jingbirok-postmortem
-title: 징비록(懲毖錄) 실패 회고 (류성룡)
+title: 징비록(懲毖錄) · 실패 회고 (류성룡)
 description: 큰 실수나 실패 뒤 변명 대신 사실 기록, 나의 판단과 구조적 허점(懲), 재발 방지 장치(毖) 3단계로 정리해 같은 사고를 막습니다. (서애 류성룡 《징비록(懲毖錄)》)
 type: static-prompt
 source: 서애 류성룡(柳成龍, 1542~1607), 《징비록(懲毖錄)》(1598~1604, 국보 제132호) 및 《시경(詩經)》 「소비편(小毖篇)」의 '여기징이비후환(予其懲而毖後患)'. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -172,7 +172,7 @@ description: "조심하겠다"는 다짐을 자동 확인·규칙·경보 신호
 
 # 함께 사용하면 좋은 프롬프트
 
-[KPT 회고 · 다음 행동 정하기](/prompt-snippets/kpt-retrospective/) ➔ [징비록(懲毖錄) 실패 회고 (류성룡)](/prompt-snippets/jingbirok-postmortem/) ➔ [의사결정 일지 · 판단 근거 기록](/prompt-snippets/decision-journal/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/)
+[KPT 회고 · 다음 행동 정하기](/prompt-snippets/kpt-retrospective/) ➔ [징비록(懲毖錄) · 실패 회고 (류성룡)](/prompt-snippets/jingbirok-postmortem/) ➔ [의사결정 일지 · 판단 근거 기록](/prompt-snippets/decision-journal/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/)
 
 ---
 

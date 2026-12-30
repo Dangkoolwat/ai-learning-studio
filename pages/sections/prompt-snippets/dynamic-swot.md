@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-dynamic-swot
-title: 동적 SWOT · 전략 (TOWS)
+title: 동적 SWOT/TOWS · 교차 전략
 description: 내 강점·약점과 바깥의 기회·위협을 함께 살펴보고 상황에 맞는 행동을 정합니다. (동적 SWOT · TOWS 매트릭스)
 type: static-prompt
 source: 하인츠 바이리히(Heinz Weihrich, 1982), 《The TOWS Matrix: A Tool for Situational Analysis》(Long Range Planning) 및 실무 SWOT 분석 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -181,7 +181,7 @@ description: 환경이 바뀔 때 현재 강점이 고정비나 관성으로 변
 
 # 함께 사용하면 좋은 프롬프트
 
-[동적 SWOT · 전략 (TOWS)](/prompt-snippets/dynamic-swot/) ➔ [포터 5요인 · 산업 수익 구조](/prompt-snippets/porters-five-forces/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/) ➔ [멱법칙 · 강점 한 점 돌파](/prompt-snippets/power-law-focus/)
+[동적 SWOT/TOWS · 교차 전략](/prompt-snippets/dynamic-swot/) ➔ [포터 5요인 · 산업 수익 구조](/prompt-snippets/porters-five-forces/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/) ➔ [멱법칙 · 강점 한 점 돌파](/prompt-snippets/power-law-focus/)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-sunzi-five-factors
-title: 손자병법 오사칠계(五事七計) 승산 진단
+title: 오사칠계(五事七計) · 승산 진단 (손자병법)
 description: 새 일이나 경쟁에 뛰어들기 전에 도·천·지·장·법 5축(五事)과 7가지 비교 기준(七計)으로 승산을 먼저 가늠하고 부족한 조건을 보완합니다. (손자병법 시계편)
 type: static-prompt
 source: 《손자병법(孫子兵法)》 〈시계편(始計篇)〉의 다섯 기준과 일곱 비교, 〈군형편(軍形篇)〉의 선승구전, 〈모공편(謀攻篇)〉의 지피지기. 《십일가주손자(十一家注孫子)》 〈계편(計篇)〉 원문을 대조했으며 현대 사례와 프롬프트는 AI Learning Studio가 재구성했습니다.
@@ -214,7 +214,7 @@ description: 프로젝트나 팀을 이끌 때 내가 놓치기 쉬운 리더십
 
 # 함께 사용하면 좋은 프롬프트
 
-[외부 관점 기준율 (대니얼 카너먼)](/prompt-snippets/outside-view-baserate/) ➔ [손자병법 오사칠계(五事七計) 승산 진단](/prompt-snippets/sunzi-five-factors/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/) ➔ [동적 SWOT · 전략 (TOWS)](/prompt-snippets/dynamic-swot/) ➔ [돌부처 이창호 9단 '51%와 두터움'](/prompt-snippets/baduk-51-percent/)
+[외부 관점 기준율 (대니얼 카너먼)](/prompt-snippets/outside-view-baserate/) ➔ [오사칠계(五事七計) · 승산 진단 (손자병법)](/prompt-snippets/sunzi-five-factors/) ➔ [사전 부검 · 미리 실패해 보기](/prompt-snippets/pre-mortem/) ➔ [동적 SWOT/TOWS · 교차 전략](/prompt-snippets/dynamic-swot/) ➔ [51%와 두터움 · 우위 누적 전략 (이창호)](/prompt-snippets/baduk-51-percent/)
 
 ---
 

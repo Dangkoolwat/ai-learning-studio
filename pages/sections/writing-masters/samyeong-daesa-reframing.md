@@ -1,6 +1,6 @@
 ---
 registry_id: writing-masters-samyeong-daesa-reframing
-title: 사명대사: 불리한 판을 뒤집는 품격 있는 응수
+title: 사명대사: 판을 뒤집는 품격 있는 응수
 description: 무례한 도발이나 압박 앞에서도 감정 없이 상대의 전제를 걷어내고 격식과 실리를 지키는 응수 글쓰기를 익힙니다.
 type: static-prompt
 source: 사명대사(泗溟大師) 유정(惟政, 1544~1610)의 1604~1605년 임진왜란 이후 일본 사행 및 교토 후시미성 도쿠가와 이에야스 회담 기록(《선조실록》·《사명당대사집》)과 후대 전승 시 문답(야사·설화 '석상난생초'·'아본청산학'). 역사적 배경과 프레임 역전 응수 기준은 AI Learning Studio가 학습용으로 정리했습니다.
@@ -132,7 +132,7 @@ description: 공격적이거나 유도성 강한 질문을 차분하게 재정�
 
 # 함께 사용하면 좋은 프롬프트
 
-[조선 선비들의 서간 논변: 질문과 반례 검증](/writing-masters/joseon-letter-debate/) ➔ [사명대사: 불리한 판을 뒤집는 품격 있는 응수](/writing-masters/samyeong-daesa-reframing/) ➔ [추사 김정희: 품격 있는 반론과 지음(知音)의 편지](/writing-masters/kim-jeonghui-debate-letter/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/)
+[조선 선비들의 서간 논변: 질문과 반례 검증](/writing-masters/joseon-letter-debate/) ➔ [사명대사: 판을 뒤집는 품격 있는 응수](/writing-masters/samyeong-daesa-reframing/) ➔ [추사 김정희: 근거 있는 반론과 편지](/writing-masters/kim-jeonghui-debate-letter/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/)
 
 ---
 

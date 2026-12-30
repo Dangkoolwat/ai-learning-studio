@@ -3357,7 +3357,7 @@
     },
     {
       "id": "prompt-snippets-dynamic-swot",
-      "title": "동적 SWOT · 전략 (TOWS)",
+      "title": "동적 SWOT/TOWS · 교차 전략",
       "description": "내 강점·약점과 바깥의 기회·위협을 함께 살펴보고 상황에 맞는 행동을 정합니다. (동적 SWOT · TOWS 매트릭스)",
       "route": "/prompt-snippets/dynamic-swot/",
       "source": "pages/sections/prompt-snippets/dynamic-swot.md",
@@ -3486,6 +3486,19 @@
       "lang": "ko"
     },
     {
+      "id": "writing-masters-han-kang-sensory-writing",
+      "title": "한강: 감각과 기억으로 쓰는 문장",
+      "description": "감각과 사물에서 장면을 떠올리고 군더더기를 덜어 내며 기억을 조심스럽게 쓰는 연습을 합니다.",
+      "route": "/writing-masters/han-kang-sensory-writing/",
+      "source": "pages/sections/writing-masters/han-kang-sensory-writing.md",
+      "type": "static-prompt",
+      "section": "writing-masters",
+      "order": 280,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "writing-masters-eunyu-writing-frontline",
       "title": "은유 작가: 글쓰기의 최전선",
       "description": "거창한 주장이나 남의 말 대신 내가 겪은 경험에서 글을 시작하도록 초안을 점검합니다.",
@@ -3565,7 +3578,7 @@
     },
     {
       "id": "writing-masters-jeong-yakyong-choseo",
-      "title": "다산 정약용: 초서(抄書) 글쓰기 및 안설(按說)",
+      "title": "다산 정약용: 초서(抄書)와 안설 글쓰기",
       "description": "목적을 먼저 세우고 방대한 자료에서 핵심만 가려 뽑는 초서와 원문 아래 내 의견을 따로 붙여 쓰는 안설(按說) 글쓰기를 익힙니다.",
       "route": "/writing-masters/jeong-yakyong-choseo/",
       "source": "pages/sections/writing-masters/jeong-yakyong-choseo.md",
@@ -3617,7 +3630,7 @@
     },
     {
       "id": "writing-masters-lee-deokmu-imokgusimseo",
-      "title": "이덕무: 이목구심서(耳目口心書)와 초미세 메모",
+      "title": "이덕무: 이목구심서와 초미세 메모",
       "description": "귀·눈·입·마음으로 포착한 사소한 일상을 즉시 메모해 AI가 흉내 낼 수 없는 나만의 디테일을 심습니다.",
       "route": "/writing-masters/lee-deokmu-imokgusimseo/",
       "source": "pages/sections/writing-masters/lee-deokmu-imokgusimseo.md",
@@ -3630,7 +3643,7 @@
     },
     {
       "id": "writing-masters-kim-jeonghui-debate-letter",
-      "title": "추사 김정희: 품격 있는 반론과 지음(知音)의 편지",
+      "title": "추사 김정희: 근거 있는 반론과 편지",
       "description": "감정적 공격 대신 근거로 조목조목 반박하되 상대를 존중하는 비평과 진솔한 편지 글쓰기를 익힙니다.",
       "route": "/writing-masters/kim-jeonghui-debate-letter/",
       "source": "pages/sections/writing-masters/kim-jeonghui-debate-letter.md",
@@ -3643,7 +3656,7 @@
     },
     {
       "id": "writing-masters-samyeong-daesa-reframing",
-      "title": "사명대사: 불리한 판을 뒤집는 품격 있는 응수",
+      "title": "사명대사: 판을 뒤집는 품격 있는 응수",
       "description": "무례한 도발이나 압박 앞에서도 감정 없이 상대의 전제를 걷어내고 격식과 실리를 지키는 응수 글쓰기를 익힙니다.",
       "route": "/writing-masters/samyeong-daesa-reframing/",
       "source": "pages/sections/writing-masters/samyeong-daesa-reframing.md",
@@ -3747,7 +3760,7 @@
     },
     {
       "id": "prompt-snippets-hwajaeng-mediation",
-      "title": "화쟁(和諍) 중재 분석 (원효대사)",
+      "title": "화쟁(和諍) · 중재 분석 (원효대사)",
       "description": "서로 맞서는 두 주장이 각각 참이 되는 조건과 숨은 기준 차이를 짚어 내고, 두 기준을 함께 살리는 상위 통합안을 찾습니다. (원효대사 화쟁(和諍) 사상)",
       "route": "/prompt-snippets/hwajaeng-mediation/",
       "source": "pages/sections/prompt-snippets/hwajaeng-mediation.md",
@@ -3760,7 +3773,7 @@
     },
     {
       "id": "prompt-snippets-baduk-51-percent",
-      "title": "돌부처 이창호 9단 '51%와 두터움'",
+      "title": "51%와 두터움 · 우위 누적 전략 (이창호)",
       "description": "한 방의 대박·완벽주의(100:0 난전) 대신 미세한 51% 우위와 실패 타격이 적은 두터운 수를 쌓아 이기는 전략으로 판을 다시 짭니다. (이창호 9단 바둑 철학)",
       "route": "/prompt-snippets/baduk-51-percent/",
       "source": "pages/sections/prompt-snippets/baduk-51-percent.md",
@@ -3773,7 +3786,7 @@
     },
     {
       "id": "prompt-snippets-jingbirok-postmortem",
-      "title": "징비록(懲毖錄) 실패 회고 (류성룡)",
+      "title": "징비록(懲毖錄) · 실패 회고 (류성룡)",
       "description": "큰 실수나 실패 뒤 변명 대신 사실 기록, 나의 판단과 구조적 허점(懲), 재발 방지 장치(毖) 3단계로 정리해 같은 사고를 막습니다. (서애 류성룡 《징비록(懲毖錄)》)",
       "route": "/prompt-snippets/jingbirok-postmortem/",
       "source": "pages/sections/prompt-snippets/jingbirok-postmortem.md",
@@ -3812,7 +3825,7 @@
     },
     {
       "id": "prompt-snippets-beopgo-changsin",
-      "title": "법고창신(法古創新).기존방식개선(박지원)",
+      "title": "법고창신(法古創新) · 기존 방식 개선 (박지원)",
       "description": "익숙한 수업이나 일하는 방식에서 좋은 점은 살리고 불편한 점은 새롭게 바꿔 봅니다.",
       "route": "/prompt-snippets/beopgo-changsin/",
       "source": "pages/sections/prompt-snippets/beopgo-changsin.md",
@@ -3825,7 +3838,7 @@
     },
     {
       "id": "prompt-snippets-sunzi-five-factors",
-      "title": "손자병법 오사칠계(五事七計) 승산 진단",
+      "title": "오사칠계(五事七計) · 승산 진단 (손자병법)",
       "description": "새 일이나 경쟁에 뛰어들기 전에 도·천·지·장·법 5축(五事)과 7가지 비교 기준(七計)으로 승산을 먼저 가늠하고 부족한 조건을 보완합니다. (손자병법 시계편)",
       "route": "/prompt-snippets/sunzi-five-factors/",
       "source": "pages/sections/prompt-snippets/sunzi-five-factors.md",
@@ -3838,7 +3851,7 @@
     },
     {
       "id": "prompt-snippets-raft-simile",
-      "title": "뗏목의 비유(筏喩) · 목적 기준으로 도구 점검하기",
+      "title": "뗏목의 비유(筏喩) · 도구 점검 (불교)",
       "description": "강을 건너는 동안 필요한 수단은 지키고 목적을 다했거나 불필요한 방식만 가볍게 정리하는 뗏목의 비유에서 착안해 AI 도구·프롬프트·업무 절차를 점검합니다. (중부 22경 · 금강경)",
       "route": "/prompt-snippets/raft-simile/",
       "source": "pages/sections/prompt-snippets/raft-simile.md",

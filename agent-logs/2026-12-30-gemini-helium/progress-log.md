@@ -37,3 +37,7 @@
 - 신규: `docs/buddhist-thinking-ideas.md`, `docs/chinese-classics-life-wisdom-ideas.md`
 - 수정: `data/navigation.json`, `data/page-registry.json` (`order: 281`, 한강 항목 미스테이징 유지), `docs/prompt-snippets-visual-checklist.md` (109개 문서, 90개 페이지 / 95장, 체크리스트 외 47개)
 - 출처 검증(웹 검색 기준): 《중부》 제22경 〈뱀의 비유 경(MN 22)〉, 《금강경》 제6품 〈정신희유분〉(`汝等比丘 知我說法 如筏喩者 法尙應捨 何況非法`), 《상응부》 〈화살의 경(SN 36.6)〉, 《장부》 〈대반열반경(DN 16)〉. 리뷰 5항목 반영 및 문장 다듬기 완료.
+
+## 추가 작업: 제목·메뉴 라벨 가이드라인 수립 및 11건 통일 정비
+- 수정: `docs/content-guidelines.md` (`5. 제목 및 메뉴 라벨 작성 가이드라인` 추가)
+- 수정: `뗏목의 비유(筏喩) · 도구 점검 (불교)` 포함 11개 항목 제목 통일 (`data/navigation.json`, `data/page-registry.json`, 관련 `pages/` 및 `docs/` 총 24개 파일, `build.py`·`audit_prompts.py` 재검증 완료)

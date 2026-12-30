@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-hwajaeng-mediation
-title: 화쟁(和諍) 중재 분석 (원효대사)
+title: 화쟁(和諍) · 중재 분석 (원효대사)
 description: 서로 맞서는 두 주장이 각각 참이 되는 조건과 숨은 기준 차이를 짚어 내고, 두 기준을 함께 살리는 상위 통합안을 찾습니다. (원효대사 화쟁(和諍) 사상)
 type: static-prompt
 source: 원효대사(元曉, 617~686), 《십문화쟁론(十門和諍論)》의 화쟁(和諍) 사상 및 《삼국유사》·《송고승전》 전승 해골물 설화. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -168,7 +168,7 @@ description: 머릿속에서 맞서는 두 욕구와 걱정의 기준을 나눠 
 
 # 함께 사용하면 좋은 프롬프트
 
-[강철인간 논증 · 최강 반론](/prompt-snippets/steelman/) ➔ [화쟁(和諍) 중재 분석 (원효대사)](/prompt-snippets/hwajaeng-mediation/) ➔ [야누스 사고 · 상반된 생각 품기](/prompt-snippets/janusian-thinking/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/)
+[강철인간 논증 · 최강 반론](/prompt-snippets/steelman/) ➔ [화쟁(和諍) · 중재 분석 (원효대사)](/prompt-snippets/hwajaeng-mediation/) ➔ [야누스 사고 · 상반된 생각 품기](/prompt-snippets/janusian-thinking/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/)
 
 ---
 

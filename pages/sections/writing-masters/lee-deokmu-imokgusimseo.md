@@ -1,6 +1,6 @@
 ---
 registry_id: writing-masters-lee-deokmu-imokgusimseo
-title: 이덕무: 이목구심서(耳目口心書)와 초미세 메모
+title: 이덕무: 이목구심서와 초미세 메모
 description: 귀·눈·입·마음으로 포착한 사소한 일상을 즉시 메모해 AI가 흉내 낼 수 없는 나만의 디테일을 심습니다.
 type: static-prompt
 source: 청장관(靑莊館) 이덕무(李德懋, 1741~1793)의 《청장관전서(靑莊館全書)》 수록 《이목구심서(耳目口心書)》와 질서(疾書)·소품(小品) 메모 방식. 선조의 기록 습관을 AI Learning Studio가 일상 관찰·메모 글쓰기 기준으로 재구성했으며 원문 인용은 없습니다. 정확한 내용은 정식 번역본을 확인하세요.
@@ -104,7 +104,7 @@ description: 밋밋한 AI 초안에서 뻔한 일반론을 빼고 내 실제 감
 
 # 함께 사용하면 좋은 프롬프트
 
-[이덕무: 이목구심서(耳目口心書)와 초미세 메모](/writing-masters/lee-deokmu-imokgusimseo/) ➔ [정약용: 초서(抄書) 글쓰기 및 안설(按說)](/writing-masters/jeong-yakyong-choseo/) ➔ [박완서: 생생한 일상 장면 쓰기](/writing-masters/park-wansuh-everyday-detail/)
+[이덕무: 이목구심서와 초미세 메모](/writing-masters/lee-deokmu-imokgusimseo/) ➔ [정약용: 초서(抄書) 글쓰기 및 안설(按說)](/writing-masters/jeong-yakyong-choseo/) ➔ [박완서: 생생한 일상 장면 쓰기](/writing-masters/park-wansuh-everyday-detail/)
 
 ---
 

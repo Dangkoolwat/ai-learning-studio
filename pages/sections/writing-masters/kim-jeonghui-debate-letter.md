@@ -1,6 +1,6 @@
 ---
 registry_id: writing-masters-kim-jeonghui-debate-letter
-title: 추사 김정희: 품격 있는 반론과 지음(知音)의 편지
+title: 추사 김정희: 근거 있는 반론과 편지
 description: 감정적 공격 대신 근거로 조목조목 반박하되 상대를 존중하는 비평과 진솔한 편지 글쓰기를 익힙니다.
 type: static-prompt
 source: 추사(秋史) 김정희(金正喜, 1786~1856)가 백파스님(白坡 亘璇, 1767~1852)과 벌인 선학 논쟁(<백파망증15조(白坡妄證十五條)>·선운사 백파율사비) 및 초의선사(草衣禪師, 1786~1866)와 주고받은 40년 서간. 실사구시(實事求是) 비평과 지음(知音)의 편지 방식을 AI Learning Studio가 글쓰기 기준으로 재구성했으며 원문 인용은 없습니다. 정확한 내용은 정식 번역서와 연구서를 확인하세요.
@@ -108,7 +108,7 @@ description: 판에 박힌 인사말 대신 함께 나눈 기억 한 조각으�
 
 # 함께 사용하면 좋은 프롬프트
 
-[조선 선비들의 서간 논변: 질문과 반례 검증](/writing-masters/joseon-letter-debate/) ➔ [추사 김정희: 품격 있는 반론과 지음(知音)의 편지](/writing-masters/kim-jeonghui-debate-letter/) ➔ [SBI · 기분 안 상하는 피드백](/prompt-snippets/sbi-feedback/)
+[조선 선비들의 서간 논변: 질문과 반례 검증](/writing-masters/joseon-letter-debate/) ➔ [추사 김정희: 근거 있는 반론과 편지](/writing-masters/kim-jeonghui-debate-letter/) ➔ [SBI · 기분 안 상하는 피드백](/prompt-snippets/sbi-feedback/)
 
 ---
 

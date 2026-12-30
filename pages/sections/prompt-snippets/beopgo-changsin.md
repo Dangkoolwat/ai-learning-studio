@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-beopgo-changsin
-title: 법고창신(法古創新).기존방식개선(박지원)
+title: 법고창신(法古創新) · 기존 방식 개선 (박지원)
 description: 익숙한 수업이나 일하는 방식에서 좋은 점은 살리고 불편한 점은 새롭게 바꿔 봅니다.
 type: static-prompt
 source: 박지원 「초정집서(楚亭集序)」에 관한 국사편찬위원회 사료와 한국민족문화대백과사전 「고문」 해설 참고. 사례와 프롬프트는 AI Learning Studio가 현대의 기획과 개선에 맞게 구성했습니다.

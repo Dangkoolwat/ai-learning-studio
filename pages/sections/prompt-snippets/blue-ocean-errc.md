@@ -194,7 +194,7 @@ description: 기존 상품을 외면하는 이유를 찾아 새 차별화 요소
 
 # 함께 사용하면 좋은 프롬프트
 
-[포터 5요인 · 산업 수익 구조](/prompt-snippets/porters-five-forces/) ➔ [블루오션 ERRC 그리드](/prompt-snippets/blue-ocean-errc/) ➔ [가치사슬 분석 (마이클 포터)](/prompt-snippets/value-chain-analysis/) ➔ [동적 SWOT · 전략 (TOWS)](/prompt-snippets/dynamic-swot/)
+[포터 5요인 · 산업 수익 구조](/prompt-snippets/porters-five-forces/) ➔ [블루오션 ERRC 그리드](/prompt-snippets/blue-ocean-errc/) ➔ [가치사슬 분석 (마이클 포터)](/prompt-snippets/value-chain-analysis/) ➔ [동적 SWOT/TOWS · 교차 전략](/prompt-snippets/dynamic-swot/)
 
 ---
 

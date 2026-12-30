@@ -6,7 +6,7 @@
 
 ## 배경
 
-- `프롬프트 한 스푼`(`prompt-snippets`)에는 중국 유래 기법으로 [기승전결(起承轉結) 4단 구성](../pages/sections/prompt-snippets/gi-seung-jeon-gyeol.md)과 [손자병법 오사칠계(五事七計) 승산 진단](../pages/sections/prompt-snippets/sunzi-five-factors.md)이 들어가 있습니다.
+- `프롬프트 한 스푼`(`prompt-snippets`)에는 중국 유래 기법으로 [기승전결(起承轉結) 4단 구성](../pages/sections/prompt-snippets/gi-seung-jeon-gyeol.md)과 [오사칠계(五事七計) · 승산 진단 (손자병법)](../pages/sections/prompt-snippets/sunzi-five-factors.md)이 들어가 있습니다.
 - `thinking-with-ai-eastern-ideas.md`에 이미 ‘사기 태사공왈 평론 방식’이 후보로 올라와 있습니다.
 - 사마천(司馬遷) 《사기(史記)》는 인물과 사건을 다루는 서술 구조가 뚜렷해 AI 글쓰기·사고법으로 옮기기 좋은 소재가 여럿 있습니다.
 

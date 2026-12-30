@@ -175,7 +175,7 @@ description: 특정 플랫폼이나 큰 고객 한 곳에 매출이 쏠린 구�
 
 # 함께 사용하면 좋은 프롬프트
 
-[포터 5요인 · 산업 수익 구조](/prompt-snippets/porters-five-forces/) ➔ [가치사슬 분석 (마이클 포터)](/prompt-snippets/value-chain-analysis/) ➔ [동적 SWOT · 전략 (TOWS)](/prompt-snippets/dynamic-swot/) ➔ [트레이드오프 · 포기할 것 확인](/prompt-snippets/evaluate-tradeoff/)
+[포터 5요인 · 산업 수익 구조](/prompt-snippets/porters-five-forces/) ➔ [가치사슬 분석 (마이클 포터)](/prompt-snippets/value-chain-analysis/) ➔ [동적 SWOT/TOWS · 교차 전략](/prompt-snippets/dynamic-swot/) ➔ [트레이드오프 · 포기할 것 확인](/prompt-snippets/evaluate-tradeoff/)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-baduk-51-percent
-title: 돌부처 이창호 9단 '51%와 두터움'
+title: 51%와 두터움 · 우위 누적 전략 (이창호)
 description: 한 방의 대박·완벽주의(100:0 난전) 대신 미세한 51% 우위와 실패 타격이 적은 두터운 수를 쌓아 이기는 전략으로 판을 다시 짭니다. (이창호 9단 바둑 철학)
 type: static-prompt
 source: 이창호 9단 저서 《이창호의 부득탐승(不得貪勝)》(라이프맵, 2011) 및 제6회 농심신라면배 세계바둑최강전(2004~2005, '상하이 대첩') 대국 기록 참고. 해설과 프롬프트는 AI Learning Studio 작성.
@@ -167,7 +167,7 @@ description: 조급함에 쫓긴 결정을 멈추고 내 감정과 실제 위험
 
 # 함께 사용하면 좋은 프롬프트
 
-[안전마진 점검 (벤저민 그레이엄)](/prompt-snippets/margin-of-safety/) ➔ [돌부처 이창호 9단 '51%와 두터움'](/prompt-snippets/baduk-51-percent/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/) ➔ [바벨·안티프래질 (나심 탈레브)](/prompt-snippets/antifragile-barbell/)
+[안전마진 점검 (벤저민 그레이엄)](/prompt-snippets/margin-of-safety/) ➔ [51%와 두터움 · 우위 누적 전략 (이창호)](/prompt-snippets/baduk-51-percent/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/) ➔ [바벨·안티프래질 (나심 탈레브)](/prompt-snippets/antifragile-barbell/)
 
 ---
 

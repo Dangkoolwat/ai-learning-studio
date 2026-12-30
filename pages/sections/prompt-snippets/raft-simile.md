@@ -1,6 +1,6 @@
 ---
 registry_id: prompt-snippets-raft-simile
-title: 뗏목의 비유(筏喩) · 목적 기준으로 도구 점검하기
+title: 뗏목의 비유(筏喩) · 도구 점검 (불교)
 description: 강을 건너는 동안 필요한 수단은 지키고 목적을 다했거나 불필요한 방식만 가볍게 정리하는 뗏목의 비유에서 착안해 AI 도구·프롬프트·업무 절차를 점검합니다. (중부 22경 · 금강경)
 type: static-prompt
 source: 《중부(中部 · 맛지마 니까야, Majjhima Nikāya)》 제22경 〈뱀의 비유 경(알라갓두파마 수타, Alagaddūpama Sutta, MN 22)〉의 뗏목의 비유(Raft Simile), 《금강경(金剛經 · 금강반야바라밀경)》 제6품 〈정신희유분(正信希有分)〉의 「여등비구 지아설법 여벌유자 법상응사 하황비법(汝等比丘 知我說法 如筏喩者 法尙應捨 何況非法)」. 경전의 직접 가르침이 아니라 이 비유에서 착안해 AI Learning Studio가 AI 도구·절차 점검 기준으로 재구성한 현대적 응용입니다.
@@ -190,7 +190,7 @@ description: 반드시 지킬 안전 기준은 고정하고 불필요해 보이�
 
 # 함께 사용하면 좋은 프롬프트
 
-[초심 사고 · 처음 보듯 살피기](/prompt-snippets/beginners-mind/) ➔ [뗏목의 비유(筏喩) · 목적 기준으로 도구 점검하기](/prompt-snippets/raft-simile/) ➔ [망치 편향 깨기 (찰리 멍거)](/prompt-snippets/hammer-bias/) ➔ [법고창신(法古創新) · 기존 방식 개선 (박지원)](/prompt-snippets/beopgo-changsin/)
+[초심 사고 · 처음 보듯 살피기](/prompt-snippets/beginners-mind/) ➔ [뗏목의 비유(筏喩) · 도구 점검 (불교)](/prompt-snippets/raft-simile/) ➔ [망치 편향 깨기 (찰리 멍거)](/prompt-snippets/hammer-bias/) ➔ [법고창신(法古創新) · 기존 방식 개선 (박지원)](/prompt-snippets/beopgo-changsin/)
 
 ---
 

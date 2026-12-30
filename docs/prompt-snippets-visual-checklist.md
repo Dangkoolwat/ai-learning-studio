@@ -78,13 +78,13 @@
 
 | 상태 | 페이지 | 이미지 파일 |
 | --- | --- | --- |
-| 반영됨 | [뗏목의 비유(筏喩) · 목적 기준으로 도구 점검하기](../pages/sections/prompt-snippets/raft-simile.md) | `assets/images/prompt-snippets/raft-simile/concept.webp` · `overview-banner.webp` |
-| 반영됨 | [손자병법 오사칠계(五事七計) 승산 진단](../pages/sections/prompt-snippets/sunzi-five-factors.md) | `assets/images/prompt-snippets/sunzi-five-factors/concept.webp` · `overview-banner.webp` |
+| 반영됨 | [뗏목의 비유(筏喩) · 도구 점검 (불교)](../pages/sections/prompt-snippets/raft-simile.md) | `assets/images/prompt-snippets/raft-simile/concept.webp` · `overview-banner.webp` |
+| 반영됨 | [오사칠계(五事七計) · 승산 진단 (손자병법)](../pages/sections/prompt-snippets/sunzi-five-factors.md) | `assets/images/prompt-snippets/sunzi-five-factors/concept.webp` · `overview-banner.webp` |
 | 반영됨 | [블루오션 ERRC 그리드](../pages/sections/prompt-snippets/blue-ocean-errc.md) | `assets/images/prompt-snippets/blue-ocean-errc/concept.webp` |
-| 반영됨 | [돌부처 이창호 9단 '51%와 두터움'](../pages/sections/prompt-snippets/baduk-51-percent.md) | `assets/images/prompt-snippets/baduk-51-percent/concept.webp` |
+| 반영됨 | [51%와 두터움 · 우위 누적 전략 (이창호)](../pages/sections/prompt-snippets/baduk-51-percent.md) | `assets/images/prompt-snippets/baduk-51-percent/concept.webp` |
 | 반영됨 | [기승전결(起承轉結) 4단 구성](../pages/sections/prompt-snippets/gi-seung-jeon-gyeol.md) | `assets/images/prompt-snippets/gi-seung-jeon-gyeol/concept.webp` |
-| 반영됨 | [징비록(懲毖錄) 실패 회고 (류성룡)](../pages/sections/prompt-snippets/jingbirok-postmortem.md) | `assets/images/prompt-snippets/jingbirok-postmortem/concept.webp` |
-| 반영됨 | [화쟁(和諍) 중재 분석 (원효대사)](../pages/sections/prompt-snippets/hwajaeng-mediation.md) | `assets/images/prompt-snippets/hwajaeng-mediation/concept.webp` |
+| 반영됨 | [징비록(懲毖錄) · 실패 회고 (류성룡)](../pages/sections/prompt-snippets/jingbirok-postmortem.md) | `assets/images/prompt-snippets/jingbirok-postmortem/concept.webp` |
+| 반영됨 | [화쟁(和諍) · 중재 분석 (원효대사)](../pages/sections/prompt-snippets/hwajaeng-mediation.md) | `assets/images/prompt-snippets/hwajaeng-mediation/concept.webp` |
 | 반영됨 | [‘해봤어?’ 유조선 공법 (정주영)](../pages/sections/prompt-snippets/tanker-bypass.md) | `assets/images/prompt-snippets/tanker-bypass/concept.webp` |
 | 반영됨 | [추격·도약의 세 가지 경로 (이근)](../pages/sections/prompt-snippets/catch-up-strategy.md) | `assets/images/prompt-snippets/catch-up-strategy/concept.webp` |
 | 반영됨 | [파레토 80/20 · 핵심 우선순위](../pages/sections/prompt-snippets/pareto-priority.md) | `assets/images/prompt-snippets/pareto-priority/concept.webp` |

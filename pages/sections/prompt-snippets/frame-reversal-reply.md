@@ -169,7 +169,7 @@ description: 예상되는 압박 질문 3가지의 전제 재정의와 실리 �
 
 # 함께 사용하면 좋은 프롬프트
 
-[사명대사: 불리한 판을 뒤집는 품격 있는 응수](/writing-masters/samyeong-daesa-reframing/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/) ➔ [거절 공식 · 부드럽게 선 긋기](/prompt-snippets/positive-no/) ➔ [프레이밍 · 반대 표현으로 보기](/prompt-snippets/framing-flip/)
+[사명대사: 판을 뒤집는 품격 있는 응수](/writing-masters/samyeong-daesa-reframing/) ➔ [프레임 역전 응수 (사명대사)](/prompt-snippets/frame-reversal-reply/) ➔ [거절 공식 · 부드럽게 선 긋기](/prompt-snippets/positive-no/) ➔ [프레이밍 · 반대 표현으로 보기](/prompt-snippets/framing-flip/)
 
 ---
 
