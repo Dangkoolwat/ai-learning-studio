@@ -170,3 +170,16 @@
     - 5단계 최종 미리보기: `- 내가 직접 고쳐 본 예시 문장(선택): "예시 없음"` 정상 출력
     - 본문 백틱 `0`, 깨진 `**` `False`, `&gt;` `False`, 프롬프트 카드 `6`, 6단계 원문 입력칸 `False`
   - 5가지 시나리오(①~⑤): 문서상 규칙 검토 결과 충돌 없음 (외부 AI 실실행 검증 미수행)
+
+---
+
+## 후속 작업 — `korean-editing-practice` 레이아웃 수정 및 왼쪽 메뉴 추천 아이콘 추가
+
+- **변경 파일**:
+  1. `pages/sections/ai-practice/korean-editing-practice.md`: 가상 초안 `<pre><code>` 1줄(552자) → 9줄(최대 114자)로 문장별 줄바꿈, 프롬프트 카드 뒤 소제목 8곳 `##` → `###`(`<h4>`) 통일
+  2. `scripts/heading_lint_allowlist.json`: `ai-practice/korean-editing-practice/index.html`에 기존 실습 페이지와 동일한 `prompt-card-h2-before-h4` 항목 추가
+  3. `data/navigation.json`: `ai-practice-korean-editing-practice`에 `"featured": true` 추가 (왼쪽 메뉴 추천 아이콘)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
+  - `python3 -m unittest tests/test_audit_prompts.py -q`: 14 tests `OK`
