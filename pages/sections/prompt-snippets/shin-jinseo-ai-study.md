@@ -169,7 +169,7 @@ description: 내 현장 경험과 AI 추천의 전제 차이를 찾아 무엇을
 
 # 함께 사용하면 좋은 프롬프트
 
-[78수 발상 · 평균 밖의 대안 (이세돌)](/prompt-snippets/lee-sedol-move-78/) ➔ [AI 역질문 · 추천 이유 내재화 (신진서)](/prompt-snippets/shin-jinseo-ai-study/) ➔ [설명 깊이 · 내 말로 빈틈 찾기](/prompt-snippets/explanatory-depth-check/) ➔ [AI 동조 경계 · 아첨 걷어내기](/prompt-snippets/ai-sycophancy-check/)
+[신의 한 수 · 평균 밖의 대안 (이세돌)](/prompt-snippets/lee-sedol-move-78/) ➔ [AI 역질문 · 추천 이유 내재화 (신진서)](/prompt-snippets/shin-jinseo-ai-study/) ➔ [설명 깊이 · 내 말로 빈틈 찾기](/prompt-snippets/explanatory-depth-check/) ➔ [AI 동조 경계 · 아첨 걷어내기](/prompt-snippets/ai-sycophancy-check/)
 
 ---
 

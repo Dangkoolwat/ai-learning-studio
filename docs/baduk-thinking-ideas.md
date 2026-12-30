@@ -23,8 +23,8 @@
 - **이창호 9단 편과의 차이**:
   - `51%와 두터움 (이창호)` → 실패 타격이 적은 우위를 차곡차곡 누적
   - `78수 · 나만의 수 (이세돌)` → 평균 답 밖에서 의외의 돌파구와 실행 타이밍 탐색
-- **반영 완료**: `78수 발상 · 평균 밖의 대안 (이세돌)` ([lee-sedol-move-78.md](../pages/sections/prompt-snippets/lee-sedol-move-78.md)), `AI 역질문 · 추천 이유 내재화 (신진서)` ([shin-jinseo-ai-study.md](../pages/sections/prompt-snippets/shin-jinseo-ai-study.md))
-- **제목 (`content-guidelines.md` §5 준수)**: `78수 발상 · 평균 밖의 대안 (이세돌)`
+- **반영 완료**: `신의 한 수 · 평균 밖의 대안 (이세돌)` ([lee-sedol-move-78.md](../pages/sections/prompt-snippets/lee-sedol-move-78.md)), `AI 역질문 · 추천 이유 내재화 (신진서)` ([shin-jinseo-ai-study.md](../pages/sections/prompt-snippets/shin-jinseo-ai-study.md))
+- **제목 (`content-guidelines.md` §5 준수)**: `신의 한 수 · 평균 밖의 대안 (이세돌)`
 
 ### 신진서 9단 · AI 추천 이유 역질문하기
 - **검증 상태**: `미확인(Unverified)` (인터뷰·기보·구체 발언 1차 확인 필요)

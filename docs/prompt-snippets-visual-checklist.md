@@ -79,7 +79,7 @@
 | 상태 | 페이지 | 이미지 파일 |
 | --- | --- | --- |
 | 반영됨 | [AI 역질문 · 추천 이유 내재화 (신진서)](../pages/sections/prompt-snippets/shin-jinseo-ai-study.md) | `assets/images/prompt-snippets/shin-jinseo-ai-study/concept.webp` · `overview-banner.webp` |
-| 반영됨 | [78수 발상 · 평균 밖의 대안 (이세돌)](../pages/sections/prompt-snippets/lee-sedol-move-78.md) | `assets/images/prompt-snippets/lee-sedol-move-78/concept.webp` · `overview-banner.webp` |
+| 반영됨 | [신의 한 수 · 평균 밖의 대안 (이세돌)](../pages/sections/prompt-snippets/lee-sedol-move-78.md) | `assets/images/prompt-snippets/lee-sedol-move-78/concept.webp` · `overview-banner.webp` |
 | 반영됨 | [뗏목의 비유(筏喩) · 도구 점검 (불교)](../pages/sections/prompt-snippets/raft-simile.md) | `assets/images/prompt-snippets/raft-simile/concept.webp` · `overview-banner.webp` |
 | 반영됨 | [오사칠계(五事七計) · 승산 진단 (손자병법)](../pages/sections/prompt-snippets/sunzi-five-factors.md) | `assets/images/prompt-snippets/sunzi-five-factors/concept.webp` · `overview-banner.webp` |
 | 반영됨 | [블루오션 ERRC 그리드](../pages/sections/prompt-snippets/blue-ocean-errc.md) | `assets/images/prompt-snippets/blue-ocean-errc/concept.webp` |

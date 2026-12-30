@@ -747,7 +747,7 @@
         },
         {
           "id": "prompt-snippets-lee-sedol-move-78",
-          "label": "78수 발상 · 평균 밖의 대안 (이세돌)",
+          "label": "신의 한 수 · 평균 밖의 대안 (이세돌)",
           "description": "AI가 내놓은 무난한 추천 1~3안 바깥에서 전제를 흔드는 대안을 찾고 실제 맹점인지 무리수인지 실패 조건까지 검증합니다. (이세돌 9단 알파고 4국 응용)",
           "route": "/prompt-snippets/lee-sedol-move-78/",
           "group": "💡 발상 전환 & 아이디어"
