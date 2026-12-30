@@ -3850,6 +3850,19 @@
       "lang": "ko"
     },
     {
+      "id": "prompt-snippets-one-way-two-way-doors",
+      "title": "원웨이·투웨이 도어 · 결정 속도 (베이조스)",
+      "description": "되돌리기 어려운 결정(원웨이 도어)과 다시 돌아올 수 있는 결정(투웨이 도어)을 갈라 검증 깊이와 실행 속도를 조절합니다. (2015년 아마존 주주서한)",
+      "route": "/prompt-snippets/one-way-two-way-doors/",
+      "source": "pages/sections/prompt-snippets/one-way-two-way-doors.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 284,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "prompt-snippets-lee-sedol-move-78",
       "title": "신의 한 수 · 평균 밖의 대안 (이세돌)",
       "description": "AI가 내놓은 무난한 추천 1~3안 바깥에서 전제를 흔드는 대안을 찾고 실제 맹점인지 무리수인지 실패 조건까지 검증합니다. (이세돌 9단 알파고 4국 응용)",

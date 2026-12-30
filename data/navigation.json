@@ -896,6 +896,13 @@
           "group": "⚖️ 의사결정 & 비즈니스 전략"
         },
         {
+          "id": "prompt-snippets-one-way-two-way-doors",
+          "label": "원웨이·투웨이 도어 · 결정 속도 (베이조스)",
+          "description": "되돌리기 어려운 결정(원웨이 도어)과 다시 돌아올 수 있는 결정(투웨이 도어)을 갈라 검증 깊이와 실행 속도를 조절합니다. (2015년 아마존 주주서한)",
+          "route": "/prompt-snippets/one-way-two-way-doors/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략"
+        },
+        {
           "id": "prompt-snippets-backward-planning",
           "label": "마감에서 거꾸로 계획하기",
           "description": "완성 조건부터 거슬러 올라가 필요한 준비와 오늘 시작할 일을 정합니다.",
