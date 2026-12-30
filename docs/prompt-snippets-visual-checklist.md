@@ -2,7 +2,7 @@
 
 > **작성일:** 2026-12-27\
 > **최종 업데이트:** 2026-12-29\
-> **상태:** 총 70개 페이지(이미지 73장)에 개념도 반영됨. **체크리스트 43개 전체(1순위 16/16 · 2순위 16/16 · 3순위 11/11) + 체크리스트 외 27개 이미지 반영 완료**(브라우저 화면·프롬프트 복사 등 최종 검증 대기).\
+> **상태:** 총 88개 페이지(이미지 91장)에 개념도 반영됨. **체크리스트 43개 전체(1순위 16/16 · 2순위 16/16 · 3순위 11/11) + 체크리스트 외 45개 이미지 반영 완료**(브라우저 화면·프롬프트 복사 등 최종 검증 대기).\
 > **목적:** 프롬프트에 담긴 기법을 글과 그림으로 이해한 뒤 자신의 상황에 맞게 활용할 수 있도록 돕기.
 
 ## 이 문서를 사용하는 방법
@@ -12,7 +12,7 @@
 - 첫 시안은 **피시본, 만다라트, AI 위임 매트릭스**를 추천합니다. 원인도·격자·사분면을 각각 시험하며 그림의 정보량과 읽기 쉬운 글자 크기를 정합니다.
 - 첫 시안 진행: 세 페이지에 개념도를 반영하고 390px 모바일 화면을 확인했습니다. 만다라트에는 오타니 사례를 설명하는 별도 그림도 추가했습니다. 프롬프트 복사 기능의 실제 동작은 아직 확인하지 않아 항목은 미완료로 남깁니다.
 - 한 장에 모든 설명을 넣기보다 구조와 관계를 우선 보여 줍니다. 글과 이미지가 서로 보완하도록 기존 예시와 연결합니다.
-- 2026-12-29 기준 `pages/sections/prompt-snippets/`(총 107개 문서) 중 **70개 페이지에 이미지 73장**이 연결되어 있습니다(1순위 16/16 + 2순위 16/16 + 3순위 11/11 + 체크리스트 외 27개). 이후 작업 전에는 현재 파일 상태를 다시 확인합니다.
+- 2026-12-30 기준 `pages/sections/prompt-snippets/`(총 107개 문서) 중 **88개 페이지에 이미지 91장**이 연결되어 있습니다(1순위 16/16 + 2순위 16/16 + 3순위 11/11 + 체크리스트 외 45개). 이후 작업 전에는 현재 파일 상태를 다시 확인합니다.
 
 ## 1순위 · 구조가 핵심인 개념
 
@@ -72,7 +72,7 @@
 | [ ] | [베이즈·기댓값](../pages/sections/prompt-snippets/bayesian-expected-value.md) | 새 증거에 따른 판단 갱신과 선택 결과 비교를 구분해 표현. *(이미지 반영됨 `concept.webp`, 브라우저 화면·복사 기능 확인 대기)* |
 | [ ] | [바벨·안티프래질](../pages/sections/prompt-snippets/antifragile-barbell.md) | 취약·강건·안티프래질의 차이와 바벨 전략을 별도 영역에 표현. *(이미지 반영됨 `concept.webp`, 브라우저 화면·복사 기능 확인 대기)* |
 
-## 체크리스트 외 추가 반영 완료 (27개)
+## 체크리스트 외 추가 반영 완료 (45개)
 
 초기 체크리스트 작성 이후 별도로 개념도(`concept.webp`)를 제작해 페이지에 연결한 항목입니다.
 
@@ -105,6 +105,24 @@
 | 반영됨 | [오컴의 면도날 · 가정 덜어내기](../pages/sections/prompt-snippets/occams-razor.md) | `assets/images/prompt-snippets/occams-razor/concept.webp` |
 | 반영됨 | [한론의 면도날 · 악의 대신 오해](../pages/sections/prompt-snippets/hanlons-razor.md) | `assets/images/prompt-snippets/hanlons-razor/concept.webp` |
 | 반영됨 | [확신도 보정 · 내 확신 점검](../pages/sections/prompt-snippets/confidence-calibration.md) | `assets/images/prompt-snippets/confidence-calibration/concept.webp` |
+| 반영됨 | [인센티브 분석 (찰리 멍거)](../pages/sections/prompt-snippets/follow-incentives.md) | `assets/images/prompt-snippets/follow-incentives/concept.webp` |
+| 반영됨 | [망치 편향 깨기 (찰리 멍거)](../pages/sections/prompt-snippets/hammer-bias.md) | `assets/images/prompt-snippets/hammer-bias/concept.webp` |
+| 반영됨 | [롤라팔루자 편향 점검 (찰리 멍거)](../pages/sections/prompt-snippets/lollapalooza-check.md) | `assets/images/prompt-snippets/lollapalooza-check/concept.webp` |
+| 반영됨 | [외부 관점 기준율 (대니얼 카너먼)](../pages/sections/prompt-snippets/outside-view-baserate.md) | `assets/images/prompt-snippets/outside-view-baserate/concept.webp` |
+| 반영됨 | [설명 수준 바꾸기 (파인만 기법)](../pages/sections/prompt-snippets/change-level.md) | `assets/images/prompt-snippets/change-level/concept.webp` |
+| 반영됨 | [수평적 사고 (에드워드 드 보노)](../pages/sections/prompt-snippets/lateral-thinking.md) | `assets/images/prompt-snippets/lateral-thinking/concept.webp` |
+| 반영됨 | [자기 거리두기 · 솔로몬의 역설](../pages/sections/prompt-snippets/self-distancing.md) | `assets/images/prompt-snippets/self-distancing/concept.webp` |
+| 반영됨 | [부정적 수용력 · 결론 보류하기](../pages/sections/prompt-snippets/negative-capability.md) | `assets/images/prompt-snippets/negative-capability/concept.webp` |
+| 반영됨 | [초심 사고 · 처음 보듯 살피기](../pages/sections/prompt-snippets/beginners-mind.md) | `assets/images/prompt-snippets/beginners-mind/concept.webp` |
+| 반영됨 | [반대 의견 듣기 (악마의 변호인)](../pages/sections/prompt-snippets/listen-opposing.md) | `assets/images/prompt-snippets/listen-opposing/concept.webp` |
+| 반영됨 | [거절 공식 · 부드럽게 선 긋기](../pages/sections/prompt-snippets/positive-no.md) | `assets/images/prompt-snippets/positive-no/concept.webp` |
+| 반영됨 | [의사결정 일지 · 판단 근거 기록](../pages/sections/prompt-snippets/decision-journal.md) | `assets/images/prompt-snippets/decision-journal/concept.webp` |
+| 반영됨 | [예측 차이 회고 · 3줄 다음 행동](../pages/sections/prompt-snippets/prediction-gap-review.md) | `assets/images/prompt-snippets/prediction-gap-review/concept.webp` |
+| 반영됨 | [문서·표 주장과 수치 대조하기](../pages/sections/prompt-snippets/cross-check-docs.md) | `assets/images/prompt-snippets/cross-check-docs/concept.webp` |
+| 반영됨 | [리서치 브리핑 · 공식·외부 분리](../pages/sections/prompt-snippets/research-briefing.md) | `assets/images/prompt-snippets/research-briefing/concept.webp` |
+| 반영됨 | [피드백 요청 · 칭찬 빼고 받기](../pages/sections/prompt-snippets/effective-feedback.md) | `assets/images/prompt-snippets/effective-feedback/concept.webp` |
+| 반영됨 | [학습 목표 · 성과 부담 줄이기](../pages/sections/prompt-snippets/learning-goal.md) | `assets/images/prompt-snippets/learning-goal/concept.webp` |
+| 반영됨 | [경험을 나만의 자산으로 바꾸기](../pages/sections/prompt-snippets/experience-to-asset.md) | `assets/images/prompt-snippets/experience-to-asset/concept.webp` |
 
 ## 기존 개념도 확인
 
