@@ -868,6 +868,13 @@
           "featured": true
         },
         {
+          "id": "prompt-snippets-sunzi-five-factors",
+          "label": "손자병법 오사칠계(五事七計) 승산 진단",
+          "description": "새 일이나 경쟁에 뛰어들기 전에 도·천·지·장·법 5축(五事)과 7가지 비교 기준(七計)으로 승산을 먼저 가늠하고 부족한 조건을 보완합니다. (손자병법 시계편)",
+          "route": "/prompt-snippets/sunzi-five-factors/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략"
+        },
+        {
           "id": "prompt-snippets-backward-planning",
           "label": "마감에서 거꾸로 계획하기",
           "description": "완성 조건부터 거슬러 올라가 필요한 준비와 오늘 시작할 일을 정합니다.",

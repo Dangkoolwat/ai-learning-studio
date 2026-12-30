@@ -97,12 +97,12 @@
   - 중복 점검: KPT, 예측 차이 회고, 의사결정 일지와 구분한다.
   - 주의: 레노버 체계화, 알리바바 등 활용 사례 서술은 출처 확인 후 기재.
   - 담당/날짜:
-- [ ] **P3. 손자병법 오사칠계(五事七計) 승산 진단**
+- [x] **P3. 손자병법 오사칠계(五事七計) 승산 진단**
   - slug 제안: `sunzi-five-factors`
   - 그룹: `⚖️ 의사결정 & 비즈니스 전략`
   - 핵심: 도, 천, 지, 장, 법 5축으로 시작 전 승산을 점검한다.
   - 주의: 원문 해석은 『손자병법』 시계편 기준으로 확인한다.
-  - 담당/날짜:
+  - 담당/날짜: Gemini Helium / 2026-12-30 (초안 작성 + 시계편·군형편·모공편 검증 + 개념도·요약 배너 WebP 2장 반영)
 - [x] 기승전결(起承轉結) 4단 구성
   - slug 제안: `gi-seung-jeon-gyeol`
   - 그룹: `📣 말하기 · 설득 · 응수`
@@ -140,5 +140,5 @@
 | :--- | :--- | :--- | :--- |
 | P1 ERRC | Gemini Helium | 완료 | [blue-ocean-errc.md](../pages/sections/prompt-snippets/blue-ocean-errc.md) + 개념도 WebP 반영 |
 | P2 복판 |  | 대기 |  |
-| P3 오사칠계 |  | 대기 |  |
+| P3 오사칠계 | Gemini Helium | 완료 | [sunzi-five-factors.md](../pages/sections/prompt-snippets/sunzi-five-factors.md) + 개념도·요약 배너 WebP 2장 반영 |
 | P4 화쟁/징비록 | Gemini Helium | 모두 완료 | [hwajaeng-mediation.md](../pages/sections/prompt-snippets/hwajaeng-mediation.md) · [jingbirok-postmortem.md](../pages/sections/prompt-snippets/jingbirok-postmortem.md) |

@@ -3824,6 +3824,19 @@
       "lang": "ko"
     },
     {
+      "id": "prompt-snippets-sunzi-five-factors",
+      "title": "손자병법 오사칠계(五事七計) 승산 진단",
+      "description": "새 일이나 경쟁에 뛰어들기 전에 도·천·지·장·법 5축(五事)과 7가지 비교 기준(七計)으로 승산을 먼저 가늠하고 부족한 조건을 보완합니다. (손자병법 시계편)",
+      "route": "/prompt-snippets/sunzi-five-factors/",
+      "source": "pages/sections/prompt-snippets/sunzi-five-factors.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 279,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "prompt-snippets-gi-seung-jeon-gyeol",
       "title": "기승전결(起承轉結) 4단 구성",
       "description": "흔히 쓰지만 제대로 하기는 어려운 기승전결(起承轉結)에서 특히 핵심인 '전(轉)' 전환점을 의도적으로 설계해 끝까지 읽히는 글과 발표를 만듭니다.",
