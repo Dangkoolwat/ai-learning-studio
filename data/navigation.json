@@ -44,6 +44,12 @@
           "label": "독서·논문 메모 정리",
           "description": "가상 원문과 독서 메모를 직접 대조해 원문·해석 분리부터 의미 나무 구조화, 상관·인과 점검, 참여형 파인만 설명, 업무 보고서 연계까지 10단계로 정리합니다.",
           "route": "/ai-practice/reading-paper-notes/"
+        },
+        {
+          "id": "ai-practice-deal-contract-check",
+          "label": "중고거래·계약 조건 점검",
+          "description": "중고거래 글이나 생활 계약 문구를 두고 빠진 조건 역질문, 모호한 표현 점검, 되돌림 비용 확인, 거절·협상 메시지 작성까지 10단계로 연습합니다.",
+          "route": "/ai-practice/deal-contract-check/"
         }
       ]
     },

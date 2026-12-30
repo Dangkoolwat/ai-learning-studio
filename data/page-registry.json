@@ -990,6 +990,19 @@
       "lang": "ko"
     },
     {
+      "id": "ai-practice-deal-contract-check",
+      "title": "중고거래·계약 조건 점검",
+      "description": "중고거래 글이나 생활 계약 문구를 두고 빠진 조건 역질문, 모호한 표현 점검, 되돌림 비용 확인, 거절·협상 메시지 작성까지 10단계로 연습합니다.",
+      "route": "/ai-practice/deal-contract-check/",
+      "source": "pages/sections/ai-practice/deal-contract-check.md",
+      "type": "static-prompt",
+      "section": "ai-practice",
+      "order": 287,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "image-ai-travel-photo-diary",
       "title": "사진 한 장, 여행 일기 한 페이지",
       "description": "여행 사진 한 장을 러버스탬프와 나만의 기록이 담긴 아날로그 필드노트로 만들어 보세요.",
