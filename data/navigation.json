@@ -50,6 +50,12 @@
           "label": "중고거래·계약 조건 점검",
           "description": "중고거래 글이나 생활 계약 문구를 두고 빠진 조건 역질문, 모호한 표현 점검, 되돌림 비용 확인, 거절·협상 메시지 작성까지 10단계로 연습합니다.",
           "route": "/ai-practice/deal-contract-check/"
+        },
+        {
+          "id": "ai-practice-korean-editing-practice",
+          "label": "한국어 글 다듬기 · AI 티 빼기",
+          "description": "AI가 쓴 어색한 초안 하나를 두고 사실·말투 잠그기부터 번역투·이중 피동 제거, 원문 대조, 강도별 비교, 나만의 교정 프롬프트 완성까지 6단계로 연습합니다.",
+          "route": "/ai-practice/korean-editing-practice/"
         }
       ]
     },

@@ -78,6 +78,33 @@
 
 ---
 
+## 후속 작업 — 신규 6단계 실습 페이지 `한국어 글 다듬기 · AI 티 빼기` 생성
+
+- **생성·수정 파일**:
+  1. `pages/sections/ai-practice/korean-editing-practice.md` (신규 6단계 실습 페이지: 영어식 완료·진행 시제 `~해 왔습니다`·`~해 오고 있습니다`, 일본어 번역투 `~에 있어서`·`~라고 하는`·`~하지 않으면 안 됩니다`·`~의` 겹침, `/humanize-korean` 핵심 패턴, 원문 대조 검수, 3종 강도 비교 & 내 말투 입히기, 1장 프롬프트 조립)
+  2. `data/navigation.json` (`ai-practice` 하위 메뉴 등록)
+  3. `data/page-registry.json` (`order: 288`, `ai-practice-korean-editing-practice` 등록)
+- **검증 중 수정**: `audit_prompts.py`에서 `h2 -> h4` 헤딩 건너뛰기 경고 6건 발견 → `### 이번 단계에서 확인할 점`을 `## 이번 단계에서 확인할 점`으로 수정해 `heading_lint_allowlist.json` 예외 추가 없이 경고 0건 달성
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0 (에러 0건, 경고 0건)
+  - `python3 -m unittest tests/test_audit_prompts.py tests/test_data_consistency.py -q`: 22 tests `OK`
+  - `dist/ai-practice/korean-editing-practice/index.html`: 깨진 `**` 0건, `&gt;` 0건, 프롬프트 복사 카드 6개, 독립 `prompt-item__source` 박스 확인
+
+---
+
+## 후속 작업 — 일본어 번역투 패턴 보강 (나무위키 「번역체 문장/일본어」 참고)
+
+- **변경 파일**:
+  1. `pages/sections/ai-practice/korean-editing-practice.md` (가상 초안·3단계 프롬프트·확인 포인트에 `~의 경우`, `~로부터`, `~에 다름 아니다`, `~고 생각합니다`·`~해 버리다` 남발, 사물·추상명사 불필요한 복수 `~들` 보강)
+  2. `pages/sections/ai-assistant/korean-editor-guide.md` (4절 `번역투와 조사`에 일본어 번역투 세부 교정 기준 1줄 추가)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0 (에러 0건, 경고 0건)
+  - `python3 -m unittest tests/test_audit_prompts.py tests/test_data_consistency.py -q`: 22 tests `OK`
+
+---
+
 ## 후속 작업 — 커밋 `991e134` 독립 검토 피드백 반영 (`korean-editor-guide.md`, `korean-editor.md`)
 
 - **변경 파일**:
@@ -107,3 +134,39 @@
   - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
   - `python3 scripts/audit_prompts.py`: 종료 코드 0 (에러 0건, 경고 0건)
   - 문서상 규칙 검토: `향후 매출 증가가 기대되어진다.` → `향후 매출 증가가 기대된다.`(충돌 없음), `내일 만나자.` + 존댓말 변경 요청 → `내일 만나요.`(충돌 없음)
+
+---
+
+## 후속 작업 — `korean-editing-practice.md` 독립 검토 결과 전면 반영
+
+- **변경 파일**: `pages/sections/ai-practice/korean-editing-practice.md` (기존 6단계·프롬프트 6개·가상 초안 원문·메타데이터 보존)
+  1. 도입부·1단계: Zero-shot 정확한 정의("원하는 답변의 예시를 보여 주지 않고 바로 요청하는 방식") + 최소 조건 비교 기준 설명, AI 문체 표현의 문맥 의존성 안내, 실제 글 연습 시 개인정보·사내 기밀·고객 정보 마스킹 안내 추가
+  2. 가상 초안 안내·2단계: 6가지 고정 정보(모임명, 일시, 장소, 신청 기한 5월 19일까지, 신청 방법 사내 메신저, 핵심 개념어 비동기 소통) 일관 반영, 말투 선택지에 `원래 말투 유지` 추가
+  3. 3단계: `korean-editor-guide.md` 기준과 일치하는 조건부 교정 원칙(지속성·진행·확정 일정·가능성/허락/추측/의도/확실성·3어절 이상 관형구·필요한 피동·행위 주체 생성 금지·형식명사·괄호 영어 예외·일본어 번역투 문맥 판단·실제 수정 최대 3개) 반영, 과교정 비교 예시 3종 추가, 체크리스트 판단 기준 개선
+  4. 4단계: 8가지 검수 기준(개수 일치)으로 확장(행동 정보 누락, 시점·지속성, 가능성→확정, 행위 주체, 지정 말투·높임 단계 일치 포함), 학습자 직접 확인 및 수정 불필요 시 3단계 결과 5단계 직행 명시
+  5. 5단계: 버전 B 자동 고정 삭제, A·B·C 제시→장단점 설명→학습자 선택 대기→선택 버전 기준 다듬기+예시 문장 말투 반영→6단계 연계 흐름 구축, 학습자 답변 예시 추가, 사전 신청 조건 준수 예시 문장으로 교체
+  6. 6단계: 11가지 원칙을 15줄 이내로 통합, `"[여기에 다듬을 글 붙여넣기]"` 제거 → `'다듬을 글:'` + 빈 줄 지시로 수정, 새 대화창 실전 검증 활동 및 성찰 질문 3개 추가
+  7. 마크다운·용어: 일반 본문·목록의 미지원 인라인 백틱 72개 전면 제거(0건), 입문자 친화적 용어로 정돈, `h2 -> h4` 경고 2건(`학습자 답변 예시`, `완성한 프롬프트 실전 검증하기`) `##`으로 바로잡아 경고 0건 달성
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0 (에러 0건, 경고 0건)
+  - `python3 -m unittest discover -s tests -p "test_*.py" -q`: 종료 코드 0 (`Ran 112 tests`, `OK (skipped=5)`)
+  - HTML 점검(`dist/ai-practice/korean-editing-practice/index.html`): 본문·목록 백틱 `0`, 깨진 `**` `False`, `&gt;` `False`, 프롬프트 카드 `6`, 6단계 원문 입력칸 칩 `False`, 독립 `Source` 박스 `True`
+  - 5단계 A/C 선택 → 6단계 연계 시나리오: 문서상 규칙 검토 결과 충돌 없음 (외부 AI 실실행 검증 미수행)
+
+---
+
+## 후속 작업 — `korean-editing-practice.md` 독립 재검토 잔여 3건 최소 수정
+
+- **변경 파일**: `pages/sections/ai-practice/korean-editing-practice.md` (`+46/-29`)
+  1. 가상 초안 vs 학습자 직접 작성 글 구분 (2~6단계): 가상 초안이면 6가지 고정 정보 유지, 다른 글이면 해당 원문의 핵심 사실·행동 정보 유지 및 가상 초안 전용 정보 혼입 금지, 6단계 실전 검증에서 자신의 글로 실습 시 최초 자신의 원문 재입력 안내
+  2. 5단계 선택 입력칸 기본값 해결: `"[예시 없음]"`으로 변경, 기존 예시 문장을 프롬프트 바깥 학습 안내로 이동, `'예시 없음'`/빈 값 시 무시 및 실제 입력 시에만 말투·리듬 참고(사실·내용 혼입 금지) 명시
+  3. 6단계 재사용 프롬프트 독립성 보장: 새 대화창 단독 실행 원칙(`'앞에서 정한 조건'`, `'5단계에서 선택한 말투'`, `'버전 A/B/C'` 금지 → 구체적 교정 지시문 변환), 독서 모임 고유 정보 제외, 6단계 체크리스트에 독립 이해 질문 추가
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
+  - HTML 점검(`dist/ai-practice/korean-editing-practice/index.html`):
+    - 5단계 입력칸: `data-value="예시 없음" data-placeholder="예시 없음"` 정상 렌더링
+    - 5단계 최종 미리보기: `- 내가 직접 고쳐 본 예시 문장(선택): "예시 없음"` 정상 출력
+    - 본문 백틱 `0`, 깨진 `**` `False`, `&gt;` `False`, 프롬프트 카드 `6`, 6단계 원문 입력칸 `False`
+  - 5가지 시나리오(①~⑤): 문서상 규칙 검토 결과 충돌 없음 (외부 AI 실실행 검증 미수행)
