@@ -75,3 +75,35 @@
 - **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
   - `python3 scripts/build.py`: 종료 코드 0 (303 pages, 235 assets, 303 routes)
   - `python3 scripts/audit_prompts.py`: 종료 코드 0
+
+---
+
+## 후속 작업 — 커밋 `991e134` 독립 검토 피드백 반영 (`korean-editor-guide.md`, `korean-editor.md`)
+
+- **변경 파일**:
+  1. `pages/sections/ai-assistant/korean-editor-guide.md`:
+     - 51행 ChatGPT 프로젝트 전용 메모리(Project-only memory) 설명 정확화 (같은 프로젝트 내 다른 대화 참고 가능, 프로젝트 밖 대화 및 기존 개인 메모리 미참고)
+     - 2절 `교정 우선순위` 5항목 명시 (뜻·사실·핵심 개념어 최우선 → 사용자 명시 말투·수정 범위 우선 → 원문 말투 유지 → 어색할 때만 세부 기준 적용 → 의미·확실성·시점·행위 주체 변경 시 원문 유지)
+     - 4절 긴 관형구(어절 수 기준 기계적 적용 금지), 피동·사물 주어(없는 행위 주체 생성 금지), 완료·진행·예정(지속·진행·확정 일정 유지), 형식명사 결말(설명·정의·강조 예외), 괄호 영어 병기(인용문·공식 명칭·전문 용어 구분·의미 전달 예외) 보강
+     - 기존 핵심 10원칙, 6항 최종 점검, 커밋 이후 추가된 일본어 번역투 1줄 보존
+  2. `pages/sections/ready-to-use/korean-editor.md`:
+     - `교정 우선순위` 4항목 명시 및 말투·높임 단계 규칙 명확화 (별도 요청 없으면 원래 높임 단계 유지, 명시 요청 시 따름)
+     - 완료·진행·예정·가능성 표현 원문 유지 조건 명시 및 무조건 치환 예시 제거·조건부 정리
+     - 출력 형식 2번을 최대 3개(수정 전 / 수정 후 / 이유), 고칠 곳 없으면 원문 유지로 보강
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0 (에러 0건, 경고 0건)
+  - `python3 -m unittest discover -s tests -p "test_*.py" -q`: 종료 코드 0 (112 tests, `OK (skipped=5)`)
+  - 7개 검증 예문(①~⑦): 두 프롬프트 문서상 규칙 충돌 0건 확인 (실제 외부 AI 실행 검증은 미수행, 문서상 규칙 검토)
+
+---
+
+## 후속 작업 — 독립 재검토 잔여 충돌 2곳 최소 수정 (`korean-editor-guide.md`)
+
+- **변경 파일**: `pages/sections/ai-assistant/korean-editor-guide.md` (`+2/-2`)
+  1. 80행 핵심 10원칙 6번: 명시적 말투·높임 단계 변경 요청 우선 + 별도 요청 없을 때 원문 유지로 정합화
+  2. 157행 겹친 피동 교정 기준: `"기대되어진다" → "기대된다"`로 수정 및 피동 표현이 필요한 문장의 억지 능동문 변환 금지 명시
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0 (에러 0건, 경고 0건)
+  - 문서상 규칙 검토: `향후 매출 증가가 기대되어진다.` → `향후 매출 증가가 기대된다.`(충돌 없음), `내일 만나자.` + 존댓말 변경 요청 → `내일 만나요.`(충돌 없음)
