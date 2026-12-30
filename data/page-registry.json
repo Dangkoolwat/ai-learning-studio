@@ -3486,19 +3486,6 @@
       "lang": "ko"
     },
     {
-      "id": "writing-masters-han-kang-sensory-writing",
-      "title": "한강: 감각과 기억으로 쓰는 문장",
-      "description": "감각과 사물에서 장면을 떠올리고 군더더기를 덜어 내며 기억을 조심스럽게 쓰는 연습을 합니다.",
-      "route": "/writing-masters/han-kang-sensory-writing/",
-      "source": "pages/sections/writing-masters/han-kang-sensory-writing.md",
-      "type": "static-prompt",
-      "section": "writing-masters",
-      "order": 280,
-      "navigation": true,
-      "status": "published",
-      "lang": "ko"
-    },
-    {
       "id": "writing-masters-eunyu-writing-frontline",
       "title": "은유 작가: 글쓰기의 최전선",
       "description": "거창한 주장이나 남의 말 대신 내가 겪은 경험에서 글을 시작하도록 초안을 점검합니다.",
