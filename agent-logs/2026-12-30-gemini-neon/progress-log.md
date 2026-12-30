@@ -183,3 +183,26 @@
   - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
   - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
   - `python3 -m unittest tests/test_audit_prompts.py -q`: 14 tests `OK`
+
+---
+
+## 후속 작업 — `korean-editing-practice.md` 하단 링크 하이퍼링크 색상 복구 (방안 A)
+
+- **변경 파일**: `pages/sections/ai-practice/korean-editing-practice.md` (`+3/-3`)
+  - 하단 `실습 마무리: 바로 실전에 이어 쓰기` 3개 링크에서 `**` 제거 (`<a href="...">...</a>` 일반 하이퍼링크로 통일하여 하이퍼링크 색상 정상 적용)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
+
+---
+
+## 후속 작업 — 전체 사이트 `[**링크**](경로)` 잔여 3개 파일 일반 링크 통일
+
+- **변경 파일**:
+  1. `pages/sections/ai-practice/reading-paper-notes.md` (472행)
+  2. `pages/sections/ai-practice/deal-contract-check.md` (465~466행)
+  3. `pages/sections/ai-practice/work-report-email.md` (439행)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
+  - `rg -n "\[\*\*[^\]]+\*\*\]\(" pages/`: 0건 확인

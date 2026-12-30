@@ -355,6 +355,6 @@ description: 5단계에서 선택한 수정 강도와 말투, 핵심 교정 원�
 
 원리를 직접 체험해 보았다면, 이제 매번 조건을 다시 적지 않고 아래 완성 도구를 바로 활용할 수 있습니다.
 
-- [**1회용 맞춤형 한국어 교정**](/ready-to-use/korean-editor/) — 용도·독자·말투·강도 칩만 클릭해 한 번에 복사해서 쓰는 완성형 프롬프트
-- [**자연스러운 한국어 다듬기 지침서**](/ai-assistant/korean-editor-guide/) — ChatGPT Projects, Claude Projects, Gemini 스킬에 등록해 두고 계속 쓰는 전용 교정 지침서
-- [**업무 보고서·메일 다듬기**](/ai-practice/work-report-email/) — 거친 업무 메모를 두괄식 보고서와 3종 발송 초안으로 다듬는 10단계 실습
+- [1회용 맞춤형 한국어 교정](/ready-to-use/korean-editor/) — 용도·독자·말투·강도 칩만 클릭해 한 번에 복사해서 쓰는 완성형 프롬프트
+- [자연스러운 한국어 다듬기 지침서](/ai-assistant/korean-editor-guide/) — ChatGPT Projects, Claude Projects, Gemini 스킬에 등록해 두고 계속 쓰는 전용 교정 지침서
+- [업무 보고서·메일 다듬기](/ai-practice/work-report-email/) — 거친 업무 메모를 두괄식 보고서와 3종 발송 초안으로 다듬는 10단계 실습
