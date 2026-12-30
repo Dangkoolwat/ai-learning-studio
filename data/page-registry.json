@@ -964,6 +964,32 @@
       "lang": "ko"
     },
     {
+      "id": "ai-practice-work-report-email",
+      "title": "업무 보고서·메일 다듬기",
+      "description": "거친 업무 메모 하나를 진단부터 두괄식 구조화, 상대 눈높이 점검, 아첨 없는 최종 검수, 상황별 3종 발송 초안까지 10단계로 다듬습니다.",
+      "route": "/ai-practice/work-report-email/",
+      "source": "pages/sections/ai-practice/work-report-email.md",
+      "type": "static-prompt",
+      "section": "ai-practice",
+      "order": 285,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "ai-practice-reading-paper-notes",
+      "title": "독서·논문 메모 정리",
+      "description": "가상 원문과 독서 메모를 직접 대조해 원문·해석 분리부터 의미 나무 구조화, 상관·인과 점검, 참여형 파인만 설명, 업무 보고서 연계까지 10단계로 정리합니다.",
+      "route": "/ai-practice/reading-paper-notes/",
+      "source": "pages/sections/ai-practice/reading-paper-notes.md",
+      "type": "static-prompt",
+      "section": "ai-practice",
+      "order": 286,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "image-ai-travel-photo-diary",
       "title": "사진 한 장, 여행 일기 한 페이지",
       "description": "여행 사진 한 장을 러버스탬프와 나만의 기록이 담긴 아날로그 필드노트로 만들어 보세요.",

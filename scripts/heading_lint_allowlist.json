@@ -90,6 +90,46 @@
         "reason": "prompt-card-h2-before-h4"
       }
     ],
+    "ai-practice/work-report-email/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "이번 단계에서 확인할 점",
+        "reason": "prompt-card-h2-before-h4"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "AI가 질문 2가지를 하면 이렇게 답하세요",
+        "reason": "prompt-card-h2-before-h4"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "실제 발송 전 사람이 반드시 확인해야 할 항목",
+        "reason": "prompt-card-h2-before-h4"
+      }
+    ],
+    "ai-practice/reading-paper-notes/index.html": [
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "이번 단계에서 확인할 점",
+        "reason": "prompt-card-h2-before-h4"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "7-B. 독자 눈높이 3줄 설명으로 다듬기",
+        "reason": "prompt-card-h2-before-h4"
+      },
+      {
+        "from": 2,
+        "to": 4,
+        "heading": "다음 실습으로 바로 넘어가기",
+        "reason": "prompt-card-h2-before-h4"
+      }
+    ],
     "image-ai/3d-career-character/index.html": [
       {
         "from": 2,
