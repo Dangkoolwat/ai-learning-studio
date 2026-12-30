@@ -2,7 +2,7 @@
 
 > **작성일:** 2026-12-27\
 > **최종 업데이트:** 2026-12-29\
-> **상태:** 총 50개 페이지(이미지 53장)에 개념도 반영됨. **체크리스트 43개 전체(1순위 16/16 · 2순위 16/16 · 3순위 11/11) 이미지 반영 완료**(브라우저 화면·프롬프트 복사 등 최종 검증 대기), 체크리스트 외 7개 페이지 추가 반영.\
+> **상태:** 총 70개 페이지(이미지 73장)에 개념도 반영됨. **체크리스트 43개 전체(1순위 16/16 · 2순위 16/16 · 3순위 11/11) + 체크리스트 외 27개 이미지 반영 완료**(브라우저 화면·프롬프트 복사 등 최종 검증 대기).\
 > **목적:** 프롬프트에 담긴 기법을 글과 그림으로 이해한 뒤 자신의 상황에 맞게 활용할 수 있도록 돕기.
 
 ## 이 문서를 사용하는 방법
@@ -12,7 +12,7 @@
 - 첫 시안은 **피시본, 만다라트, AI 위임 매트릭스**를 추천합니다. 원인도·격자·사분면을 각각 시험하며 그림의 정보량과 읽기 쉬운 글자 크기를 정합니다.
 - 첫 시안 진행: 세 페이지에 개념도를 반영하고 390px 모바일 화면을 확인했습니다. 만다라트에는 오타니 사례를 설명하는 별도 그림도 추가했습니다. 프롬프트 복사 기능의 실제 동작은 아직 확인하지 않아 항목은 미완료로 남깁니다.
 - 한 장에 모든 설명을 넣기보다 구조와 관계를 우선 보여 줍니다. 글과 이미지가 서로 보완하도록 기존 예시와 연결합니다.
-- 2026-12-29 기준 `pages/sections/prompt-snippets/`(총 107개 문서) 중 **50개 페이지에 이미지 53장**이 연결되어 있습니다(1순위 16/16 + 2순위 16/16 + 3순위 11/11 + 체크리스트 외 7개). 이후 작업 전에는 현재 파일 상태를 다시 확인합니다.
+- 2026-12-29 기준 `pages/sections/prompt-snippets/`(총 107개 문서) 중 **70개 페이지에 이미지 73장**이 연결되어 있습니다(1순위 16/16 + 2순위 16/16 + 3순위 11/11 + 체크리스트 외 27개). 이후 작업 전에는 현재 파일 상태를 다시 확인합니다.
 
 ## 1순위 · 구조가 핵심인 개념
 
@@ -72,7 +72,7 @@
 | [ ] | [베이즈·기댓값](../pages/sections/prompt-snippets/bayesian-expected-value.md) | 새 증거에 따른 판단 갱신과 선택 결과 비교를 구분해 표현. *(이미지 반영됨 `concept.webp`, 브라우저 화면·복사 기능 확인 대기)* |
 | [ ] | [바벨·안티프래질](../pages/sections/prompt-snippets/antifragile-barbell.md) | 취약·강건·안티프래질의 차이와 바벨 전략을 별도 영역에 표현. *(이미지 반영됨 `concept.webp`, 브라우저 화면·복사 기능 확인 대기)* |
 
-## 체크리스트 외 추가 반영 완료 (7개)
+## 체크리스트 외 추가 반영 완료 (27개)
 
 초기 체크리스트 작성 이후 별도로 개념도(`concept.webp`)를 제작해 페이지에 연결한 항목입니다.
 
@@ -85,6 +85,26 @@
 | 반영됨 | [화쟁(和諍) 중재 분석 (원효대사)](../pages/sections/prompt-snippets/hwajaeng-mediation.md) | `assets/images/prompt-snippets/hwajaeng-mediation/concept.webp` |
 | 반영됨 | [‘해봤어?’ 유조선 공법 (정주영)](../pages/sections/prompt-snippets/tanker-bypass.md) | `assets/images/prompt-snippets/tanker-bypass/concept.webp` |
 | 반영됨 | [추격·도약의 세 가지 경로 (이근)](../pages/sections/prompt-snippets/catch-up-strategy.md) | `assets/images/prompt-snippets/catch-up-strategy/concept.webp` |
+| 반영됨 | [파레토 80/20 · 핵심 우선순위](../pages/sections/prompt-snippets/pareto-priority.md) | `assets/images/prompt-snippets/pareto-priority/concept.webp` |
+| 반영됨 | [멱법칙 · 강점 한 점 돌파](../pages/sections/prompt-snippets/power-law-focus.md) | `assets/images/prompt-snippets/power-law-focus/concept.webp` |
+| 반영됨 | [안전마진 점검 (벤저민 그레이엄)](../pages/sections/prompt-snippets/margin-of-safety.md) | `assets/images/prompt-snippets/margin-of-safety/concept.webp` |
+| 반영됨 | [능력 범위 확인 (워런 버핏)](../pages/sections/prompt-snippets/circle-of-competence.md) | `assets/images/prompt-snippets/circle-of-competence/concept.webp` |
+| 반영됨 | [숨은 가정 찾기 (제1원리 사고)](../pages/sections/prompt-snippets/audit-assumptions.md) | `assets/images/prompt-snippets/audit-assumptions/concept.webp` |
+| 반영됨 | [사전 부검 · 미리 실패해 보기](../pages/sections/prompt-snippets/pre-mortem.md) | `assets/images/prompt-snippets/pre-mortem/concept.webp` |
+| 반영됨 | [가설 주도 문제해결 (맥킨지)](../pages/sections/prompt-snippets/hypothesis-driven.md) | `assets/images/prompt-snippets/hypothesis-driven/concept.webp` |
+| 반영됨 | [SMART · 측정 가능한 목표](../pages/sections/prompt-snippets/smart-goals.md) | `assets/images/prompt-snippets/smart-goals/concept.webp` |
+| 반영됨 | [개인 OKR · 목표와 핵심 결과](../pages/sections/prompt-snippets/personal-okr.md) | `assets/images/prompt-snippets/personal-okr/concept.webp` |
+| 반영됨 | [파소나 법칙 · 행동 유도 글쓰기](../pages/sections/prompt-snippets/pasona-persuasion.md) | `assets/images/prompt-snippets/pasona-persuasion/concept.webp` |
+| 반영됨 | [엘리베이터 피치 · 30초 압축](../pages/sections/prompt-snippets/elevator-pitch.md) | `assets/images/prompt-snippets/elevator-pitch/concept.webp` |
+| 반영됨 | [습관 설계 · 시작·연결·즐거움](../pages/sections/prompt-snippets/habit-design.md) | `assets/images/prompt-snippets/habit-design/concept.webp` |
+| 반영됨 | [안설 · 원문과 해석 분리 (정약용)](../pages/sections/prompt-snippets/anseol-research-analysis.md) | `assets/images/prompt-snippets/anseol-research-analysis/concept.webp` |
+| 반영됨 | [법고창신(法古創新) · 기존 방식 개선 (박지원)](../pages/sections/prompt-snippets/beopgo-changsin.md) | `assets/images/prompt-snippets/beopgo-changsin/concept.webp` |
+| 반영됨 | [프레임 역전 응수 (사명대사)](../pages/sections/prompt-snippets/frame-reversal-reply.md) | `assets/images/prompt-snippets/frame-reversal-reply/concept.webp` |
+| 반영됨 | [기획안 허점 직언 (조선 사간원)](../pages/sections/prompt-snippets/saganwon-red-teaming.md) | `assets/images/prompt-snippets/saganwon-red-teaming/concept.webp` |
+| 반영됨 | [강철인간 논증 · 최강 반론](../pages/sections/prompt-snippets/steelman.md) | `assets/images/prompt-snippets/steelman/concept.webp` |
+| 반영됨 | [오컴의 면도날 · 가정 덜어내기](../pages/sections/prompt-snippets/occams-razor.md) | `assets/images/prompt-snippets/occams-razor/concept.webp` |
+| 반영됨 | [한론의 면도날 · 악의 대신 오해](../pages/sections/prompt-snippets/hanlons-razor.md) | `assets/images/prompt-snippets/hanlons-razor/concept.webp` |
+| 반영됨 | [확신도 보정 · 내 확신 점검](../pages/sections/prompt-snippets/confidence-calibration.md) | `assets/images/prompt-snippets/confidence-calibration/concept.webp` |
 
 ## 기존 개념도 확인
 
