@@ -206,3 +206,35 @@
   - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
   - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
   - `rg -n "\[\*\*[^\]]+\*\*\]\(" pages/`: 0건 확인
+
+---
+
+## 후속 작업 — `korean-editing-practice.md` 가상 초안 줄바꿈 폭 축소 (방안 1)
+
+- **변경 파일**: `pages/sections/ai-practice/korean-editing-practice.md` (`+16/-7`)
+  - 가상 초안 `<pre><code>` 원문 글자는 유지한 채 9줄(최대 114자) → 18줄(최대 51자)로 줄바꿈하여 가로 넘침 해소
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
+
+---
+
+## 후속 작업 — `korean-editing-practice.md` 2~6단계 프롬프트 블록 가독성 줄바꿈 정리
+
+- **변경 파일**: `pages/sections/ai-practice/korean-editing-practice.md` (`+54/-23`)
+  - 2~6단계 프롬프트 블록 내부의 200~320자 긴 규칙 문장을 하위 불릿(`- `)과 문장 단위 줄바꿈으로 정리 (모든 규칙·드롭다운·입력칸·예외 조항 100% 보존)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
+
+---
+
+## 후속 작업 — `assets/css/site.css` `.practice-step-card pre code` 워드랩 적용 (고위험 Override 승인)
+
+- **Override 기록**: 공통 스타일시트(`assets/css/site.css`) 수정으로 고위험(High) 작업에 해당하며, 사용자 명시적 승인("옵션2 한번 적용할래?") 하에 현재 모델로 단일 세션 보상 검증 수행
+- **변경 파일**: `assets/css/site.css` (`+2/-0`, 2411~2419행)
+  - `.practice-step-card pre code`에 `white-space: pre-wrap; overflow-wrap: anywhere;` 추가하여 일반 ` ```text ` 박스도 카드 너비에 맞춰 자동 줄바꿈되도록 개선 (`Core Prompt Layout Structure` 미변경)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (304 pages, 235 assets, 304 routes)
+  - `python3 scripts/audit_prompts.py --strict`: 종료 코드 0 (에러 0건, 경고 0건)
+  - `python3 -m unittest discover -s tests -p "test_*.py" -q`: 종료 코드 0 (`Ran 112 tests`, `OK (skipped=5)`)
