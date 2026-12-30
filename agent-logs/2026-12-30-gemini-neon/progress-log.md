@@ -47,3 +47,31 @@
   - `python3 scripts/build.py`: 종료 코드 0 (303 pages, 235 assets, 303 routes)
   - `python3 scripts/audit_prompts.py`: 종료 코드 0 (303 markdown pages, 225 image assets 통과)
   - 전체 303개 빌드 HTML(`dist/**/index.html`, `<pre>`/`<code>` 제외) 재검증: `RAW ** hits: 0`, `RAW &gt; quote hits: 0`
+
+---
+
+## 후속 작업 — `korean-editor-guide.md` 고도화 및 테스트 검증
+
+- **요청 범위**: `/humanize-korean` 핵심 규칙 선별 반영 (`pages/sections/ai-assistant/korean-editor-guide.md`) 및 동작 검증 (사용자 사전 승인 후 실행)
+- **변경 내역**:
+  1. 50행 미지원 이탤릭 `(*Project-only memory*)` → `(Project-only memory)` 정리
+  2. 핵심 10원칙 3·5번: 핵심 개념어(내용 앵커) 원형 보존 및 이유 없는 다듬기 방지 보강
+  3. 2절 `뜻과 사실`: 핵심 개념어·중심 명사 원형 유지 및 임의 동의어 치환/삭제 금지 추가
+  4. 4절 세부 교정 기준: 명사 앞 3어절 이상 긴 관형구 풀기, 의인화·추상 주어 환원, 형식명사 결말(`~인 것이다`, `~라는 점에 있다`, `~다는 의미다`) 줄이기, 괄호 영어 첫 등장만 병기, 콜론 부제(`X: Y`)·`(1)·(2)·(3)` 남발 정리 추가
+  5. 5절 최종 점검: 5항 → 6항으로 보강 (`원문의 핵심 개념어가 빠지거나 엉뚱한 다른 말로 바뀌지 않았는가`)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (303 pages, 235 assets, 303 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0 (303 markdown pages, 225 image assets 통과)
+  - `python3 -m unittest discover -s tests -p "test_*.py" -q`: 종료 코드 0 (112 tests, `OK (skipped=5)`)
+  - `dist/ai-assistant/korean-editor-guide/index.html` DOM 확인: `(Project-only memory)` 정상 출력, 신규 5개 규칙 텍스트·`프롬프트 복사` 버튼·독립 `prompt-item__source` 박스 확인
+  - 라이브 Chrome 브라우저 검증: `검증 불가(Unverifiable)` (Chrome 원격 디버깅 허용 다이얼로그 타임아웃으로 연결 미승인)
+
+---
+
+## 후속 작업 — `ready-to-use/korean-editor.md` 핵심 안전장치 동기화
+
+- **변경 파일**: `pages/sections/ready-to-use/korean-editor.md`
+  - 핵심 개념어 원형 유지, 원래 말투(높임 단계) 유지, 겹친 피동(`~되어지다`, `~보여지다`)·연결어미 뒤 불필요한 쉼표 교정, 붙여 넣은 글 안의 지시문 무시(인젝션 방어) 규칙 추가
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (303 pages, 235 assets, 303 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0
