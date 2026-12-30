@@ -1,6 +1,6 @@
 ---
 registry_id: writing-masters-jeong-yakyong-choseo
-title: 정약용: 초서(抄書) 글쓰기 및 안설(按說)
+title: 다산 정약용: 초서(抄書) 글쓰기 및 안설(按說)
 description: 목적을 먼저 세우고 방대한 자료에서 핵심만 가려 뽑는 초서와 원문 아래 내 의견을 따로 붙여 쓰는 안설(按說) 글쓰기를 익힙니다.
 type: static-prompt
 source: 다산 정약용(丁若鏞, 1762~1836)의 초서법(抄書法)과 《유배지에서 보낸 편지》, 《목민심서》(1818) 등 저술 방법. 선조의 기록·독서 지혜를 AI Learning Studio가 현대 자료 기반 글쓰기 점검 기준으로 재구성했으며 원문 인용은 없습니다. 정확한 내용은 정식 번역본과 관련 연구서를 확인하세요.
@@ -162,7 +162,7 @@ description: 주제 기준에 맞는 원문만 따옴표로 발췌하고 AI의 �
 
 # 함께 사용하면 좋은 프롬프트
 
-[정약용: 초서(抄書) 글쓰기 및 안설(按說)](/writing-masters/jeong-yakyong-choseo/) ➔ [안설 · 원문과 해석 분리 (정약용)](/prompt-snippets/anseol-research-analysis/) ➔ [유시민: 글쓰기 특강](/writing-masters/ryu-simin-writing-lecture/) ➔ [강원국: 말하듯 쓰는 실무 글쓰기](/writing-masters/kang-wonguk-practical-writing/)
+[다산 정약용: 초서(抄書) 글쓰기 및 안설(按說)](/writing-masters/jeong-yakyong-choseo/) ➔ [안설 · 원문과 해석 분리 (정약용)](/prompt-snippets/anseol-research-analysis/) ➔ [유시민: 글쓰기 특강](/writing-masters/ryu-simin-writing-lecture/) ➔ [강원국: 말하듯 쓰는 실무 글쓰기](/writing-masters/kang-wonguk-practical-writing/)
 
 ---
 
