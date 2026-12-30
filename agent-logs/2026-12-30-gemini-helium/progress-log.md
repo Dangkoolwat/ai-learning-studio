@@ -31,3 +31,9 @@
 - 첨부 원본 2장 우하단에 미세한 Gemini 반짝이 워터마크가 남아 있음 (원본 훼손 방지를 위해 별도 크롭/리터칭 없이 변환).
 - `git commit` 및 `git push`는 사용자 지시 없으므로 미실행.
 - 후속 수정: 본문 렌더러가 `>` 인용문과 인라인 백틱을 변환하지 않고 원문(`&gt;`, `` ` ``)으로 노출하는 문제 4곳 수정 완료 (`sunzi-five-factors.md`).
+
+## 추가 작업: 뗏목의 비유(筏喩) 등록 및 아이디어 문서 정리
+- 신규: `pages/sections/prompt-snippets/raft-simile.md`, `assets/images/prompt-snippets/raft-simile/concept.webp` (`1400×787`, `42.5 KB`), `overview-banner.webp` (`1400×787`, `52.6 KB`)
+- 신규: `docs/buddhist-thinking-ideas.md`, `docs/chinese-classics-life-wisdom-ideas.md`
+- 수정: `data/navigation.json`, `data/page-registry.json` (`order: 281`, 한강 항목 미스테이징 유지), `docs/prompt-snippets-visual-checklist.md` (109개 문서, 90개 페이지 / 95장, 체크리스트 외 47개)
+- 출처 검증(웹 검색 기준): 《중부》 제22경 〈뱀의 비유 경(MN 22)〉, 《금강경》 제6품 〈정신희유분〉(`汝等比丘 知我說法 如筏喩者 法尙應捨 何況非法`), 《상응부》 〈화살의 경(SN 36.6)〉, 《장부》 〈대반열반경(DN 16)〉. 리뷰 5항목 반영 및 문장 다듬기 완료.

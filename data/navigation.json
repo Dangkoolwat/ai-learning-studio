@@ -875,6 +875,13 @@
           "group": "⚖️ 의사결정 & 비즈니스 전략"
         },
         {
+          "id": "prompt-snippets-raft-simile",
+          "label": "뗏목의 비유(筏喩) · 목적 기준으로 도구 점검하기",
+          "description": "강을 건너는 동안 필요한 수단은 지키고 목적을 다했거나 불필요한 방식만 가볍게 정리하는 뗏목의 비유에서 착안해 AI 도구·프롬프트·업무 절차를 점검합니다. (중부 22경 · 금강경)",
+          "route": "/prompt-snippets/raft-simile/",
+          "group": "⚖️ 의사결정 & 비즈니스 전략"
+        },
+        {
           "id": "prompt-snippets-backward-planning",
           "label": "마감에서 거꾸로 계획하기",
           "description": "완성 조건부터 거슬러 올라가 필요한 준비와 오늘 시작할 일을 정합니다.",

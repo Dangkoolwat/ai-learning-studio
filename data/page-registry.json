@@ -3837,6 +3837,19 @@
       "lang": "ko"
     },
     {
+      "id": "prompt-snippets-raft-simile",
+      "title": "뗏목의 비유(筏喩) · 목적 기준으로 도구 점검하기",
+      "description": "강을 건너는 동안 필요한 수단은 지키고 목적을 다했거나 불필요한 방식만 가볍게 정리하는 뗏목의 비유에서 착안해 AI 도구·프롬프트·업무 절차를 점검합니다. (중부 22경 · 금강경)",
+      "route": "/prompt-snippets/raft-simile/",
+      "source": "pages/sections/prompt-snippets/raft-simile.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 281,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "prompt-snippets-gi-seung-jeon-gyeol",
       "title": "기승전결(起承轉結) 4단 구성",
       "description": "흔히 쓰지만 제대로 하기는 어려운 기승전결(起承轉結)에서 특히 핵심인 '전(轉)' 전환점을 의도적으로 설계해 끝까지 읽히는 글과 발표를 만듭니다.",
