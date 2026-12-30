@@ -3863,6 +3863,32 @@
       "lang": "ko"
     },
     {
+      "id": "prompt-snippets-lee-sedol-move-78",
+      "title": "78수 발상 · 평균 밖의 대안 (이세돌)",
+      "description": "AI가 내놓은 무난한 추천 1~3안 바깥에서 전제를 흔드는 대안을 찾고 실제 맹점인지 무리수인지 실패 조건까지 검증합니다. (이세돌 9단 알파고 4국 응용)",
+      "route": "/prompt-snippets/lee-sedol-move-78/",
+      "source": "pages/sections/prompt-snippets/lee-sedol-move-78.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 282,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
+      "id": "prompt-snippets-shin-jinseo-ai-study",
+      "title": "AI 역질문 · 추천 이유 내재화 (신진서)",
+      "description": "AI가 준 답을 그대로 복사하지 않고 추천 이유·반례·조건 변화를 되물어 내 판단 기준으로 소화합니다. (신진서 9단 AI 공부법 응용)",
+      "route": "/prompt-snippets/shin-jinseo-ai-study/",
+      "source": "pages/sections/prompt-snippets/shin-jinseo-ai-study.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 283,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "prompt-snippets-gi-seung-jeon-gyeol",
       "title": "기승전결(起承轉結) 4단 구성",
       "description": "흔히 쓰지만 제대로 하기는 어려운 기승전결(起承轉結)에서 특히 핵심인 '전(轉)' 전환점을 의도적으로 설계해 끝까지 읽히는 글과 발표를 만듭니다.",

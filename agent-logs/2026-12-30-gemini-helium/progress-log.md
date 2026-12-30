@@ -41,3 +41,9 @@
 ## 추가 작업: 제목·메뉴 라벨 가이드라인 수립 및 11건 통일 정비
 - 수정: `docs/content-guidelines.md` (`5. 제목 및 메뉴 라벨 작성 가이드라인` 추가)
 - 수정: `뗏목의 비유(筏喩) · 도구 점검 (불교)` 포함 11개 항목 제목 통일 (`data/navigation.json`, `data/page-registry.json`, 관련 `pages/` 및 `docs/` 총 24개 파일, `build.py`·`audit_prompts.py` 재검증 완료)
+
+## 추가 작업: AI 시대 바둑 2부작 (이세돌·신진서 9단) 반영
+- 신규: `pages/sections/prompt-snippets/lee-sedol-move-78.md`, `assets/images/prompt-snippets/lee-sedol-move-78/concept.webp` (`37.3 KB`) · `overview-banner.webp` (`54.9 KB`)
+- 신규: `pages/sections/prompt-snippets/shin-jinseo-ai-study.md`, `assets/images/prompt-snippets/shin-jinseo-ai-study/concept.webp` (`35.9 KB`) · `overview-banner.webp` (`54.9 KB`)
+- 신규: `docs/baduk-thinking-ideas.md`, `docs/recommended-figures-ideas.md`
+- 수정: `data/navigation.json` (이세돌: `💡 발상 전환 & 아이디어`, 신진서: `🧠 인지 편향 & 메타인지`), `data/page-registry.json` (`order: 282`, `283`), `docs/prompt-snippets-visual-checklist.md` (111개 문서, 92개 페이지 / 99장, 체크리스트 외 49개)
