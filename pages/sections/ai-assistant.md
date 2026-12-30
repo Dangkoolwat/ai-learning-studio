@@ -29,7 +29,7 @@ AI도 마찬가지입니다.
 - **프로젝트(ChatGPT Projects · Claude Projects)**: 같은 주제에 필요한 대화, 참고 파일, 지침을 하나의 작업 공간에 묶어 관리할 때 적합합니다.
 - **스킬(Gemini Skills · 맞춤 설정)**: 자주 반복하는 역할과 규칙을 저장해 두고, 일반 대화창에서 필요할 때 바로 불러 쓰거나 여러 개를 조합하기에 적합합니다.
 
-> Gemini의 기존 Gem 기능은 스킬(Skills) 형태로 전환되었습니다. 이 메뉴의 지침서를 Gemini에서 등록해 쓰는 방법은 [Gemini 스킬(Skills) 등록 및 활용 가이드](/ai-assistant/gemini-skills-guide/)에서 자세히 확인할 수 있습니다.
+Gemini의 기존 Gem 기능은 스킬(Skills) 형태로 전환되었습니다. 이 메뉴의 지침서를 Gemini에서 등록해 쓰는 방법은 [Gemini 스킬(Skills) 등록 및 활용 가이드](/ai-assistant/gemini-skills-guide/)에서 자세히 확인할 수 있습니다.
 
 어떤 기능을 선택하든 중요한 것은 **작업별로 맥락을 분리하는 것**입니다.
 

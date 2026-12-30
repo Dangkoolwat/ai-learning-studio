@@ -31,3 +31,19 @@
 - **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
   - `git diff`로 3개 파일 최소 차분 확인 (`+8 / -1`)
   - `python3 scripts/build.py`: 종료 코드 0 (303 pages, 235 assets, 303 routes)
+
+---
+
+## 후속 작업 — 전체 사이트 전수 조사 및 잔여 인용문(`>`) 5개 페이지 일괄 수정
+
+- **요청 범위**: 전체 303개 페이지 전수 조사 후 발견된 미지원 `> ` 인용문 5개 페이지(20줄) 일괄 수정 (사용자 사전 승인 후 실행)
+- **변경 파일**:
+  1. `pages/sections/ai-assistant.md` (32행 `> ` 제거)
+  2. `pages/sections/ai-assistant/life-story-interviewer.md` (83~163행 `> ` 14줄을 인용 문장·목록·일반 문단으로 정리)
+  3. `pages/sections/image-ai/palette-knife-impasto.md` (42행 `> ` 제거 및 문단 분리)
+  4. `pages/sections/prompt-snippets/experience-to-asset.md` (158~159행 `> ` 및 미지원 `*WEALTH PROTOCOL*` 이탤릭 제거, 문단 분리)
+  5. `pages/sections/thinking-with-ai/thinking-fast-slow-availability-baserate.md` (23~25행 린다 문제 `> ` 3줄을 일반 문단 + 목록으로 정리)
+- **검증 결과 (단일 세션 보상 검증 / Self Compensatory PASS)**:
+  - `python3 scripts/build.py`: 종료 코드 0 (303 pages, 235 assets, 303 routes)
+  - `python3 scripts/audit_prompts.py`: 종료 코드 0 (303 markdown pages, 225 image assets 통과)
+  - 전체 303개 빌드 HTML(`dist/**/index.html`, `<pre>`/`<code>` 제외) 재검증: `RAW ** hits: 0`, `RAW &gt; quote hits: 0`

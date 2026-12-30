@@ -156,4 +156,5 @@ description: 내재적 본질 목표와 외부 평가 욕구의 분리 점검
 
 
 **📌 아이디어 참고 및 출처**
-> X @TheWhizzAI의 *WEALTH PROTOCOL* 및 Naval Ravikant의 Specific Knowledge·Leverage 개념을 참고하여 AI Learning Studio의 교육 목적에 맞게 한국어 프롬프트 한 스푼으로 새롭게 재구성했습니다.
+
+X @TheWhizzAI의 WEALTH PROTOCOL 및 Naval Ravikant의 Specific Knowledge·Leverage 개념을 참고하여 AI Learning Studio의 교육 목적에 맞게 한국어 프롬프트 한 스푼으로 새롭게 재구성했습니다.
