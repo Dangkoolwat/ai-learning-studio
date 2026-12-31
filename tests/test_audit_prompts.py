@@ -240,6 +240,52 @@ class AuditPromptsFailurePathTests(unittest.TestCase):
         issue_types = [i.issue_type for i in issues]
         self.assertIn("NON_STANDARD_LIST_MARKER", issue_types)
 
+    def test_bold_wrapped_link_fails(self) -> None:
+        """Outer bold around markdown link (**[text](url)**) must produce BOLD_WRAPPED_LINK error."""
+        md_file = self.pages_dir / "test.md"
+        md_file.write_text(
+            "---\ntitle: Test\ndescription: Desc\n---\n# Title\n**[링크](/test/)**\n",
+            encoding="utf-8",
+        )
+        issues = []
+        audit_prompts(issues, base_dir=self.base_dir)
+        self.assertEqual([i.issue_type for i in issues], ["BOLD_WRAPPED_LINK"])
+        self.assertEqual(issues[0].severity, "ERROR")
+
+    def test_inner_bold_link_passes(self) -> None:
+        """Inner bold inside markdown link ([**text**](url)) must pass with zero errors."""
+        md_file = self.pages_dir / "test.md"
+        md_file.write_text(
+            "---\ntitle: Test\ndescription: Desc\n---\n# Title\n[**링크**](/test/)\n",
+            encoding="utf-8",
+        )
+        issues = []
+        audit_prompts(issues, base_dir=self.base_dir)
+        self.assertEqual(issues, [])
+
+    def test_blockquote_outside_fence_fails(self) -> None:
+        """Markdown blockquote ('> ') outside code fence must produce UNSUPPORTED_BLOCKQUOTE error."""
+        md_file = self.pages_dir / "test.md"
+        md_file.write_text(
+            "---\ntitle: Test\ndescription: Desc\n---\n# Title\n> 지원되지 않는 인용문\n",
+            encoding="utf-8",
+        )
+        issues = []
+        audit_prompts(issues, base_dir=self.base_dir)
+        self.assertEqual([i.issue_type for i in issues], ["UNSUPPORTED_BLOCKQUOTE"])
+        self.assertEqual(issues[0].severity, "ERROR")
+
+    def test_blockquote_inside_fence_passes(self) -> None:
+        """Blockquote syntax inside fenced code block must not produce UNSUPPORTED_BLOCKQUOTE."""
+        md_file = self.pages_dir / "test.md"
+        md_file.write_text(
+            "---\ntitle: Test\ndescription: Desc\n---\n# Title\n```text\n> 예시 인용문\n```\n",
+            encoding="utf-8",
+        )
+        issues = []
+        audit_prompts(issues, base_dir=self.base_dir)
+        self.assertEqual(issues, [])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -35,6 +35,8 @@ MAX_IMAGE_SIZE_BYTES = 1024 * 1024  # 1MB
 MARKDOWN_IMAGE_RE = re.compile(r"!\[.*?\]\((/assets/images/[^)\s]+)")
 STANDALONE_BRACKET_RE = re.compile(r"^\s*\[([^\]]+)\]\s*$")
 DISALLOWED_DROPDOWN_OPTION_RE = re.compile(r"\[[^\]]*[/|]\s*(?:자유\s*입력|직접\s*입력)\s*\]")
+BOLD_WRAPPED_LINK_RE = re.compile(r"\*\*\[[^\]]+\]\([^)]+\)\*\*")
+BLOCKQUOTE_RE = re.compile(r"^\s*>\s")
 
 
 @dataclass
@@ -162,15 +164,37 @@ def audit_prompts(issues: list[AuditIssue], base_dir: Path = REPO_ROOT) -> int:
 
         # 4. Check prompt authoring rules
         in_prompt_block = False
+        in_code_fence = False
         for line_no, line in enumerate(body.splitlines(), start=1):
             line_stripped = line.strip()
 
-            if line_stripped.startswith("```prompt"):
-                in_prompt_block = True
+            if line_stripped.startswith("```"):
+                if not in_code_fence:
+                    in_code_fence = True
+                    if line_stripped.startswith("```prompt"):
+                        in_prompt_block = True
+                else:
+                    in_code_fence = False
+                    in_prompt_block = False
                 continue
-            elif in_prompt_block and line_stripped.startswith("```"):
-                in_prompt_block = False
-                continue
+
+            if not in_code_fence:
+                if BOLD_WRAPPED_LINK_RE.search(line):
+                    issues.append(
+                        AuditIssue(
+                            file_path=f"{rel_path}:{line_no}",
+                            issue_type="BOLD_WRAPPED_LINK",
+                            message="Outer bold around link ('**[text](url)**') breaks renderer; use '[text](url)' or '[**text**](url)'.",
+                        )
+                    )
+                if BLOCKQUOTE_RE.match(line):
+                    issues.append(
+                        AuditIssue(
+                            file_path=f"{rel_path}:{line_no}",
+                            issue_type="UNSUPPORTED_BLOCKQUOTE",
+                            message="Markdown blockquote ('> ') is unsupported by renderer; use '###' heading and normal paragraph.",
+                        )
+                    )
 
             # Check disallowed placeholder option keywords at the end of dropdown choices
             if DISALLOWED_DROPDOWN_OPTION_RE.search(line):
