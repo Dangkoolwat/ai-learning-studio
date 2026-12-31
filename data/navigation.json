@@ -782,21 +782,21 @@
           "label": "비교와 분석",
           "description": "두 가지 이상의 대상을 다각도로 비교 분석하기",
           "route": "/prompt-snippets/compare-analyze/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "⚖️ 의사결정 & 판단 기준"
         },
         {
           "id": "prompt-snippets-evaluate-tradeoff",
           "label": "트레이드오프 · 포기할 것 확인",
           "description": "선택으로 얻는 것뿐만 아니라 대신 포기해야 하는 가치와 대가를 함께 비교합니다.",
           "route": "/prompt-snippets/evaluate-tradeoff/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "⚖️ 의사결정 & 판단 기준"
         },
         {
           "id": "prompt-snippets-second-order-effect",
           "label": "2차 효과 · 그다음 영향 보기",
           "description": "당장의 결과뿐만 아니라 그 결과에 이어서 생길 수 있는 2차·3차 연쇄 파급효과까지 짚어봅니다. (2차적 사고 / Second-Order Thinking)",
           "route": "/prompt-snippets/second-order-effect/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "⚖️ 의사결정 & 판단 기준",
           "featured": true
         },
         {
@@ -804,7 +804,7 @@
           "label": "인센티브 분석 (찰리 멍거)",
           "description": "반복되는 문제를 개인의 성향 탓으로 돌리지 않고 이해관계자별 보상 구조를 분석해 현실적인 개선안을 찾습니다. (인센티브 분석 / Follow the Incentives)",
           "route": "/prompt-snippets/follow-incentives/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "⚖️ 의사결정 & 판단 기준",
           "featured": true
         },
         {
@@ -812,14 +812,14 @@
           "label": "오컴의 면도날 · 가정 덜어내기",
           "description": "불필요한 전제나 거창한 이유를 덧붙이지 않고 가장 적은 가정으로 설명되는 핵심 원인과 꼭 필요한 절차만 남깁니다. (오컴의 면도날 / Occam's Razor)",
           "route": "/prompt-snippets/occams-razor/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "⚖️ 의사결정 & 판단 기준"
         },
         {
           "id": "prompt-snippets-outside-view-baserate",
           "label": "외부 관점 기준율 (대니얼 카너먼)",
           "description": "내 계획의 최선 시나리오(내부 관점)에서 벗어나 비슷한 사례의 평균 기간과 성공률(기준율·외부 관점)을 먼저 확인하고 현실적으로 조정합니다. (외부 관점 · 기준율 / Outside View & Base Rate)",
           "route": "/prompt-snippets/outside-view-baserate/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "⚖️ 의사결정 & 판단 기준",
           "featured": true
         },
         {
@@ -827,21 +827,43 @@
           "label": "베이즈·기댓값 · 확률 갱신",
           "description": "흑백 단정 대신 초기 확률을 적고 새 증거가 들어올 때마다 가능성을 수정하고 승률·손익비(기댓값)와 운·과정을 나눠 판단합니다. (베이즈 업데이트 · 기댓값 / Bayesian Updating & Expected Value)",
           "route": "/prompt-snippets/bayesian-expected-value/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "⚖️ 의사결정 & 판단 기준"
         },
         {
           "id": "prompt-snippets-antifragile-barbell",
           "label": "바벨·안티프래질 (나심 탈레브)",
           "description": "변화에 약한 단일 의존 구조를 점검하고 90% 안전판과 10% 작은 비대칭 실험으로 불확실성을 기회로 바꿉니다. (안티프래질 · 바벨 전략 / Antifragility & Barbell Strategy)",
           "route": "/prompt-snippets/antifragile-barbell/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "⚖️ 의사결정 & 판단 기준"
+        },
+        {
+          "id": "prompt-snippets-hwajaeng-mediation",
+          "label": "화쟁(和諍) · 중재 분석 (원효대사)",
+          "description": "서로 맞서는 두 주장이 각각 참이 되는 조건과 숨은 기준 차이를 짚어 내고, 두 기준을 함께 살리는 상위 통합안을 찾습니다. (원효대사 화쟁(和諍) 사상)",
+          "route": "/prompt-snippets/hwajaeng-mediation/",
+          "group": "⚖️ 의사결정 & 판단 기준",
+          "featured": true
+        },
+        {
+          "id": "prompt-snippets-raft-simile",
+          "label": "뗏목의 비유(筏喩) · 도구 점검 (불교)",
+          "description": "강을 건너는 동안 필요한 수단은 지키고 목적을 다했거나 불필요한 방식만 가볍게 정리하는 뗏목의 비유에서 착안해 AI 도구·프롬프트·업무 절차를 점검합니다. (중부 22경 · 금강경)",
+          "route": "/prompt-snippets/raft-simile/",
+          "group": "⚖️ 의사결정 & 판단 기준"
+        },
+        {
+          "id": "prompt-snippets-one-way-two-way-doors",
+          "label": "원웨이·투웨이 도어 · 결정 속도 (베이조스)",
+          "description": "되돌리기 어려운 결정(원웨이 도어)과 다시 돌아올 수 있는 결정(투웨이 도어)을 갈라 검증 깊이와 실행 속도를 조절합니다. (2015년 아마존 주주서한)",
+          "route": "/prompt-snippets/one-way-two-way-doors/",
+          "group": "⚖️ 의사결정 & 판단 기준"
         },
         {
           "id": "prompt-snippets-gap-analysis",
           "label": "갭 분석 · 목표와 현재 차이",
           "description": "바라는 모습(To-Be)을 먼저 그린 뒤 현재 상태(As-Is)와 나란히 비교해 줄여야 할 차이(Gap)와 첫 행동을 찾습니다. (갭 분석 / Gap Analysis)",
           "route": "/prompt-snippets/gap-analysis/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "♟️ 비즈니스 & 경쟁 전략",
           "featured": true
         },
         {
@@ -849,7 +871,7 @@
           "label": "추격·도약의 세 가지 경로 (이근)",
           "description": "선발자의 길을 따라가기, 중간 단계를 건너뛰기, 새 길을 개척하기 가운데 지금 상황에 맞는 추격 전략을 고르고 첫 검증 실험을 설계합니다.",
           "route": "/prompt-snippets/catch-up-strategy/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "♟️ 비즈니스 & 경쟁 전략",
           "featured": true
         },
         {
@@ -857,7 +879,7 @@
           "label": "‘해봤어?’ 유조선 공법 (정주영)",
           "description": "정면 돌파가 막혔을 때 치명적인 병목 1개를 찾고, 다른 분야의 놀고 있는 자산으로 우회해 작은 실험으로 뚫어내는 사고법입니다.",
           "route": "/prompt-snippets/tanker-bypass/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "♟️ 비즈니스 & 경쟁 전략",
           "featured": true
         },
         {
@@ -865,7 +887,7 @@
           "label": "동적 SWOT/TOWS · 교차 전략",
           "description": "내 강점·약점과 바깥의 기회·위협을 함께 살펴보고 상황에 맞는 행동을 정합니다. (동적 SWOT · TOWS 매트릭스)",
           "route": "/prompt-snippets/dynamic-swot/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "♟️ 비즈니스 & 경쟁 전략",
           "featured": true
         },
         {
@@ -873,29 +895,21 @@
           "label": "포터 5요인 · 산업 수익 구조",
           "description": "기존 경쟁자뿐 아니라 공급자·구매자 협상력, 대체재, 신규 진입 위협 5가지 힘으로 사업과 기획의 수익성 구조를 점검합니다. (포터의 5가지 경쟁 요인 / Porter's Five Forces)",
           "route": "/prompt-snippets/porters-five-forces/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "♟️ 비즈니스 & 경쟁 전략"
         },
         {
           "id": "prompt-snippets-value-chain-analysis",
           "label": "가치사슬 분석 (마이클 포터)",
           "description": "기획·제작·운영·전달·사후 관리 단계별로 고객이 체감하는 부가가치와 낭비 구간, 외주·자동화 후보, 단계 간 연결 틈새를 점검합니다. (가치사슬 분석 / Value Chain Analysis)",
           "route": "/prompt-snippets/value-chain-analysis/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "♟️ 비즈니스 & 경쟁 전략"
         },
         {
           "id": "prompt-snippets-blue-ocean-errc",
           "label": "블루오션 ERRC 그리드",
           "description": "업계가 당연하게 여기는 요소를 제거·감소·증가·창조 4칸으로 다시 짜 경쟁 대신 새 차별화안을 만듭니다. (블루오션 전략 · 김위찬·르네 마보안)",
           "route": "/prompt-snippets/blue-ocean-errc/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
-          "featured": true
-        },
-        {
-          "id": "prompt-snippets-hwajaeng-mediation",
-          "label": "화쟁(和諍) · 중재 분석 (원효대사)",
-          "description": "서로 맞서는 두 주장이 각각 참이 되는 조건과 숨은 기준 차이를 짚어 내고, 두 기준을 함께 살리는 상위 통합안을 찾습니다. (원효대사 화쟁(和諍) 사상)",
-          "route": "/prompt-snippets/hwajaeng-mediation/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "♟️ 비즈니스 & 경쟁 전략",
           "featured": true
         },
         {
@@ -903,7 +917,7 @@
           "label": "51%와 두터움 · 우위 누적 전략 (이창호)",
           "description": "한 방의 대박·완벽주의(100:0 난전) 대신 미세한 51% 우위와 실패 타격이 적은 두터운 수를 쌓아 이기는 전략으로 판을 다시 짭니다. (이창호 9단 바둑 철학)",
           "route": "/prompt-snippets/baduk-51-percent/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략",
+          "group": "♟️ 비즈니스 & 경쟁 전략",
           "featured": true
         },
         {
@@ -911,21 +925,7 @@
           "label": "오사칠계(五事七計) · 승산 진단 (손자병법)",
           "description": "새 일이나 경쟁에 뛰어들기 전에 도·천·지·장·법 5축(五事)과 7가지 비교 기준(七計)으로 승산을 먼저 가늠하고 부족한 조건을 보완합니다. (손자병법 시계편)",
           "route": "/prompt-snippets/sunzi-five-factors/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
-        },
-        {
-          "id": "prompt-snippets-raft-simile",
-          "label": "뗏목의 비유(筏喩) · 도구 점검 (불교)",
-          "description": "강을 건너는 동안 필요한 수단은 지키고 목적을 다했거나 불필요한 방식만 가볍게 정리하는 뗏목의 비유에서 착안해 AI 도구·프롬프트·업무 절차를 점검합니다. (중부 22경 · 금강경)",
-          "route": "/prompt-snippets/raft-simile/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
-        },
-        {
-          "id": "prompt-snippets-one-way-two-way-doors",
-          "label": "원웨이·투웨이 도어 · 결정 속도 (베이조스)",
-          "description": "되돌리기 어려운 결정(원웨이 도어)과 다시 돌아올 수 있는 결정(투웨이 도어)을 갈라 검증 깊이와 실행 속도를 조절합니다. (2015년 아마존 주주서한)",
-          "route": "/prompt-snippets/one-way-two-way-doors/",
-          "group": "⚖️ 의사결정 & 비즈니스 전략"
+          "group": "♟️ 비즈니스 & 경쟁 전략"
         },
         {
           "id": "prompt-snippets-backward-planning",
