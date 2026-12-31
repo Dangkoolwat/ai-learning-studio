@@ -30,7 +30,7 @@ source: John L. Nietfeld, Li Cao & Jason W. Osborne(2006), Metacognition and Lea
 
 ---
 
-## ⚡ 바로 붙여 쓰는 한 줄
+## ⚡ 바로 붙여 쓰는 질문
 
 예측과 실제 결과를 한 줄로 적은 뒤 아래 문장을 붙이면 빗나간 이유와 다음 행동만 빠르게 정리할 수 있습니다.
 

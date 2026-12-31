@@ -19,7 +19,7 @@ source: 무지의 베일(Veil of Ignorance) · John Rawls, A Theory of Justice (
 
 ---
 
-## ⚡ 바로 붙여 쓰는 한 줄
+## ⚡ 바로 붙여 쓰는 질문
 
 새로운 팀 규칙, 보상 기준, 일정 계획을 실행하기 전에 붙여 넣어 공정성과 사각지대를 먼저 시험해 보세요.
 

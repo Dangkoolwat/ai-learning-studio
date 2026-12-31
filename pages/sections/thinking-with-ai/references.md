@@ -1,7 +1,7 @@
 ---
 registry_id: thinking-with-ai-references
 title: 부록 · 제작 안내 및 출처
-description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 75건을 모았습니다.
+description: 「AI와 함께 생각하기」 기획 배경, 콘텐츠 재구성 안내, 생성형 AI 활용 안내와 참고 문헌 86건을 모았습니다.
 type: static-prompt
 source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 원문을 확인할 수 있습니다.
 ---
@@ -61,6 +61,13 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 - 1차 원전 중심 구성: 윌리엄 오컴의 검약 원리, 로버트 한론(1980)의 한론의 면도날, 필립 테틀록·댄 가드너의 《Superforecasting》(2015), 토머스 베이즈(1763)의 확률 갱신 논문, 애니 듀크의 《Thinking in Bets》(2018), 나심 니콜라스 탈레브의 《The Black Swan》(2007)·《Antifragile》(2012), 빌프레도 파레토(1896)와 크리스 앤더슨의 《The Long Tail》(2006)을 바탕으로 3부 9강으로 구성했습니다.
 - 개념도와 한 장 전략 지도: 각 강마다 한국어 개념도 WebP(1200×900)를 제작하고, 09강에는 1~8강 핵심 원리를 바로 채워 쓰는 5칸 워크시트와 AI 프롬프트를 담았습니다.
+
+## 일곱 번째 수업 ‘동양 고전의 지혜 · 사람과 상황을 읽는 눈’ 제작 과정
+
+일곱 번째 수업은 앞선 여섯 코스에서 익힌 분석과 판단을 실제 사람·관계·상황에 맞게 적용하는 법을 익히기 위해 동양 고전 원전과 문화심리학·교육학 1차 문헌을 AI 입문자 눈높이로 재구성했습니다.
+
+- 1차 원전과 현대 응용의 분리: 초기불교 경전(SN 12.2·SN 12.61), 김정희 「실사구시설」 및 북한산 진흥왕 순수비 조사 기록, 『장자』 「소요유」, 『논어』, 『좌전』 안영 일화, 『예기』 「중용」, 『도덕경』, 『손자병법』 「병세」, 『주역』 건괘, 왕양명 『전습록』 원전의 맥락을 확인하고, 현대 AI 협업 실습은 교육용 응용으로 구분해 정리했습니다.
+- 2주 연속 프로젝트와 AI 없는 30초 질문: 4인 팀의 2주 발표 프로젝트 이야기를 01~09강에 걸쳐 이어 가며 같은 문제가 질문에 따라 어떻게 달라 보이는지 체험하게 구성했고, 매 강 말미에 AI 없이 직접 생각하는 30초 자가 질문을 배치했습니다.
 
 ## 콘텐츠 재구성 안내
 
@@ -247,6 +254,30 @@ source: AI Learning Studio 교육용 재구성. 위 참고 문헌 목록에서 �
 
 [75] OECD (2026). OECD Digital Education Outlook 2026. OECD Publishing. 교육적 설계 없는 AI 위임의 단기 성과 착시와 학습자 주도성 유지 지침.
 
+## 일곱 번째 수업 ‘사람과 상황을 읽는 눈’ 참고 자료
+
+[76] Takahiko Masuda & Richard E. Nisbett (2001). Attending Holistically Versus Analytically: Comparing the Context Sensitivity of Japanese and Americans. Journal of Personality and Social Psychology, 81(5), 922-934. 수중 장면(수조 과제) 관찰과 배경 민감도 비교 연구.
+
+[77] 초기불교 경전 『상윳따 니까야(Saṁyutta Nikāya)』 SN 12.2 〈분석 경〉(Paṭicca-samuppāda-vibhaṅga Sutta · 한역 『잡아함경』 제298경 〈법설의설경〉, 12연기 해설) · SN 12.61 〈배우지 못한 자 경〉(Assutavā Sutta · 한역 『잡아함경』 제289경 〈무문경〉, 조건성 공식 idappaccayatā 원전) · 각묵 스님 역 『상윳따 니까야』 제2권(초기불전연구원) · 동국대학교 불교학술원 불교기록문화유산 아카이브(ABC) 『잡아함경』 · 한국민족문화대백과사전 「연기(緣起)」.
+
+[78] 추사 김정희 「실사구시설(實事求是說)」 · 『예당금석과안록(禮堂金石過眼錄)』 · 한국민족문화대백과사전 「실사구시」·「서울 북한산 신라 진흥왕 순수비」 · 국립중앙박물관·국가유산청 기록. 1816~1817년 순수비 답사·68자 판독·2006년 복제비 설치 기록과 실사구시 학문 방법.
+
+[79] 『장자(莊子)』 「소요유(逍遙遊)」(혜자의 큰 박 五石之瓠·大樽, 사마표 司馬彪 주석 腰舟 포함) · 「인간세(人間世)」(무용지용 無用之用) · Stanford Encyclopedia of Philosophy (Mind in Chinese Philosophy).
+
+[80] 『논어(論語)』 「위령공(衛靈公)」 15.24(자공 문답 己所不欲 勿施於人) · 「이인(里仁)」 4.15(증자 충서 忠恕) · 허신(許愼) 『설문해자(說文解字)』(恕: 从心如聲) · 주희(朱熹) 『논어집주(論語集注)』(盡己之謂忠 · 推己之謂恕).
+
+[81] 『논어(論語)』 「자로(子路)」 13.23(君子和而不同) · 『춘추좌씨전(春秋左氏傳)』 소공 20년(안영의 국물 和羹·음악 비유) · 참고: 『국어(國語)』 「정어(鄭語)」 사백(史伯)의 화동론(和實生物 同則不繼).
+
+[82] 『예기(禮記)』 「중용(中庸)」 제1~2장 · 주희(朱熹) 『중용장구(中庸章句)』(君子而時中 · 小人之反中庸) · 『논어(論語)』 「선진(先進)」 11.16(과유불급 過猶不及) · 『맹자(孟子)』 · 『대학(大學)』 · 『태종실록』 권근(權近) 상소(1406) · 『정조실록』 정조 칠정(七情)·시중 논의.
+
+[83] 노자 『도덕경(道德經)』 제2·3·8·36·37·43·57·60·64장 · 『논어(論語)』 「위령공(衛靈公)」 순임금 무위 구절 및 주희(朱熹) 『논어집주』(得人以任眾職) · 최진석(崔珍碩) 노자 해석 · Stanford Encyclopedia of Philosophy (Laozi).
+
+[84] 『손자병법(孫子兵法)』 제1편 「시계(始計)」·제4편 「군형(軍形)」·제5편 「병세(兵勢)」(求之於勢 不責於人 · 轉圓石於千仞之山)·제6편 「허실(虛實)」(兵無常勢 · 四時無常位).
+
+[85] 『주역(周易)』 건괘(乾卦) · Stanford Encyclopedia of Philosophy (Chinese Philosophy of Change). 잠룡물용(潛龍勿用)·항룡유회(亢龍有悔) 등 위치와 때(時)의 변화 원전.
+
+[86] 왕양명(王陽明) 『전습록(傳習錄)』 권상(徐愛錄, 未有知而不行者 知而不行 只是未知) · 이주강(2012) 「소크라테스와 왕양명의 지행합일설에 관한 연구」(『원불교사상과 종교문화』 제52집) · Stanford Encyclopedia of Philosophy (Wang Yangming).
+
 ---
 
-[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/) · [메타인지 전체 목차](/thinking-with-ai/metacognition/) · [시스템 사고 전체 목차](/thinking-with-ai/systems-thinking/) · [빠른 생각, 느린 생각 전체 목차](/thinking-with-ai/thinking-fast-slow/) · [불확실성 시대의 판단과 전략 전체 목차](/thinking-with-ai/uncertainty-strategy/)
+[AI와 함께 생각하기 처음으로](/thinking-with-ai/) · [제1원리 사고법 전체 목차](/thinking-with-ai/first-principles/) · [멘탈 모델 전체 목차](/thinking-with-ai/mental-models/) · [메타인지 전체 목차](/thinking-with-ai/metacognition/) · [시스템 사고 전체 목차](/thinking-with-ai/systems-thinking/) · [빠른 생각, 느린 생각 전체 목차](/thinking-with-ai/thinking-fast-slow/) · [불확실성 시대의 판단과 전략 전체 목차](/thinking-with-ai/uncertainty-strategy/) · [사람과 상황을 읽는 눈 전체 목차](/thinking-with-ai/eastern-thinking/)

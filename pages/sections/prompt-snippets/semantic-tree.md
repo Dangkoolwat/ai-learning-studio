@@ -48,9 +48,9 @@ source: David P. Ausubel(1968), 《Educational Psychology: A Cognitive View》(�
 
 ---
 
-# ⚡ 바로 붙여 쓰는 한 줄
+# ⚡ 바로 붙여 쓰는 질문
 
-AI가 길고 복잡한 해설을 내놓았을 때 바로 뒤에 아래 한 줄을 붙여 핵심 뼈대부터 다시 정리해 보세요.
+AI가 길고 복잡한 해설을 내놓았을 때 바로 뒤에 아래 질문을 붙여 핵심 뼈대부터 다시 정리해 보세요.
 
 ```prompt
 title: 의미 나무 3층 한 줄 정리

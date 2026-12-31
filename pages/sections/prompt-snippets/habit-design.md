@@ -21,12 +21,12 @@ source: 행동과학 원전 · Hengchen Dai, Katherine L. Milkman & Jason Riis, 
 
 ---
 
-## ⚡ 바로 붙여 쓰는 한 줄
+## ⚡ 바로 붙여 쓰는 질문
 
 설명보다 먼저 써 보고 싶다면 꾸준히 해 보고 싶은 행동 한 줄 뒤에 아래 문장을 바로 붙여 넣어 보세요.
 
 ```prompt
-title: 습관 설계 3종 (Fresh Start Effect · Habit Stacking · Temptation Bundling) 바로 붙여 쓰는 한 줄
+title: 습관 설계 3종 (Fresh Start Effect · Habit Stacking · Temptation Bundling) 바로 붙여 쓰는 질문
 description: 꾸준히 하고 싶은 행동 하나를 시작 시점·기존 행동 연결·즐거움 묶기 3가지 방식으로 한 번에 설계합니다.
 ---
 위 행동을 의지력에 덜 기대고 이어 갈 수 있게 행동과학 습관 설계 3종으로 제안해 줘. (핵심 원리: 새 출발 시점(시작 계기) · 해빗 스태킹(기존 행동에 붙이기) · 유혹 묶기(즐길 거리와 짝짓기)로 의지 소모를 줄이는 방법.)

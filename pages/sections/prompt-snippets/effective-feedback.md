@@ -30,9 +30,9 @@ source: John Hattie & Helen Timperley(2007), The Power of Feedback, Review of Ed
 
 ---
 
-## ⚡ 바로 붙여 쓰는 한 줄
+## ⚡ 바로 붙여 쓰는 질문
 
-검토받을 글이나 결과물을 붙여 넣은 뒤 아래 한 줄을 덧붙이면 칭찬 대신 고칠 지점부터 받을 수 있습니다.
+검토받을 글이나 결과물을 붙여 넣은 뒤 아래 질문을 덧붙이면 칭찬 대신 고칠 지점부터 받을 수 있습니다.
 
 ```prompt
 title: 칭찬 빼고 막힌 지점부터 묻는 한 줄
