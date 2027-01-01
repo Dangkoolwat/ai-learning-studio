@@ -9,7 +9,12 @@ import re
 import struct
 
 from core.errors import BuildError
-from core.lesson_references import SOURCE, render_reference
+from core.lesson_references import (
+    SOURCE,
+    is_allowed_external_download,
+    render_external_download_link,
+    render_reference,
+)
 
 
 INLINE_LINK_OR_IMAGE_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
@@ -429,6 +434,10 @@ def _render_inline_markup(
         label = _render_bold_and_escape(match.group(2))
         href = match.group(3).strip()
         if not _is_safe_internal_href(href):
+            if not is_image and is_allowed_external_download(source_path, href):
+                rendered_parts.append(render_external_download_link(href, label))
+                last_index = match.end()
+                continue
             raise BuildError("Render Markdown", "only internal links/images are allowed in markdown content", path=source_path)
 
         if is_image:
