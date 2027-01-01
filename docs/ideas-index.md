@@ -1,7 +1,7 @@
 # AI Learning Studio · 아이디어 문서 통합 색인
 
-갱신일: 2027-01-01  
-대상 문서: 14개 (2,606줄) · 추출 글감: 총 392건 (미착수 302 · 흡수 17 · 완료 73)
+갱신일: 2027-01-02  
+대상 문서: 15개 (2,655줄) · 추출 글감: 총 400건 (미착수 307 · 흡수 17 · 완료 76)
 
 > 이 파일은 `python3 scripts/query_ideas.py --write-index`로 자동 생성한 통합 색인입니다.  
 > 개별 아이디어는 각 원본 문서를 수정한 뒤 위 명령으로 색인을 다시 생성하세요.
@@ -30,6 +30,7 @@ python3 scripts/query_ideas.py --write-index
 | 분류 | 문서 | 기준일 | 줄 수 | 추출 항목 (미착수/흡수/완료) | 요약 상태 |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | 한 스푼·인물·고전 백로그 | [바둑 사고법·인물 콘텐츠 아이디어 정리](baduk-thinking-ideas.md) | 2026-12-30 | 82 | 8 (6/0/2) | 아이디어 정리 완료 (이세돌·신진서 페이지 반영 완료 · 나머지 항목 작성 전, 1차 검증 필요 · 미확인(Unverified)) |
+| 한 스푼·인물·고전 백로그 | [청와대 보고서 작성법 콘텐츠 확장 백로그 (bluehouse-report-ideas)](bluehouse-report-ideas.md) | - | 49 | 8 (5/0/3) | - |
 | 한 스푼·인물·고전 백로그 | [불교 철학·사고법 콘텐츠 아이디어 정리](buddhist-thinking-ideas.md) | 2026-12-30 | 67 | 8 (7/0/1) | 아이디어 정리 완료 (2번 뗏목의 비유 등록·반영 완료 · 나머지 항목 페이지 작성 전) |
 | 한 스푼·인물·고전 백로그 | [중국 고서 삶의 지혜 콘텐츠 아이디어 정리](chinese-classics-life-wisdom-ideas.md) | 2026-12-30 | 83 | 7 (7/0/0) | 아이디어 정리 완료, 페이지 작성 전 (원문 출처·편명 1차 검증 필요 · 미확인(Unverified)) |
 | 한 스푼·인물·고전 백로그 | [글로벌 사상가·작가 아이디어 메모 (달라이 라마 · 파울로 코엘료)](global-thinkers-and-writers-ideas.md) | 2026-12-27 | 55 | 5 (5/0/0) | 아이디어 정리 완료, 페이지 작성 전 (모든 항목 미착수) |
@@ -58,6 +59,16 @@ python3 scripts/query_ideas.py --write-index
 | - | 실리(實利) vs 세력(勢力) | 3. 바둑 개념 후보 6선 (기존 §10 제외) (추천도: 중상) | [L61](baduk-thinking-ideas.md#L61) |
 | - | 위기십결(圍棋十訣) 실전 원칙 | 3. 바둑 개념 후보 6선 (기존 §10 제외) (추천도: 상 (미확인(Unverified) — 당·송대 전승·저자 확인 필요)) | [L64](baduk-thinking-ideas.md#L64) |
 | - | 수읽기 3단계 (상대 최강 응수) | 3. 바둑 개념 후보 6선 (기존 §10 제외) (추천도: 중상) | [L69](baduk-thinking-ideas.md#L69) |
+
+### [청와대 보고서 작성법 콘텐츠 확장 백로그 (bluehouse-report-ideas)](bluehouse-report-ideas.md) · 미착수 5건
+
+| ID | 글감 제목 | 핵심 내용·메모 | 위치 |
+| :--- | :--- | :--- | :--- |
+| - | 바로 써보기 (prompt-builder) | 청와대식 4유형 맞춤 보고서 조립기 | [L37](bluehouse-report-ideas.md#L37) |
+| - | 거장에게 배우는 글쓰기 / AI와 함께 생각하기 | [별첨3] 개조식 vs 서술식 균형론 | [L40](bluehouse-report-ideas.md#L40) |
+| - | 프롬프트 한 스푼 (선택 | 심화) · 회의 3분류 & 이견 기록 회의록 단독 카드 | [L43](bluehouse-report-ideas.md#L43) |
+| - | 로컬 에이전트용 bluehouse-report-coach/SKILL.md 실제 설치 및 동작 테스트 | 3. 후속 확장 아이디어 (미착수) | [L46](bluehouse-report-ideas.md#L46) |
+| - | 적용 완료 3페이지 실전 검증 (브라우저 시각 점검 + 외부 AI 실행 테스트) | 3. 후속 확장 아이디어 (미착수) | [L48](bluehouse-report-ideas.md#L48) |
 
 ### [불교 철학·사고법 콘텐츠 아이디어 정리](buddhist-thinking-ideas.md) · 미착수 7건
 
