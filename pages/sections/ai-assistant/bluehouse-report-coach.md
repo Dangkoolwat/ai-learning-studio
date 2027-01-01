@@ -274,6 +274,7 @@ description: 대통령 비서실 보고서 작성 매뉴얼(2005)의 3대 일반
 
 # 💡 활용 팁 및 심화 연결
 
+- 프로젝트 등록 없이 오늘 당장 정책(사업기획)·상황·회의·행사 4유형 중 하나만 골라 가볍게 점검해 보려면 [청와대 보고서 4유형 · 상황별 점검](/prompt-snippets/bluehouse-report-4types/)을 먼저 써 보세요.
 - 짧은 보고서나 발표의 논리 뼈대만 빠르게 잡고 싶다면 [피라미드 원칙 보고 (바바라 민토)](/prompt-snippets/pyramid-principle/)나 [하늘·비·우산 보고 (맥킨지)](/prompt-snippets/sky-rain-umbrella/)와 함께 써 보세요.
 - 보고서에 넣을 수치와 표의 앞뒤가 맞는지 교차 확인하려면 [문서·표 주장과 수치 대조하기](/prompt-snippets/cross-check-docs/)를 먼저 거치면 좋습니다.
 - 거친 업무 메모를 단계별로 다듬는 감각을 익히고 싶다면 [업무 보고서·메일 다듬기](/ai-practice/work-report-email/) 실습부터 가볍게 체험해 보세요.

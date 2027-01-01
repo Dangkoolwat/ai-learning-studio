@@ -12,6 +12,11 @@ ALLOWED_EXTERNAL_DOWNLOADS: tuple[tuple[str, str, str], ...] = (
         "pages/sections/ai-assistant/bluehouse-report-coach.md",
         "https://www.maip.kr/bbs/board.php?bo_table=b51&wr_id=1452",
     ),
+    (
+        "prompt-snippets-bluehouse-report-4types",
+        "pages/sections/prompt-snippets/bluehouse-report-4types.md",
+        "https://www.maip.kr/bbs/board.php?bo_table=b51&wr_id=1452",
+    ),
 )
 URLS = (
     "https://classics.mit.edu/Aristotle/metaphysics.5.v.html",
