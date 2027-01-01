@@ -338,7 +338,8 @@
           "label": "청와대 보고서 4유형 · 상황별 점검",
           "description": "대통령비서실 보고서 매뉴얼의 핵심 원칙을 일반 기업과 일상 리포트에 맞게 확장해, 정책(사업기획)·상황·회의·행사 4가지 상황별 프롬프트로 바로 점검합니다.",
           "route": "/prompt-snippets/bluehouse-report-4types/",
-          "group": "📣 말하기 · 설득 · 응수"
+          "group": "📣 말하기 · 설득 · 응수",
+          "featured": true
         },
         {
           "id": "prompt-snippets-star-framework",
