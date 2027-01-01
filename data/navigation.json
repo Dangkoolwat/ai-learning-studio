@@ -1351,6 +1351,12 @@
           "label": "소크라테스 산파술 학습 튜터",
           "description": "정답을 먼저 알려 주지 않고 일상 비유와 한 번에 하나씩 던지는 꼬리 질문으로 논리적 빈틈을 스스로 깨닫게 돕는 메타인지 학습 지침서입니다.",
           "route": "/ai-assistant/socratic-maieutics-tutor/"
+        },
+        {
+          "id": "ai-assistant-bluehouse-report-coach",
+          "label": "청와대 보고서, AI와 함께 써 볼까요?",
+          "description": "간단한 메모만 있어도 좋고 이미 작성한 보고서가 있어도 좋습니다. 대통령비서실의 보고서 작성 노하우를 바탕으로 AI와 함께 보고서의 뼈대를 잡고 빠진 내용과 모호한 표현을 하나씩 다듬어 보세요.",
+          "route": "/ai-assistant/bluehouse-report-coach/"
         }
       ]
     },
