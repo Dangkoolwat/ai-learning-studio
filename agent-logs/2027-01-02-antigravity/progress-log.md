@@ -204,3 +204,75 @@
   - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
   - HTML 점검: 일회성 단정 0건, 추가 제작·유지 비용 및 실습 항목·시간 비교 문구 정상 반영, 표 4행·백틱 0건·칩 `0/4/4`·em dash 0건
   - 독립 재확인 (`research` subagent `f09fdf25-ddff-427d-99f2-0a740ec3ae0e`): **`PASS`** (차단·비차단 결함 0건)
+
+
+---
+
+## 2027-01-02 19:57 · 프롬프트 단계별 체험하기 신규 페이지(`ai-practice-interdept-alignment-report`) 추가
+
+- **위험도 / 모드**: 고위험 (`High`) · 신규 10단계 실습 페이지 + 라우팅·레지스트리 등록 (사전 보고 및 사용자 `진행` 승인 후 실행)
+- **생성·수정 파일**:
+  - `[NEW]` `pages/sections/ai-practice/interdept-alignment-report.md` (`title: 부서 간 갈등 조정과 1장 보고서 쓰기`, `type: static-prompt`, `order: 309`):
+    - 17개 `.practice-step-card` 독립 카드: 도입 -> 실습 시작 방법 -> 실습용 가상 시나리오(사내 신기능 출시 영업·개발·운영팀 충돌) -> 실무 갈등 조정 용어 스토리텔링 표(입장 vs 이해관계, 이해관계자 분석, 대안별 득실·부담 매트릭스, RACI, 편향·할루시네이션 검수 5행) -> 실습 순서 -> 1~10단계 -> 실습 마무리 -> 함께 쓰면 좋은 페이지 5건
+    - 4·10단계 단순 정적 프롬프트(미리보기 미노출, `.itc=0`), 나머지 8단계 설정형 프롬프트(칩·미리보기 정상, 선택 입력칸 미입력 처리 및 초기 메모 유지, 가상 시나리오 부서명 하드코딩 0건)
+    - 보고 목적 3분류(`승인·결정 요청 -> 결정할 사항`, `공유·진행 예정 -> 처리 계획`, `단순 참고 -> 핵심 정보`) 전 단계 일관 반영, 9단계 발송 문안·내부 확인 목록 분리, 10단계 새 대화창 안내·민감정보 보호·사람 확인 목록 포함
+  - `[MOD]` `data/navigation.json` (`+6/-0`): `ai-practice` 섹션 `urgent-voc-report` 바로 아래 등록
+  - `[MOD]` `data/page-registry.json` (`+13/-0`): `order: 309` 3-way 동기화 등록
+  - `[MOD]` `docs/bluehouse-report-ideas.md` (`+1/-1`): 4-A `ai-practice` 항목에 신규 페이지 완료 반영
+- **시행착오 및 수정**:
+  - 1차 독립 검토에서 본문 L309~311·L430의 인라인 백틱 4건 노출(차단 결함 1건)과 L67 볼드 통일·L243 `~에 대해` 제거(비차단 2건) 발견 -> 수정 후 재빌드·재검증 통과.
+- **최종 검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 325`, `Assets: 245`, `Routes: 325`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`325 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 점검: 카드 17개, `<table class="lesson-table">` 6행, 4·10단계 미리보기 미노출(`.itc=0`), 나머지 8단계 칩·미리보기 정상, 내부 링크 15개(고유 9개 경로) 실존, 원문 백틱·em dash·금지 문법·번역투 0건
+  - 독립 검토 (`research` subagent `47e85df6-0686-4829-85c9-a8b43a181604`): 1차 `FAIL`(본문 백틱 4건) -> 2차 **`PASS`** (차단·비차단 결함 0건)
+- **미확인 사항**: 외부 AI 실전 실행 테스트 및 실제 브라우저 시각 점검은 `미확인(Unverified)` 상태. Git 커밋·푸시는 사용자 별도 지시 대기.
+
+### 2027-01-02 20:02 · `interdept-alignment-report` 제목·설명 자연화 3-way 동기화
+
+- **수정 파일**: `pages/sections/ai-practice/interdept-alignment-report.md`, `data/navigation.json`, `data/page-registry.json`, `docs/bluehouse-report-ideas.md`
+  - 제목: `부서 간 의견 조율 보고서 쓰기` (공백 포함 17자)
+  - 설명: `영업·개발·운영팀의 일정과 인력이 어긋난 사례를 바탕으로, 각 부서의 사정과 대안별 장단점을 비교해 1장짜리 조율 보고서와 부서 공유 문안을 만드는 과정을 10단계로 익힙니다.`
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 325`, `Assets: 245`, `Routes: 325`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`325 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - 독립 재검토 (`research` subagent `47e85df6-0686-4829-85c9-a8b43a181604`): **`PASS`** (3-way 일치, 구 제목 잔존 0건, 본문 회귀 0건)
+
+### 2027-01-02 20:06 · `interdept-alignment-report` 5개 항목 논리·안전성 보완
+
+- **수정 파일**: `pages/sections/ai-practice/interdept-alignment-report.md` (`+42/-31`)
+  - 1단계 Zero-shot `'조건 없이'` -> `'답변 예시 없이 바로 요청'` 정확화, 7단계 보고 목적 3분류의 원전 대비 AI Learning Studio 실무 재구성 경계 명시.
+  - 6단계: 추가 확인 정보 유입 시 5단계 대안 실행 가능성 재평가(`실행 불가`/`일정·범위 재조정 필요` 추천 금지) 및 실행 가능한 안 부재 시 `'추천 보류'` 허용.
+  - 7~8단계: 보고 목적 선택만으로 부서 합의·승인 간주 금지(실무 합의 미확인 시 `'공유·진행 예정'` 선택해도 확정 계획 금지), RACI 과업별 최종책임자(A) 1명 원칙(근거 부족 시 `'협의 필요'`).
+  - 9단계: `개별 공유 대상 부서(선택)`·`실제 결정 내용(선택)` 입력칸 추가(총 5칩), `'임원 결정 후 결과 안내'` 선택 시 결정 내용 미입력이면 작성 보류 후 질문, 임원 결정과 부서 간 합의 구분 명시.
+  - 10단계: 새 대화창 전달 안내 및 5가지 검수 기준에 대안 충돌·결정/합의 구분·RACI A 1명 원칙 동기화.
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 325`, `Assets: 245`, `Routes: 325`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`325 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 점검: 9단계 5칩(`combo/text/combo/text/text`), 4·10단계 미리보기 미노출(`.itc=0`), 원문 백틱·em dash·금지 문법·하드코딩 0건
+  - 독립 재검토 (`research` subagent `47e85df6-0686-4829-85c9-a8b43a181604`): **`PASS`** (차단·비차단 결함 0건)
+
+### 2027-01-02 20:10 · `interdept-alignment-report` 7·10단계 3개 항목 보완
+
+- **수정 파일**: `pages/sections/ai-practice/interdept-alignment-report.md` (`+4/-4`, L308·L328·L342·L458)
+  - 7단계 도입 원전 설명: 원전 `회의결과 보고서 양식의 3분류와 별첨1의 '반드시 열람' · '지시바람'`을 AI Learning Studio가 실무에 맞게 재구성한 기준으로 수정.
+  - 7단계 RACI: 모든 역할의 미합의 일괄 가정 제거 -> 이미 합의된 역할은 유지, 새롭게 제시하는 역할만 `'제안'`, 근거 부족 역할은 `'협의 필요'`로 구분.
+  - 10단계 검수: 9단계에서 결정 내용이나 공유 대상 부서 부재로 작성 보류된 경우, 존재하지 않는 공유 문안을 검수하거나 `'이상 없음'`으로 판정하지 않고 8단계 보고서는 정상 검수하되 9단계 공유 문안은 `'검수 보류'`로 표시하도록 보완.
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 325`, `Assets: 245`, `Routes: 325`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`325 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - 독립 재검토 (`research` subagent `47e85df6-0686-4829-85c9-a8b43a181604`): **`PASS`** (차단·비차단 결함 0건)
+
+### 2027-01-02 20:14 · `interdept-alignment-report` 7·8·10단계 RACI 3기준 일관 통일
+
+- **수정 파일**: `pages/sections/ai-practice/interdept-alignment-report.md` (`+5/-5`, L329·L339·L374·L456·L470)
+  - 7단계 출력 형식·작성 규칙, 8단계 출력 형식 6번, 10단계 검수 기준 ③·사람 최종 확인 체크리스트까지 RACI 역할 구분 3기준(이미 합의된 역할 유지 / 근거 기반 신규 역할 `'제안'` / 배정 근거 부족 역할 `'협의 필요'`)으로 일괄 통일.
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 325`, `Assets: 245`, `Routes: 325`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`325 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - 독립 재검토 (`research` subagent `47e85df6-0686-4829-85c9-a8b43a181604`): **`PASS`** (일괄 처리 구문 잔존 0건, 7·8·10단계 정합성 일치, HTML 회귀 0건)
