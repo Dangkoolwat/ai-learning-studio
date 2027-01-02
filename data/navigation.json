@@ -1235,6 +1235,13 @@
           "description": "고민이나 결정을 적으면 10가지 핵심 사고 모델 중 지금 가장 필요한 2~3개 렌즈를 골라 교차 진단하고 오늘 실행할 첫 행동을 정리합니다.",
           "route": "/ready-to-use/mental-model-diagnosis/",
           "featured": true
+        },
+        {
+          "id": "ready-to-use-bluehouse-report-builder",
+          "label": "청와대 업무 보고서 도우미",
+          "description": "보고서 종류와 목적을 고르면 청와대 보고서 원칙에 맞춰 초안 작성, 기존 문서 점검, 핵심 요약을 돕는 프롬프트를 만들어 줍니다.",
+          "route": "/ready-to-use/bluehouse-report-builder/",
+          "featured": true
         }
       ]
     },

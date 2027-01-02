@@ -88,6 +88,14 @@ function showHelpPopup(title, description, detailText = "", triggerEl = null) {
   });
 }
 
+function getCleanLabelText(labelEl) {
+  if (!labelEl) return "";
+  if (labelEl.dataset.cleanLabel) return labelEl.dataset.cleanLabel;
+  const clone = labelEl.cloneNode(true);
+  clone.querySelectorAll(".prompt-field__help-btn").forEach((btn) => btn.remove());
+  return clone.textContent.trim();
+}
+
 export function initPromptBuilder() {
   const builders = document.querySelectorAll(".prompt-builder");
 
@@ -98,18 +106,21 @@ export function initPromptBuilder() {
     const descEl = field.querySelector(".prompt-field__description");
 
     if (labelEl && descEl && descEl.textContent.trim()) {
+      const cleanLabel = getCleanLabelText(labelEl);
+      labelEl.dataset.cleanLabel = cleanLabel;
+
       if (!field.querySelector(".prompt-field__help-btn")) {
         const helpBtn = document.createElement("button");
         helpBtn.className = "prompt-field__help-btn";
         helpBtn.type = "button";
-        helpBtn.setAttribute("aria-label", `${labelEl.textContent.trim()} 도움말 보기`);
+        helpBtn.setAttribute("aria-label", `${cleanLabel} 도움말 보기`);
         helpBtn.setAttribute("title", "도움말 및 설명 보기");
         helpBtn.textContent = "?";
 
         helpBtn.onclick = (e) => {
           e.preventDefault();
           e.stopPropagation();
-          showHelpPopup(labelEl.textContent.trim(), descEl.textContent.trim(), "", helpBtn);
+          showHelpPopup(cleanLabel, descEl.textContent.trim(), "", helpBtn);
         };
 
         labelEl.appendChild(helpBtn);
@@ -167,7 +178,8 @@ export function initPromptBuilder() {
           let val = values[key];
           if (!val) {
             const field = builder.querySelector(`.prompt-field[data-field-id="${key}"]`);
-            const label = field ? field.querySelector(".prompt-field__label").textContent.trim() : key;
+            const labelEl = field ? field.querySelector(".prompt-field__label") : null;
+            const label = getCleanLabelText(labelEl) || key;
             val = `[${label}]`;
           }
           text = text.replaceAll(`[[${key}]]`, val);

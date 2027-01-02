@@ -4173,6 +4173,19 @@
       "navigation": true,
       "status": "published",
       "lang": "ko"
+    },
+    {
+      "id": "ready-to-use-bluehouse-report-builder",
+      "title": "청와대 업무 보고서 도우미",
+      "description": "보고서 종류와 목적을 고르면 청와대 보고서 원칙에 맞춰 초안 작성, 기존 문서 점검, 핵심 요약을 돕는 프롬프트를 만들어 줍니다.",
+      "route": "/ready-to-use/bluehouse-report-builder/",
+      "source": "pages/sections/ready-to-use/bluehouse-report-builder.md",
+      "type": "prompt-builder",
+      "section": "ready-to-use",
+      "order": 306,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
     }
   ]
 }
