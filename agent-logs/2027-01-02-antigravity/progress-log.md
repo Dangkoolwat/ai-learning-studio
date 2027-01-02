@@ -149,3 +149,58 @@
   - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
   - HTML 점검: `청와대 보고서 작성법` 3곳 정상 반영, `.itc` 칩 6개·청와대 링크 5건·개인정보 안내 4곳 무손실, em dash 0건
   - 독립 재검토 (`research` subagent `b4e950f6-23ef-428c-afd0-68a8c9821657`): **`PASS`** (차단 결함 0건)
+
+
+---
+
+## 2027-01-02 18:55 · 프롬프트 한 스푼 신규 페이지(`prompt-snippets-bluehouse-report-summary-qa`) 추가
+
+- **위험도 / 모드**: 고위험 (`High`) · 신규 페이지 + 라우팅·레지스트리 등록 (사전 보고 및 사용자 `진행` 승인 후 실행)
+- **생성·수정 파일**:
+  - `[NEW]` `pages/sections/prompt-snippets/bluehouse-report-summary-qa.md` (`title: 청와대 보고서 마무리 · 본문 분리와 Q&A`, `type: static-prompt`, `order: 308`):
+    - 도입(원전 2005년 매뉴얼 vs 교육용 확장 경계 + 본문 vs 별첨 비교표 4행 + 민감정보 사전 가림 안내)
+    - `⚡ 바로 붙여 쓰는 질문` (단순 정적 프롬프트, 미리보기 미노출)
+    - `대표 프롬프트 1 · 긴 보고서 본문·별첨 분리하기` (설정형, 4개 칩: 보고받는 사람·보고 목적·목표 본문 분량·초안 / 단순 참고 시 요청 조치 생략·짧은 초안 `'분리 불필요'` 처리)
+    - `대표 프롬프트 2 · 보고 직전 예상 Q&A 리허설하기` (설정형, 4개 칩: 보고받는 사람·보고 상황·질문 강도·초안 / 근거 없는 답변 창작 금지·`'추가 확인 필요'` 분리·억지 질문 금지)
+    - `📌 짧은 사용 예시 (가상 사례)` (원본 요약 -> 1~2단계 발췌, 사실 1:1 일치), 원문 안내 내부 링크, 상호 연계 5건
+  - `[MOD]` `data/navigation.json` (`+7/-0`): `📣 말하기 · 설득 · 응수` 그룹 내 `bluehouse-report-4types` 바로 아래 등록
+  - `[MOD]` `data/page-registry.json` (`+13/-0`): `order: 308` 3-way 동기화 등록
+  - `[MOD]` `docs/bluehouse-report-ideas.md` (`+1/-1`): 4-A 항목 `[x]` 완료 체크
+- **시행착오 및 수정**:
+  - 1차 빌드 시 `maip.kr` 외부 링크가 `core/lesson_references.py` 허용 목록 외 페이지라 차단됨 -> `core/` 무승인 수정 없이 기존 `bluehouse-report-4types`·`bluehouse-report-coach` 원문 안내 내부 링크로 전환.
+  - 1차 독립 검토에서 표 3행 3열의 인라인 백틱(`` `[별첨 1]` ``) 원문 노출 차단 결함 발견 -> `'별첨 1', '별첨 2'`로 수정 및 대표 프롬프트 1 `[출력 형식]` 2번 `요청 조치(단순 참고 시 생략)` 보강 후 재빌드·재검증.
+- **최종 검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 324`, `Assets: 245`, `Routes: 324`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`324 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 점검: 카드 8개, `<table class="lesson-table">` 4행(백틱 노출 0건), 프롬프트 1 미리보기 미노출(`.itc=0`), 프롬프트 2·3 각 `.itc=4` + 미리보기 정상, 내부 링크 5건 실존, `<div class="prompt-item__source">` 독립 배치, em dash·금지 문법 0건
+  - 독립 검토 (`research` subagent `f09fdf25-ddff-427d-99f2-0a740ec3ae0e`): 1차 `FAIL`(표 백틱 1건) -> 2차 **`PASS`** (차단 결함 0건)
+- **미확인 사항**: 외부 AI 실전 실행 테스트 및 실제 브라우저 시각 점검은 `미확인(Unverified)` 상태. Git 커밋·푸시는 사용자 별도 지시 대기.
+
+### 2027-01-02 19:29 · `bluehouse-report-summary-qa` 2차 보완 (제목·5쪽 이상·목적별 마무리·예시 비용/기간 분리·순화)
+
+- **수정 파일**:
+  - `pages/sections/prompt-snippets/bluehouse-report-summary-qa.md`, `data/navigation.json`, `data/page-registry.json`, `docs/bluehouse-report-ideas.md`
+  - 제목 3-way 동기화: `청와대 보고서 · 본문 줄이기와 예상 질문` (23자) 및 초보자 눈높이 설명 동기화
+  - 원전 목차·하이퍼링크 기준 `5쪽 이상` 전수 통일 (`5쪽 초과`/`5쪽이 넘는` 등 0건), 본문 1~2쪽·예상 질문 최대 5개는 사이트 재구성 기준 명시 유지
+  - 간편 프롬프트 및 대표 프롬프트 1에 보고 목적별 마무리 기준(승인·결정 요청 -> `결정할 사항`, 공유·진행 예정 -> `처리 계획`, 단순 참고 -> `핵심 정보`) 및 참고용 초안 불필요한 승인 요청 금지 규칙 반영
+  - 가상 사례 비용 비교 수정(일회성 영상 제작비 vs 회당 대관비 절감액 직접 비교 제거 -> 예상 교육 횟수·총비용 기준 확인), 제작 기간·담당 부서 별도 질문(질문 2) 분리, 3개 질문 모두 `질문 의도` 추가
+  - `'방어 답변'` -> `'근거 있는 답변'` 전수 순화 (`방어 답변` 0건)
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 324`, `Assets: 245`, `Routes: 324`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`324 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 점검: 3-way 제목·설명 일치, `5쪽 이상` 통일, `방어 답변` 0건, 표 4행, 백틱 노출 0건, `.itc` 칩 `0/4/4` 및 미리보기 `False/True/True`, 금지 문법·em dash 0건
+  - 독립 재검토 (`research` subagent `f09fdf25-ddff-427d-99f2-0a740ec3ae0e`): **`PASS`** (차단 결함 0건)
+
+### 2027-01-02 19:32 · `bluehouse-report-summary-qa` 3차 보완 (가상 사례 질문 1·3 논리 정합성)
+
+- **수정 파일**: `pages/sections/prompt-snippets/bluehouse-report-summary-qa.md` (`+5/-5`, L136~144)
+  - 예상 질문 1: 영상 제작비 일회성 단정 제거 -> 조건부 표현(`초기 영상 제작비나 추후 수정·유지 비용이 들 수 있는데`) 및 `추가 제작·유지 비용 발생 여부`를 확인 대상에 포함.
+  - 예상 질문 3: 설문 희망 결과만으로 핵심 실습 유지 단정 제거 -> `기존·변경 교육과정의 실습 항목과 시간 비교`가 빠져 있어 누락 여부를 아직 판단할 수 없음(`'추가 확인 필요'`) 명시.
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 324`, `Assets: 245`, `Routes: 324`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`324 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 점검: 일회성 단정 0건, 추가 제작·유지 비용 및 실습 항목·시간 비교 문구 정상 반영, 표 4행·백틱 0건·칩 `0/4/4`·em dash 0건
+  - 독립 재확인 (`research` subagent `f09fdf25-ddff-427d-99f2-0a740ec3ae0e`): **`PASS`** (차단·비차단 결함 0건)

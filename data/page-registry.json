@@ -1029,6 +1029,19 @@
       "lang": "ko"
     },
     {
+      "id": "prompt-snippets-bluehouse-report-summary-qa",
+      "title": "청와대 보고서 · 본문 줄이기와 예상 질문",
+      "description": "긴 보고서에서 꼭 필요한 핵심만 1~2쪽 본문으로 줄이고 세부 자료는 별첨으로 나눈 뒤, 보고 자리에서 받을 법한 예상 질문과 근거 있는 답변을 미리 준비합니다.",
+      "route": "/prompt-snippets/bluehouse-report-summary-qa/",
+      "source": "pages/sections/prompt-snippets/bluehouse-report-summary-qa.md",
+      "type": "static-prompt",
+      "section": "prompt-snippets",
+      "order": 308,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "image-ai-travel-photo-diary",
       "title": "사진 한 장, 여행 일기 한 페이지",
       "description": "여행 사진 한 장을 러버스탬프와 나만의 기록이 담긴 아날로그 필드노트로 만들어 보세요.",
