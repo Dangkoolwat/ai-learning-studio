@@ -51,3 +51,55 @@
   - 공통 `prompt-builder` 5개 페이지(`language-tutor-guide`, `active-recall-tutor`, `recipe-infographic`, `color-portrait`, `bluehouse-report-builder`) 라벨 검증 + 기본 3개/전체 8개 선택 미리보기 치환 검증(`?` 미포함, `unresolved=False`).
   - 고위험 독립 재검증 `PASS` (세션 `2e9a849f-72d4-4d3a-9948-777e87d9d720`).
 - **미확인(Unverified)**: 실제 브라우저 클릭 인터랙션 및 클립보드 복사 수동 확인.
+
+
+## 2027-01-02 · `ai-practice-urgent-voc-report` 신규 제작 및 5대 보완 완료
+- **작업 범위**:
+  - `[NEW]` `pages/sections/ai-practice/urgent-voc-report.md` (`type: static-prompt`, `order: 307`, 제목: `고객 불만 대응과 긴급 상황보고서 쓰기`)
+  - `[MOD]` `data/navigation.json`, `data/page-registry.json` (3-way 동기화), `docs/bluehouse-report-ideas.md` (신규 6건 아이디어·VOC 기법 추가 및 4-A-1 `[x]` 완료 체크)
+  - 공통 렌더러·JS·CSS·allowlist(`core/`, `templates/`, `components/`, `assets/`, `scripts/`) 변경 0건
+- **주요 반영 내용**:
+  - 청와대 보고서 작성법(상황·정보 보고 원칙) × 실무 VOC 대응 기법(사실·감정·요구 분리, Triage, 8D·CAPA, L.A.S.T., 5 Whys) 10단계 실습 구성 (항공·여행 VOC 가상 시나리오 + 비항공 업종 범용 규칙)
+  - 상단 `이 실습에서 쓰는 실무 VOC 용어 한눈에 보기` 표 5행 추가 및 쉬운 표현 선행 병기
+  - 1차 독립 검증 차단 결함 3건 해소: 10단계 `[문서명 / 문제 문장 / 고칠 방향]` 드롭다운 오파싱 제거, 9단계 `'가설 - 조사 후 확정 필요'`/`'제안'` 입력칩 오파싱 제거, 마크다운 헤딩 `#`/`##`/`###` 정규화로 `HEADING_LEVEL_SKIP` 10건 -> 0건
+  - 5대 보완: 2단계 4칸 구조 일치 및 문의 18건 과장 금지, 3단계 교육용 예시 명시, 5단계 최초 메모 완료 조치 유지, 7~8단계 안내 문구 잔존 시 미입력 처리, 8단계 고객 발송 문안 vs 내부 확인 목록 2단 분리 및 고객 요구 기한 vs 회사 확정 시점 구분, 9단계 가상 추가 조사 결과 예시 추가, 10단계 민감정보 마스킹/위치 표시 및 새 대화창 조건 명시
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 323`, `Assets: 245`, `Routes: 323`)
+  - `python3 scripts/audit_prompts.py` -> exit 0 (`323 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - 10개 프롬프트 카드 렌더링·복사본 전수 점검: `.itc` 칩 오파싱 0건, 미리보기 노출 8곳(1·2·3·5·6·7·8·9단계) / 미노출 2곳(4·10단계), 항공·비항공 사례 조건 충돌 없음 확인
+  - 독립 검증 (`research` subagent `2e9a849f-72d4-4d3a-9948-777e87d9d720`): 1차 `FAIL` -> 2차 최종 재검증 `PASS`
+- **미확인 사항 (`미확인(Unverified)`)**: 실제 데스크톱·모바일 브라우저 클릭/복사 테스트 및 외부 AI(ChatGPT·Claude·Gemini) 실전 실행 테스트
+
+
+### 2027-01-02 · `ai-practice-urgent-voc-report` 5가지 세부 보완 (2차 패치)
+- **수정 내용**:
+  1. 설명 `'수하물 분실 신고'` -> `'수하물 미수령'` (`.md`, `data/navigation.json`, `data/page-registry.json` 3-way 동기화)
+  2. 7단계 `'공유·진행 예정 (반드시 열람)'`과 `'단순 참고'` 규칙 분리 (후속 보고 강제 및 임의 2보 계획 확정 금지)
+  3. 9단계 추가 조사 예시에 실습용 가상 회사 내부 규정 명시 + 최초 메모 확인 사실 유지 및 근거 부족 원인만 가설 구분
+  4. 10단계 시간 순서 검수 기준 추가 (나중 추가 조사 결과로 초기 1보·고객 1차 회신의 정상적인 미확인 표기를 오류로 판정 금지)
+  5. 발송 전 확인 목록 `'지연 시간, 접수 건수, 수하물 현황'` -> `'발생 시각, 접수 건수, 피해 및 처리 현황'` 일반화
+- **검증**: `python3 scripts/build.py` (exit 0, `Pages: 323`), `python3 scripts/audit_prompts.py` (exit 0, 0 errors / 0 warnings), `python3 -m unittest discover -s tests -p "test_*.py"` (exit 0, `Ran 116 tests`, `OK (skipped=5)`), 인라인 칩 12개 오파싱 0건 확인.
+
+
+### 2027-01-02 · `ai-practice-urgent-voc-report` 7·10단계 2곳 보완 및 상단 카드 분리 (3차 패치)
+- **수정 내용**:
+  1. 7단계 도입부 및 10단계 발송 전 사람 확인 목록에 보고 목적 3분류(`단순 참고` / `공유·진행 예정(반드시 열람)` / `승인·결정 요청(지시바람)`) 일치 반영
+  2. 10단계 새 대화창 안내에 5단계 추가 실제 조치, 7단계 선택 보고 목적·요청 사항, 8단계 회사 확정 회신 시점 함께 첨부하도록 보완
+  3. 상단 도입 안내 / 실습 시작 방법 / 실습용 가상 시나리오 / 실무 VOC 용어 한눈에 보기 / 실습 순서를 `---`로 각각 독립 카드 분리 (총 13개 -> 17개 `.practice-step-card`)
+- **검증**: `python3 scripts/build.py` (exit 0, `Pages: 323`), `python3 scripts/audit_prompts.py` (exit 0, 0 errors / 0 warnings), 렌더링 HTML `.practice-step-card` 17개 분리 확인.
+
+
+### 2027-01-02 · `ai-practice-urgent-voc-report` 7단계 표현 통일, 표/CSS 수정, VOC 스토리텔링 보강 (4차 패치)
+- **수정 내용**:
+  1. `pages/sections/ai-practice/urgent-voc-report.md`:
+     - 실습 순서 7번 및 7단계 프롬프트 `description`을 보고 목적 3분류(`단순 참고, 진행 상황 공유, 승인 요청`)로 통일
+     - 실무 VOC 용어 표 구분선 `| :--- |` -> `| --- |` 수정 (`core/renderers/base.py` 144행 하이픈 전용 표 파서 규격 준수)
+     - `# 이 실습에서 쓰는 실무 VOC 용어 한눈에 보기` 카드를 5막 대응 흐름 스토리텔링 및 기법 유래(응급실 Triage, 포드 8D, 호텔·서비스 L.A.S.T., 도요타 5 Whys, 품질관리 CAPA) 설명으로 보강
+  2. `assets/css/site.css` (2281행): `.practice-step-card h2` `margin-top: 0 !important;` -> `margin-top: 2rem !important;` (`:first-child` 0px 규칙 보존, 카드 내 후속 `h2` 밀착 버그 해소)
+- **검증**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 323`, `Assets: 245`, `Routes: 323`)
+  - `python3 scripts/audit_prompts.py` -> exit 0 (0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 검증: `<table class="lesson-table">` 6행, `포드(Ford)`·`도요타(Toyota)` 원어 병기, 금지어 0건
+  - 실제 브라우저 시각 점검 (`browser` subagent `8dbe82d0-0a5b-438f-9ee5-c986be11ddef`): `urgent-voc-report` (데스크톱 1347px·모바일 390px 가로 넘침 없음, 5개 상단 카드 분리·여백 정상, 표 정상 렌더링, 10단계 미리보기 미노출) 및 `work-report-email` 교차 점검 전체 정상 (페이지 자체 콘솔 에러 0건)

@@ -1016,6 +1016,19 @@
       "lang": "ko"
     },
     {
+      "id": "ai-practice-urgent-voc-report",
+      "title": "고객 불만 대응과 긴급 상황보고서 쓰기",
+      "description": "항공편 지연과 수하물 미수령 사례로 고객의 주장과 확인된 사실을 구분하고, 1장짜리 긴급 보고서와 고객 답장, 재발 방지 보고서를 만드는 과정을 10단계로 익힙니다.",
+      "route": "/ai-practice/urgent-voc-report/",
+      "source": "pages/sections/ai-practice/urgent-voc-report.md",
+      "type": "static-prompt",
+      "section": "ai-practice",
+      "order": 307,
+      "navigation": true,
+      "status": "published",
+      "lang": "ko"
+    },
+    {
       "id": "image-ai-travel-photo-diary",
       "title": "사진 한 장, 여행 일기 한 페이지",
       "description": "여행 사진 한 장을 러버스탬프와 나만의 기록이 담긴 아날로그 필드노트로 만들어 보세요.",

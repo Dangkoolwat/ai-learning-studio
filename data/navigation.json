@@ -57,6 +57,13 @@
           "description": "AI가 쓴 어색한 초안 하나를 두고 사실·말투 잠그기부터 번역투·이중 피동 제거, 원문 대조, 강도별 비교, 나만의 교정 프롬프트 완성까지 6단계로 연습합니다.",
           "route": "/ai-practice/korean-editing-practice/",
           "featured": true
+        },
+        {
+          "id": "ai-practice-urgent-voc-report",
+          "label": "고객 불만 대응과 긴급 상황보고서 쓰기",
+          "description": "항공편 지연과 수하물 미수령 사례로 고객의 주장과 확인된 사실을 구분하고, 1장짜리 긴급 보고서와 고객 답장, 재발 방지 보고서를 만드는 과정을 10단계로 익힙니다.",
+          "route": "/ai-practice/urgent-voc-report/",
+          "featured": true
         }
       ]
     },
