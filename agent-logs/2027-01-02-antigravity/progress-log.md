@@ -103,3 +103,49 @@
   - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
   - HTML 검증: `<table class="lesson-table">` 6행, `포드(Ford)`·`도요타(Toyota)` 원어 병기, 금지어 0건
   - 실제 브라우저 시각 점검 (`browser` subagent `8dbe82d0-0a5b-438f-9ee5-c986be11ddef`): `urgent-voc-report` (데스크톱 1347px·모바일 390px 가로 넘침 없음, 5개 상단 카드 분리·여백 정상, 표 정상 렌더링, 10단계 미리보기 미노출) 및 `work-report-email` 교차 점검 전체 정상 (페이지 자체 콘솔 에러 0건)
+
+
+---
+
+## 2027-01-02 18:31 · 강원국 편(`writing-masters-kang-wonguk-practical-writing`) 청와대 보고서 연계 및 민감정보 안내 보강
+
+- **위험도 / 모드**: 중간 (`Medium`) · Preserve-First 국소 패치 (사전 보고 및 사용자 `진행` 승인 후 실행)
+- **수정 파일**:
+  - `pages/sections/writing-masters/kang-wonguk-practical-writing.md` (`+12/-1`, 기존 문장 삭제 0건):
+    - `# 대표 프롬프트 ⭐` 도입 문단에 실제 업무 메모 붙여넣기 전 민감정보 사전 가림 안내 1문장 추가
+    - 대표·추가 프롬프트 `[작성 규칙]` 말미에 원문 내 개인정보·내부 기밀 반복 출력/인용 금지 1줄씩 추가
+    - `# 함께 사용하면 좋은 프롬프트` 하단에 청와대 보고서 5개 페이지(`/ready-to-use/bluehouse-report-builder/`, `/prompt-snippets/bluehouse-report-4types/`, `/ai-assistant/bluehouse-report-coach/`, `/ai-practice/work-report-email/`, `/ai-practice/urgent-voc-report/`) 연계 추가
+    - `# 💡 AI 활용 TIP` 하단에 강원국(입말 초안) -> 청와대 보고서(구조·결재 구분) 2단계 활용 팁 및 민감정보 가림 팁 추가
+  - `docs/bluehouse-report-ideas.md` (`+1/-1`): 4-B 강원국 보강 항목 `[x]` 완료 체크
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 323`, `Assets: 245`, `Routes: 323`)
+  - `python3 scripts/audit_prompts.py` & `--strict` -> exit 0 (`323 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 검증: 신규 링크 5건 `href` 렌더링 및 `dist/` 대상 파일 실존, `.itc` 인라인 칩 6개 정상 유지(오파싱 0건), 금지 문법·em dash 0건
+  - 독립 검토 (`research` subagent `b4e950f6-23ef-428c-afd0-68a8c9821657`): **`PASS`** (차단 결함 0건, 승인 외 삭제·수정 0건)
+- **미확인 사항**: 외부 AI(ChatGPT·Claude·Gemini) 실전 실행 테스트는 `미확인(Unverified)` 상태 유지. Git 커밋·푸시는 사용자 별도 지시 대기.
+
+### 2027-01-02 18:37 · 강원국 편 2차 보완 (예시 사실 일치화·대상 확장·최대 3곳 검수)
+
+- **수정 파일**: `pages/sections/writing-masters/kang-wonguk-practical-writing.md` (1차 대비 추가 `+10/-6`, 누적 `+22/-7`)
+  - `# 📌 한국어 글에서의 예시`: 업무 보고 이메일·발표 오프닝 모두 `원본 메모 -> 딱딱한 초안 -> 말하듯 다듬은 글`로 통일해 원문에 없는 일정·숫자·표현(`내외 귀빈`, `먼 길` 등) 제거 및 사실 1:1 일치화.
+  - 대표 프롬프트 `[작업 방식]` 3번: `'상사가 되물을 만한 빈칸 정보'` -> `'읽거나 듣는 사람이 궁금해할 누락 정보'`로 확장.
+  - 추가 프롬프트: `description`·`[진단 항목]` 2번을 `'최대 3곳'`으로 변경하고 문제 없으면 `'이상 없음'` 표기, `[작성 규칙]`에 억지 지적 금지 및 수정 후보의 원문 사실·의미 보존 규칙 추가.
+  - 직전 보강한 청와대 연계 링크 5건 및 개인정보 보호 안내 4곳 무손실 유지.
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 323`, `Assets: 245`, `Routes: 323`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`323 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 점검: `.itc` 칩 6개 정상 유지(오파싱 0건), 청와대 링크 5건 및 개인정보 안내 4곳 무손실, 금지 문법·em dash 0건
+  - 독립 재검토 (`research` subagent `b4e950f6-23ef-428c-afd0-68a8c9821657`): **`PASS`** (차단·비차단 결함 0건)
+
+### 2027-01-02 18:40 · 강원국 편 3차 보완 (`청와대 보고서 작성법` 본문 3곳 명시)
+
+- **수정 파일**: `pages/sections/writing-masters/kang-wonguk-practical-writing.md` (`+3/-3`, L35·L129·L143)
+  - `# 말하듯 쓰는 실무 글쓰기를 선택한 이유는?` (L35), `# 함께 사용하면 좋은 프롬프트` (L129), `# 💡 AI 활용 TIP` (L143)에 `청와대 보고서 작성법` 직접 명시 (강원국 작가 원전과 혼동 없도록 2단계 후속 활용 동선으로 분리 표기).
+- **검증 증적**:
+  - `python3 scripts/build.py` -> exit 0 (`Pages: 323`, `Assets: 245`, `Routes: 323`)
+  - `python3 scripts/audit_prompts.py --strict` -> exit 0 (`323 markdown pages`, `235 image assets`, 0 errors / 0 warnings)
+  - `python3 -m unittest discover -s tests -p "test_*.py"` -> exit 0 (`Ran 116 tests`, `OK (skipped=5)`)
+  - HTML 점검: `청와대 보고서 작성법` 3곳 정상 반영, `.itc` 칩 6개·청와대 링크 5건·개인정보 안내 4곳 무손실, em dash 0건
+  - 독립 재검토 (`research` subagent `b4e950f6-23ef-428c-afd0-68a8c9821657`): **`PASS`** (차단 결함 0건)
